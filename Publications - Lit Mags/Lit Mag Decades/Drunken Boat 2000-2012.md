@@ -369,7 +369,7 @@
 | FINALISTS                        |
 | [[Deborah Poe]]                  |
 | [[Leslie McGrath]]               |
-| [[Peter Conners]]                |
+| [[Peter H. Conners]]                |
 | [[Christian Peet]]               |
 | [[Terri Witek]]                  |
 | [[Liliana Valenzuela]]           |
@@ -1082,7 +1082,7 @@
 [[Marge Piercy]]
 [[Christa Romanosky]]
 [[Chanell Ruth]]
-[[Natasha Saje]]
+[[Natasha Sajé]]
 [[Metta Sama]]
 [[Martha Silano]]
 [[Monica Wendel]]

@@ -149,7 +149,7 @@
 ## Nonfiction
 [[Janelle DolRayne]], [[Jason Spears]], [[Katharine Haake]], [[Kisha Lewellyn Schlegel]], [[Rajiv Mohabir]], [[Stephanie Sauer]]
 ## Poetry
-[[Alison Prine]], [[Angela Penaredondo]], [[Ashley Keyser]], [[Cameron Awkward-Rich]], [[Deseree Probasco]], [[Dilruba Ahmed]], [[Emilio Sotelo]], [[Esther Lin]], [[Franny Choi]], [[J. H. Yun]], [[Lena Tuffaha]], [[Lesya Bazylewicz]], [[Michael Wasson]], [[Michelle Lewis]], [[Muriel Leung]], [[Nandini Dhar]], [[Natalie Wee]], [[Samiya Bashir]], [[Shamala Gallagher]], [[Siwar Masannat]]
+[[Alison Prine]], [[Angela Penaredondo]], [[Ashley Keyser]], [[Cameron Awkward-Rich]], [[Deseree Probasco]], [[Dilruba Ahmed]], [[Emilio Sotelo]], [[Esther Lin]], [[Franny Choi]], [[J. H. Yun]], [[Lena Khalaf Tuffaha]], [[Lesya Bazylewicz]], [[Michael Wasson]], [[Michelle Lewis]], [[Muriel Leung]], [[Nandini Dhar]], [[Natalie Wee]], [[Samiya Bashir]], [[Shamala Gallagher]], [[Siwar Masannat]]
 ## Translation
 [[Alex Niemi]] (trans. [[Vincent Tholomé]]), [[Nancy Naomi Carlson]] & [[Catherine Maigret Kellogg]] (trans. [[Suzanne Dracius]]), [[Catherine Jagoe]] (trans. [[Roberto Echavarren]]), [[Henry Zhang]] (trans. [[Feng Na]]), [[Anita Gopalan]] (trans. [[Geet Chaturvedi]]), [[Mary Jane White]] (trans. [[Marina Tsvetaeva]]), [[Mercedes Claire Gilliom]] (trans. [[Daniel Bourrion]]), [[Layla Benitez-James]] (trans. [[Óscar Curieses]]), [[Alix Anne Shaw]] (trans. [[Ludwig Wittgenstein]]), [[David Hadbawnik]] (trans. [[Virgil]])
 #### Women & Non-Binary Noir

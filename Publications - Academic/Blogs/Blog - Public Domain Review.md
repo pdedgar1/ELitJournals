@@ -10,7 +10,7 @@ Managing [[Hunter Dukes]]
 | [[Elaine Ayers]]              |
 | [[Dorothy Berry]]             |
 | [[Kevin Dann]]                |
-| [[Erica X Eisen]]             |
+| [[Erica X. Eisen]]             |
 | [[Brad Fox]]                  |
 | [[Urte Laukaityte]]           |
 | [[Natalie Lawrence]]          |
@@ -108,11 +108,11 @@ A huge thanks to past members of the team: [[Paloma Ruiz]], [[Melissa McCarthy]]
 | [[Stassa Edwards]]                                    |
 | [[Joshua Ehrlich]]                                    |
 | [[Carlos M. N. Eire]]                                 |
-| [[Erica X Eisen]]                                     |
+| [[Erica X. Eisen]]                                    |
 | [[Daniel Elkind]]                                     |
 | [[Michael Engelhard]]                                 |
 | [[Michael Erard]]                                     |
-| [[​​Octavian Esanu]]                                  |
+| [[Octavian Esanu]]                                    |
 | [[Dorinda Evans]]                                     |
 | [[Richard Fallon]]                                    |
 | [[Patricia Fara]]                                     |
@@ -143,7 +143,7 @@ A huge thanks to past members of the team: [[Paloma Ruiz]], [[Melissa McCarthy]]
 | [[Matthew Goodman]]                                   |
 | [[Anthony Grafton]]                                   |
 | [[Andrew Gray]]                                       |
-| [[Jonathan Gray]]                                     |
+| [[Jonathan W. Y. Gray]]                               |
 | [[Adam Green]]                                        |
 | [[Matthew Green]]                                     |
 | [[Rhys Griffiths]]                                    |
@@ -164,7 +164,7 @@ A huge thanks to past members of the team: [[Paloma Ruiz]], [[Melissa McCarthy]]
 | [[Dr. Lynley Anne Herbert]]                           |
 | [[Jennifer Higgie]]                                   |
 | [[Karlos K. Hill]]                                    |
-| [[Paige Hirschey]]                                    |
+| [[Paige Alana Hirschey]]                              |
 | [[Mark Hobbs]]                                        |
 | [[Henrik Holm]]                                       |
 | [[Nick Hopwood]]                                      |
@@ -310,7 +310,7 @@ A huge thanks to past members of the team: [[Paloma Ruiz]], [[Melissa McCarthy]]
 | [[Justin E. H. Smith]]                                |
 | [[Federica Soletta]]                                  |
 | [[Vlad Solomon]]                                      |
-| [[W.A. Speck]]                                        |
+| [[W. A. Speck]]                                       |
 | [[Martin Spevack]]                                    |
 | [[Andrew Spira]]                                      |
 | [[Ian Stewart]]                                       |
@@ -367,7 +367,7 @@ A huge thanks to past members of the team: [[Paloma Ruiz]], [[Melissa McCarthy]]
 | [[Sonia Wilson]]                                      |
 | [[Alison Wishart]]                                    |
 | [[Winnie Wong]]                                       |
-| [[Gillen D’Arcy Wood]]                                |
+| [[Gillen D'Arcy Wood]]                                |
 | [[Jenny Woolf]]                                       |
 | [[Lucy Worsley]]                                      |
 | [[Alex Wright]]                                       |

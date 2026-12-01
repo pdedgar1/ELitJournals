@@ -133,7 +133,7 @@ Note: 2026 content (Vol. 30.2 and Vol. 31.1) reflects the current/most recent st
 - [[Jonathan Adams]]
 - [[Michelle Kim]]
 - [[Karrieann Soto Vega]]
-- [[Steven Hammer]]
+- [[Steven R. Hammer]]
 - [[Rosa Tobin]]
 - [[Sylvia Ryerson]]
 - [[Luis Luna]]

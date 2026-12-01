@@ -350,7 +350,7 @@
 | [[Joao Felino]]                                       |
 | [[Molissa Fenley]]                                    |
 | [[Gonzalo Fernández]]                                 |
-| [[Manuel Fernández]]                                  |
+| [[Manuel Antonio Fernández]]                                  |
 | [[Simon Fildes]]                                      |
 | [[Ian Finch]]                                         |
 | [[Mark Fingerhut]]                                    |

@@ -468,7 +468,7 @@
 - [[Able Apples]]
 - [[Runtsfelder Le Bosch]]
 - [[Lars Russell]]
-- [[Kevin Kinsella]]
+- [[Kevin J. Kinsella]]
 
 ### 2007
 

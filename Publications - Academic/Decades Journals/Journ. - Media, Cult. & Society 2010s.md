@@ -1356,7 +1356,7 @@
 - [[Sandra Torres]]
 - [[Andre Cavalcante]]
 - [[Luke Stark]]
-- [[Karen Levy]]
+- [[Karen E. C. Levy]]
 - [[Siyuan Yin]]
 - [[Xinxin Jiang]]
 - [[Stephanie Brookes]]

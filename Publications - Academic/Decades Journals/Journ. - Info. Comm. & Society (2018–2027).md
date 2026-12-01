@@ -3818,7 +3818,7 @@
 - [[Fiore Houwing]]
 - [[Bella Struminskaya]]
 - [[Laura Boeschoten]]
-- [[Niek de Schipper]]
+- [[Niek C. de Schipper]]
 - [[Kasper Welbers]]
 - [[Sarah Cheung]]
 - [[Hang Yuan]]

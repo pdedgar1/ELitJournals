@@ -4,7 +4,7 @@
 Roundtable [[Lisa Hsao Chen]], [[Daniel Alexander Jones]], [[Thao Nguyen]], [[Kweku Abimbola]]
 [[Darryl DeAngelo Terrell]], [[Ayodele Casel]], [[Kaneza Schaal]], [[Jacob Cooper]]
 [[Nicolette Polek]], [[Laura Marris]], [[Dionisia Morales]], 
-[[Justin Rovillos Monson]], [[Monica Cure]], [[Rosanna Oh]], [[Shelley Wong]], [[Omotara James]]
+[[Justin Rovillos Monson]], [[Monica Cure]], [[Rosanna Young Oh]], [[Shelley Wong]], [[Omotara James]]
 [[Hiromi Kawakami]], trans. [[David Karashima]]
 [[Lucy Zhang]]
 [[Maxwell Neely-Cohen]], [[Katy Ilonka Gero]], 

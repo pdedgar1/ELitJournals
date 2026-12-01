@@ -341,7 +341,7 @@ chief editor [[Kara De Folo]], SFF ed [[Richard Hacker]], managing [[Lorena Knig
 - [[Paddy O'Reilly]] — "Future Girl"
 - [[Ken Krimstein]] — "The Pouting Shiksa of Kenosha"
 - [[Glen Apseloff]] — "Incisions"
-- [[Peter Conners]] — "Golgotha"
+- [[Peter H. Conners]] — "Golgotha"
 - [[Peter Arne Johnson]] — "Three Prose Poems"
 - [[Cheryl Roshak]] — "MATCH.COM"
 - [[Karen Waller]] — "The Table Turns"

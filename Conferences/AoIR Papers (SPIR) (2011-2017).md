@@ -986,7 +986,7 @@
 - [[Nicholas A. John]]
 - [[Nick Bowman]]
 - [[Nicola Frances Johnson]]
-- [[Nicolas Suzor]]
+- [[Nicolas P. Suzor]]
 - [[Nili Steinfeld]]
 - [[Nils Gustafsson]]
 - [[Noam Gal]]

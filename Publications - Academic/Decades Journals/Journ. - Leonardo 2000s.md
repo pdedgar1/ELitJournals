@@ -134,7 +134,7 @@
 - [[Joan Truckenbrod]]
 - [[Siún Hanrahan]]
 - [[Douglas Rosenberg]]
-- [[Michael Price]]
+- [[Michael Pierre Price]]
 - [[Radan Martinec]]
 - [[Natalie Shifrin Whitson]]
 - [[Patrick Beveridge]]

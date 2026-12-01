@@ -34,7 +34,7 @@
 | [[Lutz Seiler]]                                                                                                                                                                                               |
 | [[Mary Burger]]                                                                                                                                                                                               |
 | [[Mary Oppen]]                                                                                                                                                                                                |
-| [[Melissa Benham]]                                                                                                                                                                                            |
+| [[Melissa R. Benham]]                                                                                                                                                                                            |
 | [[Michel Bulteau]]                                                                                                                                                                                            |
 | [[Norma Cole]]                                                                                                                                                                                                |
 | [[Pam Rehm]]                                                                                                                                                                                                  |

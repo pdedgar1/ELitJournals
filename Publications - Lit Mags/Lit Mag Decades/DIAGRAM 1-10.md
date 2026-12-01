@@ -33,7 +33,7 @@
 [[John Bradley]]
 [[Mark Ehling]]
 [[Michael Schulz]]
-[[Peter Conners]]]]
+[[Peter H. Conners]]]]
 [[Andrew Bomback]]
 [[Bryan Tomasovich]]
 [[Christine Hamm]]

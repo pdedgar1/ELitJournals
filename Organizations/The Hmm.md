@@ -453,7 +453,7 @@
 | [[Razan AlSalah]]                     |
 | [[Raziye Buse Çetin]]                 |
 | [[Reed Berkowitz]]                    |
-| [[Reginold Royston]]                  |
+| [[Reginold A. Royston]]                  |
 | [[Reijer Hendrikse]]                  |
 | [[Rejo Zenger]]                       |
 | [[Ren Loren Britton]]                 |
@@ -484,7 +484,7 @@
 | [[Ryan Pescatore Frisk]]              |
 | [[]]                                  |
 | [[Sabine Winters]]                    |
-| [[Sal Hagen]]                         |
+| [[Sal Hendrik Hagen]]                         |
 | [[Salim Bayri]]                       |
 | [[Salome Berdzenishvili]]             |
 | [[Salvador Miranda]]                  |
@@ -494,7 +494,7 @@
 | [[Sarah Amrani]]                      |
 | [[Sarah Chefka]]                      |
 | [[Sarah Ciston]]                      |
-| [[Sarah Hasni]]                       |
+| [[Sarah Khadra Hasni]]                       |
 | [[Saratu Abiola]]                     |
 | [[Sarjon Azouz]]                      |
 | [[Sasha Geffen]]                      |
@@ -572,7 +572,7 @@
 | [[]]                                  |
 | [[Ward Janssen]]                      |
 | [[WeirDo]]                            |
-| [[Welmoed Wagenaar]]                  |
+| [[Welmoed Fenna Wagenaar]]                  |
 | [[Werkplaatsellectuals]]              |
 | [[Willem Sjoerd van Vliet]]           |
 | [[Wouter de Boer]]                    |

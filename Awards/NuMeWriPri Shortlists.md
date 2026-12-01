@@ -27,7 +27,7 @@ https://newmediawritingprize.co.uk/2024-shortlist/
 | [[Katarina Damiani]]                                                                                                                                        |
 | [[Vegard Fotland]]                                                                                                                                          |
 | [[Daisy Abbott]]                                                                                                                                            |
-| [[Luis León]]                                                                                                                                               |
+| [[Luis F. Alvarez León]]                                                                                                                                               |
 | [[Caitlin McDonald]]                                                                                                                                        |
 | [[Colin Dodds]]                                                                                                                                             |
 | [[Nikhil Chawdhary]]                                                                                                                                        |

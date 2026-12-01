@@ -72,7 +72,7 @@
 - [[Meuko! Meuko!]]
 - [[Mi You]]
 - [[Michelle M. Wright]]
-- [[Nushin Yazdani]]
+- [[Nushin Isabelle Yazdani]]
 - [[Paolo Podrescu aka Podinski]]
 - [[Phoebe V. Moore]]
 - [[Piratbyrån]]

@@ -1,549 +1,6 @@
 # Alias duplicate scan
-Vault: ELitJournals — 74272 distinct link targets
+Vault: ELitJournals — 74789 distinct link targets
 
-## Strong candidates (identical after normalizing punctuation/spacing/accents): 17
-
-- **P. D. Edgar ≈ pd edgar**
-  - `[[P. D. Edgar]]` — 26 use(s) in 13 file(s), e.g. Organizations/ELO 2020s Teams.md, Publications - Lit Mags/Re•mediate.md, Conferences/Conference Decades/ELO Conferences 2020s.md
-  - `[[pd edgar]]` — 1 use(s) in 1 file(s), e.g. README.md
-
-- **Gregory Chatonsky ≈ Grégory Chatonsky**
-  - `[[Gregory Chatonsky]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Grégory Chatonsky]]` — 9 use(s) in 8 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Publications - Academic/Decades Journals/Journ. - Media-N 2005-2016.md, Archives/The NEXT - Turbulence.md
-
-- **Clemente Padin ≈ Clemente Padín**
-  - `[[Clemente Padin]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Clemente Padín]]` — 5 use(s) in 4 file(s), e.g. Conferences/Jornada Internacional de Poesía Visual.md, Anthologies/Lit E Lat 1.md, Archives/Cartografía Digital.md
-
-- **Sofia Crespo ≈ Sofia Crespo)**
-  - `[[Sofia Crespo]]` — 5 use(s) in 4 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Publications - Art Mags/On NFTs.md, People + Labs/ARTXCODE.md
-  - `[[Sofia Crespo)]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Valery Grancher ≈ Valéry Grancher**
-  - `[[Valery Grancher]]` — 3 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
-  - `[[Valéry Grancher]]` — 3 use(s) in 3 file(s), e.g. Archives/Répertoire NT2 - 1995-2006.md, Archives/Rhizome Artbase.md, Conferences/Wrong Biennale 2020s.md
-
-- **Ricardo Miranda Zuniga ≈ Ricardo Miranda Zúñiga**
-  - `[[Ricardo Miranda Zuniga]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Ricardo Miranda Zúñiga]]` — 4 use(s) in 4 file(s), e.g. Archives/The NEXT - Turbulence.md, Archives/Répertoire NT2 - 1995-2006.md, Archives/Rhizome Artbase.md
-
-- **Antonio Olaio ≈ António Olaio**
-  - `[[Antonio Olaio]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[António Olaio]]` — 2 use(s) in 2 file(s), e.g. Archives/Arquivo Digital Po.Ex.md, Conferences/Wrong Biennale 2020s.md
-
-- **Jean Michel Rolland ≈ Jean-Michel Rolland**
-  - `[[Jean Michel Rolland]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Jean-Michel Rolland]]` — 3 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **LoveLetter.Exe ≈ Loveletterexe**
-  - `[[LoveLetter.Exe]]` — 3 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Conferences/Wrong Biennale 2020s.md
-  - `[[Loveletterexe]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Mirko Tobias Schäfer ≈ Mirko Tobias Schäfer**
-  - `[[Mirko Tobias Schäfer]]` — 1 use(s) in 1 file(s), e.g. Publications - Art Mags/Neural - 2011 - 2020.md
-  - `[[Mirko Tobias Schäfer]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Critical AI.md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Conferences/AoIR Papers (SPIR) (2011-2017).md
-
-- **Raphael Moreira Gonçalves ≈ Raphaël Moreira Gonçalves**
-  - `[[Raphael Moreira Gonçalves]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Raphaël Moreira Gonçalves]]` — 3 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
-
-- **Dries De Poorter ≈ Dries DePoorter**
-  - `[[Dries De Poorter]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Dries DePoorter]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Nestor Siré ≈ Nestor Siré**
-  - `[[Nestor Siré]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-  - `[[Nestor Siré]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Transmediale/Transmediale 2020s.md
-
-- **A . ≈ Ϻaᴚ༄**
-  - `[[A .]]` — 1 use(s) in 1 file(s), e.g. Archives/Rhizome Artbase.md
-  - `[[Ϻaᴚ༄]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Taper Zine.md
-
-- **Kristóf János Bodnár ≈ Kristóf János Bodnár)**
-  - `[[Kristóf János Bodnár]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Kristóf János Bodnár)]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Natasha Saje ≈ Natasha Sajé**
-  - `[[Natasha Saje]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
-  - `[[Natasha Sajé]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Diode Editions.md
-
-- **Zheng Yang ≈ Zhengyang**
-  - `[[Zheng Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
-  - `[[Zhengyang]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-## Fuzzy candidates (same surname, similar/subset names — review needed): 1214
-
-- **Óscar Díaz ≈ Óscar I. González Díaz** (similarity 0.99)
-  - `[[Óscar Díaz]]` — 4 use(s) in 2 file(s), e.g. Conferences/ACM/ACM Hypertext Proceedings 2010s.md, Conferences/Wrong Biennale 2010s.md
-  - `[[Óscar I. González Díaz]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Yun Ingrid Lee ≈ Yun Lee** (similarity 0.99)
-  - `[[Yun Ingrid Lee]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Yun Lee]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-
-- **Yi Grace Ji ≈ Yi Ji** (similarity 0.99)
-  - `[[Yi Grace Ji]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-  - `[[Yi Ji]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md, Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md
-
-- **Yang Yang ≈ Ying Yang** (similarity 0.99)
-  - `[[Yang Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md
-  - `[[Ying Yang]]` — 1 use(s) in 1 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-
-- **Yang Yang ≈ Yi Yang** (similarity 0.99)
-  - `[[Yang Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md
-  - `[[Yi Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2020s.md
-
-- **Yang Yang ≈ Ye Yang** (similarity 0.99)
-  - `[[Yang Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md
-  - `[[Ye Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
-
-- **Ya-Ting Yang ≈ Yang Yang** (similarity 0.99)
-  - `[[Ya-Ting Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Games & Culture 2010s.md
-  - `[[Yang Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md
-
-- **William E. Jones ≈ William Jones** (similarity 0.99)
-  - `[[William E. Jones]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[William Jones]]` — 1 use(s) in 1 file(s), e.g. Conferences/ACM/ACM Hypertext Proceedings 2010s.md
-
-- **William Allen ≈ William L. Allen** (similarity 0.99)
-  - `[[William Allen]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md, Publications - Academic/Decades Journals/Journ. - Convergence 2017-2027.md, Publications - Lit Mags/3rd Bed.md
-  - `[[William L. Allen]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-
-- **William Allen ≈ William H. Allen** (similarity 0.99)
-  - `[[William Allen]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md, Publications - Academic/Decades Journals/Journ. - Convergence 2017-2027.md, Publications - Lit Mags/3rd Bed.md
-  - `[[William H. Allen]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md
-
-- **Welmoed Fenna Wagenaar ≈ Welmoed Wagenaar** (similarity 0.99)
-  - `[[Welmoed Fenna Wagenaar]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Transformative Works + Cultures (2018-2027).md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-  - `[[Welmoed Wagenaar]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-
-- **Vinicius Andrade ≈ Vinicius de Andrade** (similarity 0.99)
-  - `[[Vinicius Andrade]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Vinicius de Andrade]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Revista Textou.md
-
-- **Tom A. F. Anderson ≈ Tom Anderson** (similarity 0.99)
-  - `[[Tom A. F. Anderson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Computers & Composition 2010s.md
-  - `[[Tom Anderson]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1990s.md, Publications - Academic/Decades Journals/Journ. - Leonardo 1980s.md
-
-- **Thierry Art ≈ Thierry Tty Art** (similarity 0.99)
-  - `[[Thierry Art]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Thierry Tty Art]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **The Collective ≈ The Wa-KOW! Collective** (similarity 0.99)
-  - `[[The Collective]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[The Wa-KOW! Collective]]` — 1 use(s) in 1 file(s), e.g. Archives/Répertoire NT2 - 2007-2022.md
-
-- **The Collective ≈ The Swan Collective** (similarity 0.99)
-  - `[[The Collective]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[The Swan Collective]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
-
-- **The Collective ≈ The Night Collective** (similarity 0.99)
-  - `[[The Collective]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[The Night Collective]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
-
-- **The Collective ≈ The New Genres Collective** (similarity 0.99)
-  - `[[The Collective]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[The New Genres Collective]]` — 1 use(s) in 1 file(s), e.g. Conferences/New Media Conferences/Currents New Media Festival 2010s.md
-
-- **Tea D. Strazicic ≈ Tea Stražičić** (similarity 0.99)
-  - `[[Tea D. Strazicic]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Tea Stražičić]]` — 3 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **THE CRUNK FEMINIST COLLECTIVE ≈ The Collective** (similarity 0.99)
-  - `[[THE CRUNK FEMINIST COLLECTIVE]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Books/Ed. Coll. - Debates in Digital Humanities.md
-  - `[[The Collective]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Sue Nhamandu ≈ Sue Vieira Nhamandu** (similarity 0.99)
-  - `[[Sue Nhamandu]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Sue Vieira Nhamandu]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Steven Ross Smith ≈ Steven Smith** (similarity 0.99)
-  - `[[Steven Ross Smith]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Books/Book - Conceptualisms.md
-  - `[[Steven Smith]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Hyperrhiz - New Media Cultures 2015-2025.md, Publications - Academic/Books/Book - Experimental Poetics to Creative Legacies.md
-
-- **Steven Hammer ≈ Steven R. Hammer** (similarity 0.99)
-  - `[[Steven Hammer]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Kairos - Technorhetoric 2020s.md
-  - `[[Steven R. Hammer]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Stephen Lewis ≈ Stephen P. Lewis** (similarity 0.99)
-  - `[[Stephen Lewis]]` — 1 use(s) in 1 file(s), e.g. Organizations/Ed. Board - Drunken Boat.md
-  - `[[Stephen P. Lewis]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2010s.md
-
-- **Stephanie Brock González ≈ Stephanie Gonzalez** (similarity 0.99)
-  - `[[Stephanie Brock González]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Reviews in Digital Humanities.md
-  - `[[Stephanie Gonzalez]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Snow (Sinuo) Chen ≈ Snow Chen** (similarity 0.99)
-  - `[[Snow (Sinuo) Chen]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Snow Chen]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Simone C. Niquille ≈ Simone Niquille** (similarity 0.99)
-  - `[[Simone C. Niquille]]` — 4 use(s) in 2 file(s), e.g. Conferences/Transmediale/Transmediale 2020s.md, Archives/Living Media Art (Li-ma).md
-  - `[[Simone Niquille]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-
-- **Sean Dougherty ≈ Sean Thomas Dougherty** (similarity 0.99)
-  - `[[Sean Dougherty]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/5_trope.md
-  - `[[Sean Thomas Dougherty]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
-
-- **Scott Bryan Wilson ≈ Scott Wilson** (similarity 0.99)
-  - `[[Scott Bryan Wilson]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/3rd Bed.md
-  - `[[Scott Wilson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
-
-- **Sarah J. Sloat ≈ Sarah Sloat** (similarity 0.99)
-  - `[[Sarah J. Sloat]]` — 7 use(s) in 3 file(s), e.g. Publications - Lit Mags/Ghost Proposal.md, Publications - Lit Mags/Lit Mag Decades/DIAGRAM 11-20.md, Publications - Lit Mags/Lit Mag Decades/DIAGRAM 21-30.md
-  - `[[Sarah Sloat]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Sarah Hasni ≈ Sarah Khadra Hasni** (similarity 0.99)
-  - `[[Sarah Hasni]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-  - `[[Sarah Khadra Hasni]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Sal Hagen ≈ Sal Hendrik Hagen** (similarity 0.99)
-  - `[[Sal Hagen]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-  - `[[Sal Hendrik Hagen]]` — 6 use(s) in 5 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Convergence 2017-2027.md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-
-- **Rozita Fogelman ≈ Rozita S. Fogelman** (similarity 0.99)
-  - `[[Rozita Fogelman]]` — 4 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Conferences/Wrong Biennale 2020s.md
-  - `[[Rozita S. Fogelman]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Rosanna Oh ≈ Rosanna Young Oh** (similarity 0.99)
-  - `[[Rosanna Oh]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Graywolf Lab.md
-  - `[[Rosanna Young Oh]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Diode Editions.md
-
-- **Rodrigo De La Fabián ≈ Rodrigo Fabián** (similarity 0.99)
-  - `[[Rodrigo De La Fabián]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Rodrigo Fabián]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Robin A. Williams ≈ Robin Williams** (similarity 0.99)
-  - `[[Robin A. Williams]]` — 6 use(s) in 4 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md, Publications - Academic/Decades Journals/Journ. - New Media & Society 1999-2009.md
-  - `[[Robin Williams]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-
-- **Robert Michael Young ≈ Robert Young** (similarity 0.99)
-  - `[[Robert Michael Young]]` — 6 use(s) in 2 file(s), e.g. Conferences/ICIDS/ICIDS 2000s Proceedings.md, Conferences/ICIDS/ICIDS 2010s Proceedings.md
-  - `[[Robert Young]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/LitNet - South Africa.md
-
-- **Robert Emmett Mueller ≈ Robert Mueller** (similarity 0.99)
-  - `[[Robert Emmett Mueller]]` — 8 use(s) in 4 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1990s.md, Publications - Academic/Decades Journals/Journ. - Leonardo 1980s.md, Publications - Academic/Decades Journals/Journ. - Leonardo 1968-1979.md
-  - `[[Robert Mueller]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Mad Hatters' Review.md
-
-- **Robert A. F. Walker ≈ Robert Walker** (similarity 0.99)
-  - `[[Robert A. F. Walker]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Robert Walker]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/The New River 2007-2017.md
-
-- **Richard Harrell Rogers ≈ Richard Rogers** (similarity 0.99)
-  - `[[Richard Harrell Rogers]]` — 9 use(s) in 5 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1968-1979.md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md, Publications - Academic/Decades Journals/Journ. - New Media & Society 1999-2009.md
-  - `[[Richard Rogers]]` — 3 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md, Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-
-- **Richard Allen ≈ Richard D. Allen** (similarity 0.99)
-  - `[[Richard Allen]]` — 4 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - October 2010s.md, Publications - Academic/Decades Journals/Journ. - October 1990s.md, Conferences/Wrong Biennale 2010s.md
-  - `[[Richard D. Allen]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 1-10.md
-
-- **Ricardo Bodini ≈ Ricardo F. Bodini** (similarity 0.99)
-  - `[[Ricardo Bodini]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Ricardo F. Bodini]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Reginold A. Royston ≈ Reginold Royston** (similarity 0.99)
-  - `[[Reginold A. Royston]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-  - `[[Reginold Royston]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-
-- **Ramon De Benito ≈ Ramon Lopez de Benito** (similarity 0.99)
-  - `[[Ramon De Benito]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Ramon Lopez de Benito]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Ralph Berry ≈ Ralph M. Berry** (similarity 0.99)
-  - `[[Ralph Berry]]` — 1 use(s) in 1 file(s), e.g. Organizations/Ed. Board - Electronic Book Review.md
-  - `[[Ralph M. Berry]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Books/Book - Conceptualisms.md
-
-- **Rachel Franklin Wood ≈ Rachel Wood** (similarity 0.99)
-  - `[[Rachel Franklin Wood]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 21-30.md
-  - `[[Rachel Wood]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-
-- **Quinn Keck ≈ Quinn Ray Keck** (similarity 0.99)
-  - `[[Quinn Keck]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Quinn Ray Keck]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Phillip David Stearns ≈ Phillip Stearns** (similarity 0.99)
-  - `[[Phillip David Stearns]]` — 3 use(s) in 3 file(s), e.g. Organizations/School for Poetic Computation.md, Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2012-2026.md, Conferences/Wrong Biennale 2010s.md
-  - `[[Phillip Stearns]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Philip JB Jackson ≈ Philip Jackson** (similarity 0.99)
-  - `[[Philip JB Jackson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-  - `[[Philip Jackson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-
-- **Peter West ≈ Peter van der West** (similarity 0.99)
-  - `[[Peter West]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Kairos - Technorhetoric 2020s.md
-  - `[[Peter van der West]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-
-- **Peter D. Edgar ≈ Peter Edgar** (similarity 0.99)
-  - `[[Peter D. Edgar]]` — 1 use(s) in 1 file(s), e.g. README.md
-  - `[[Peter Edgar]]` — 1 use(s) in 1 file(s), e.g. README.md
-
-- **Peter Conners ≈ Peter H. Conners** (similarity 0.99)
-  - `[[Peter Conners]]` — 4 use(s) in 4 file(s), e.g. Publications - Lit Mags/5_trope.md, Publications - Lit Mags/Lit Mag Decades/Del Sol Review (1998-2007).md, Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
-  - `[[Peter H. Conners]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/3rd Bed.md
-
-- **Pedro Morales ≈ Pedro Ramaciotti Morales** (similarity 0.99)
-  - `[[Pedro Morales]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Pedro Ramaciotti Morales]]` — 1 use(s) in 1 file(s), e.g. Conferences/ACM/ACM Hypertext Proceedings 2010s.md
-
-- **Pedro D. Ferreira ≈ Pedro Ferreira** (similarity 0.99)
-  - `[[Pedro D. Ferreira]]` — 4 use(s) in 4 file(s), e.g. Anthologies/ELC 4.md, Publications - Art Mags/Neural 2020 - 2030.md, Publications - Academic/Decades Journals/Journ. - Games & Culture 2020s.md
-  - `[[Pedro Ferreira]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Pedro Alves Da Veiga ≈ Pedro Veiga** (similarity 0.99)
-  - `[[Pedro Alves Da Veiga]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Cibertextualidades (2006–2017).md, Conferences/Wrong Biennale 2020s.md
-  - `[[Pedro Veiga]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Paula Helm ≈ Paula Marie Helm** (similarity 0.99)
-  - `[[Paula Helm]]` — 2 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Paula Marie Helm]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-
-- **Paul A. Toth ≈ Paul Toth** (similarity 0.99)
-  - `[[Paul A. Toth]]` — 6 use(s) in 5 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md, Publications - Academic/Decades Journals/Hyperrhiz - New Media Cultures 2005-2015.md, Publications - Lit Mags/Eyeshot.md
-  - `[[Paul Toth]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Mad Hatters' Review.md
-
-- **Patricia Rossini ≈ Patrícia G. C. Rossini** (similarity 0.99)
-  - `[[Patricia Rossini]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Patrícia G. C. Rossini]]` — 7 use(s) in 3 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Conferences/AoIR Papers (SPIR) (2011-2017).md
-
-- **Olga Fedorova ≈ Olga Mikh Fedorova** (similarity 0.99)
-  - `[[Olga Fedorova]]` — 3 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Conferences/Wrong Biennale 2020s.md
-  - `[[Olga Mikh Fedorova]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
-
-- **Nushin Isabelle Yazdani ≈ Nushin Yazdani** (similarity 0.99)
-  - `[[Nushin Isabelle Yazdani]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Nushin Yazdani]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Transmediale/Transmediale 2020s.md
-
-- **Nora Khan ≈ Nora N. Khan** (similarity 0.99)
-  - `[[Nora Khan]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Nora N. Khan]]` — 3 use(s) in 3 file(s), e.g. Organizations/WordHack.md, Publications - Art Mags/Neural 2020 - 2030.md, Publications - Lit Mags/Language Art Observer.md
-
-- **Nina Kathrin Schlemm ≈ Nina Schlemm** (similarity 0.99)
-  - `[[Nina Kathrin Schlemm]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Nina Schlemm]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Nimrod Alexander Gershoni ≈ Nimrod Gershoni** (similarity 0.99)
-  - `[[Nimrod Alexander Gershoni]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Nimrod Gershoni]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Niek C. de Schipper ≈ Niek de Schipper** (similarity 0.99)
-  - `[[Niek C. de Schipper]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-  - `[[Niek de Schipper]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
-
-- **Nicolas P. Suzor ≈ Nicolas Suzor** (similarity 0.99)
-  - `[[Nicolas P. Suzor]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Nicolas Suzor]]` — 5 use(s) in 2 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md, Conferences/AoIR Papers (SPIR) (2011-2017).md
-
-- **Neo Christopher Chung ≈ Neo Chung** (similarity 0.99)
-  - `[[Neo Christopher Chung]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Neo Chung]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Nelson Diaz ≈ Nelson J. Diaz** (similarity 0.99)
-  - `[[Nelson Diaz]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Nelson J. Diaz]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
-
-- **Neil Alperstein ≈ Neil M. Alperstein** (similarity 0.99)
-  - `[[Neil Alperstein]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Neil M. Alperstein]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-
-- **Natalia Barbara Stanusch ≈ Natalia Stanusch** (similarity 0.99)
-  - `[[Natalia Barbara Stanusch]]` — 3 use(s) in 2 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
-  - `[[Natalia Stanusch]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-
-- **Michael W. Yang ≈ Michael Yang** (similarity 0.99)
-  - `[[Michael W. Yang]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Michael Yang]]` — 1 use(s) in 1 file(s), e.g. Organizations/School for Poetic Computation.md
-
-- **Michael Pierre Price ≈ Michael Price** (similarity 0.99)
-  - `[[Michael Pierre Price]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Michael Price]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2000s.md
-
-- **Michael J. Paulukonis ≈ Michael Paulukonis** (similarity 0.99)
-  - `[[Michael J. Paulukonis]]` — 7 use(s) in 2 file(s), e.g. Publications - Lit Mags/Illiterature.md, Publications - Lit Mags/BackSlash Lit.md
-  - `[[Michael Paulukonis]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Michael Gregory ≈ Michael S. Gregory** (similarity 0.99)
-  - `[[Michael Gregory]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
-  - `[[Michael S. Gregory]]` — 3 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1980s.md
-
-- **Michael Green ≈ Michael McKee Green** (similarity 0.99)
-  - `[[Michael Green]]` — 6 use(s) in 4 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 1990s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 1980s.md
-  - `[[Michael McKee Green]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Tagvverk.md
-
-- **Michael D. Rose ≈ Michael Rose** (similarity 0.99)
-  - `[[Michael D. Rose]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Journal of Cultural Analytics.md
-  - `[[Michael Rose]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Michael Brown ≈ Michael E. Brown** (similarity 0.99)
-  - `[[Michael Brown]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Kairos - Technorhetoric 2000s.md, Publications - Academic/Decades Journals/Journ. - Book 2.0 2011-2020.md
-  - `[[Michael E. Brown]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - October 1970s.md
-
-- **Michael A. Morris ≈ Michael Morris** (similarity 0.99)
-  - `[[Michael A. Morris]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Michael Morris]]` — 1 use(s) in 1 file(s), e.g. Archives/Living Media Art (Li-ma).md
-
-- **Michael A. Mersereau ≈ Michael Mersereau** (similarity 0.99)
-  - `[[Michael A. Mersereau]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Michael Mersereau]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Melissa Benham ≈ Melissa R. Benham** (similarity 0.99)
-  - `[[Melissa Benham]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Presses/Press - Duration Press.md
-  - `[[Melissa R. Benham]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/3rd Bed.md
-
-- **Matthew D. Gantt ≈ Matthew Gantt** (similarity 0.99)
-  - `[[Matthew D. Gantt]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-  - `[[Matthew Gantt]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Matias E. Reyes ≈ Matias Reyes** (similarity 0.99)
-  - `[[Matias E. Reyes]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Matias Reyes]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Matheus Montanari ≈ Matheus da Rocha Montanari** (similarity 0.99)
-  - `[[Matheus Montanari]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Matheus da Rocha Montanari]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
-
-- **Mary L. Meixner ≈ Mary Meixner** (similarity 0.99)
-  - `[[Mary L. Meixner]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1968-1979.md
-  - `[[Mary Meixner]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Mary Bates Neubauer ≈ Mary Neubauer** (similarity 0.99)
-  - `[[Mary Bates Neubauer]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
-  - `[[Mary Neubauer]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Marta D. Strazicic ≈ Marta Stražičić** (similarity 0.99)
-  - `[[Marta D. Strazicic]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Marta Stražičić]]` — 3 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Conferences/Wrong Biennale 2020s.md
-
-- **Markus Buehler ≈ Markus J. Buehler** (similarity 0.99)
-  - `[[Markus Buehler]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Markus J. Buehler]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Mark Louie F. Ramos ≈ Mark Ramos** (similarity 0.99)
-  - `[[Mark Louie F. Ramos]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Games & Culture 2020s.md
-  - `[[Mark Ramos]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Mark D. Niehus ≈ Mark Niehus** (similarity 0.99)
-  - `[[Mark D. Niehus]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Mark Niehus]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Mark C. H. Schobben ≈ Mark Schobben** (similarity 0.99)
-  - `[[Mark C. H. Schobben]]` — 1 use(s) in 1 file(s), e.g. People + Labs/Cyborg Art Collective.md
-  - `[[Mark Schobben]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Maria Gomez ≈ María Fernanda Acua Gómez** (similarity 0.99)
-  - `[[Maria Gomez]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Journal of Digital Information.md
-  - `[[María Fernanda Acua Gómez]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Marco Bastos ≈ Marco Toledo Bastos** (similarity 0.99)
-  - `[[Marco Bastos]]` — 2 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Marco Toledo Bastos]]` — 15 use(s) in 8 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md, Conferences/AoIR Papers (SPIR) (2011-2017).md
-
-- **Manuel Antonio Fernández ≈ Manuel Fernández** (similarity 0.99)
-  - `[[Manuel Antonio Fernández]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Manuel Fernández]]` — 2 use(s) in 2 file(s), e.g. Archives/Rhizome Artbase.md, Conferences/Wrong Biennale 2010s.md
-
-- **Luke Dubois ≈ R. Luke DuBois** (similarity 0.99)
-  - `[[Luke Dubois]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[R. Luke DuBois]]` — 4 use(s) in 1 file(s), e.g. Archives/The NEXT - Turbulence.md
-
-- **Luis F. Alvarez León ≈ Luis León** (similarity 0.99)
-  - `[[Luis F. Alvarez León]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md, Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-  - `[[Luis León]]` — 1 use(s) in 1 file(s), e.g. Awards/NuMeWriPri Shortlists.md
-
-- **Luis Díaz García ≈ Luis Garcia** (similarity 0.99)
-  - `[[Luis Díaz García]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Luis Garcia]]` — 2 use(s) in 2 file(s), e.g. Conferences/Narrascope 2019-present.md, Conferences/ICIDS/ICIDS 2020s Proceedings.md
-
-- **Lucy A. Suchman ≈ Lucy Suchman** (similarity 0.99)
-  - `[[Lucy A. Suchman]]` — 7 use(s) in 6 file(s), e.g. Publications - Academic/Electronic Book Review/EBR First Person.md, Organizations/FemTechNet Advisory Board.md, Publications - Academic/Solo Journals/Journ. - Computational Culture.md
-  - `[[Lucy Suchman]]` — 2 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-
-- **Lisa Marie Reutter ≈ Lisa Reutter** (similarity 0.99)
-  - `[[Lisa Marie Reutter]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Convergence 2017-2027.md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-  - `[[Lisa Reutter]]` — 2 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-
-- **Liat Berdugo ≈ Liat Rachel Berdugo** (similarity 0.99)
-  - `[[Liat Berdugo]]` — 5 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Conferences/Wrong Biennale 2020s.md
-  - `[[Liat Rachel Berdugo]]` — 5 use(s) in 4 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media-N 2017-2026.md, Conferences/New Media Conferences/New Media Caucus Symposia.md, Conferences/New Media Conferences/Currents New Media Festival 2010s.md
-
-- **Lena Khalaf Tuffaha ≈ Lena Tuffaha** (similarity 0.99)
-  - `[[Lena Khalaf Tuffaha]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Diode Editions.md
-  - `[[Lena Tuffaha]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2012-2026.md
-
-- **Lauren Lee McCarthy ≈ Lauren McCarthy** (similarity 0.99)
-  - `[[Lauren Lee McCarthy]]` — 11 use(s) in 11 file(s), e.g. Organizations/School for Poetic Computation.md, Organizations/WordHack.md, Publications - Art Mags/AI Art Magazine.md
-  - `[[Lauren McCarthy]]` — 2 use(s) in 2 file(s), e.g. Organizations/The Hmm.md, Conferences/Wrong Biennale 2010s.md
-
-- **Laura Hyunjhee Kim ≈ Laura Kim** (similarity 0.99)
-  - `[[Laura Hyunjhee Kim]]` — 13 use(s) in 7 file(s), e.g. Conferences/Wrong Biennale 2010s.md, Publications - Lit Mags/Book - AI Creative Writing Anthology.md, Conferences/Wrong Biennale 2020s.md
-  - `[[Laura Kim]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Laura Cuenca ≈ Laura Martín Cuenca** (similarity 0.99)
-  - `[[Laura Cuenca]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Laura Martín Cuenca]]` — 1 use(s) in 1 file(s), e.g. People + Labs/TROPOS - LEETHI.md
-
-- **Laura Corrêa ≈ Laura Guimarães Corrêa** (similarity 0.99)
-  - `[[Laura Corrêa]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Laura Guimarães Corrêa]]` — 1 use(s) in 1 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-
-- **Laila Kaiabi Manuelle ≈ Laila Manuelle** (similarity 0.99)
-  - `[[Laila Kaiabi Manuelle]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Laila Manuelle]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Kristóf Bodnár ≈ Kristóf János Bodnár** (similarity 0.99)
-  - `[[Kristóf Bodnár]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Kristóf János Bodnár]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Kevin J. Kinsella ≈ Kevin Kinsella** (similarity 0.99)
-  - `[[Kevin J. Kinsella]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/3rd Bed.md
-  - `[[Kevin Kinsella]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Eyeshot.md
-
-- **Kenneth Calhoun ≈ Kenneth James Calhoun** (similarity 0.99)
-  - `[[Kenneth Calhoun]]` — 1 use(s) in 1 file(s), e.g. Conferences/Conference Decades/ELO Exhibitions 2010s.md
-  - `[[Kenneth James Calhoun]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/3rd Bed.md
-
-- **Kelly A. Quinn ≈ Kelly Quinn** (similarity 0.99)
-  - `[[Kelly A. Quinn]]` — 10 use(s) in 4 file(s), e.g. Conferences/AoIR Papers (SPIR) (2011-2017).md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md
-  - `[[Kelly Quinn]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
-
-- **Keigo Depic Hara ≈ Keigo Hara** (similarity 0.99)
-  - `[[Keigo Depic Hara]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
-  - `[[Keigo Hara]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-
-- **Katharina E. Kinder-Kurlanda ≈ Katharina Kinder-Kurlanda** (similarity 0.99)
-  - `[[Katharina E. Kinder-Kurlanda]]` — 6 use(s) in 4 file(s), e.g. Conferences/AoIR Papers (SPIR) (2011-2017).md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
-  - `[[Katharina Kinder-Kurlanda]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-
-- **Karen E. C. Levy ≈ Karen Levy** (similarity 0.99)
-  - `[[Karen E. C. Levy]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-  - `[[Karen Levy]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
-
-- **Justin A. Bortnick ≈ Justin Bortnick** (similarity 0.99)
-  - `[[Justin A. Bortnick]]` — 6 use(s) in 4 file(s), e.g. Organizations/Interactive Fiction Tech Foundation.md, Conferences/Conference Decades/ELO Conferences 2020s.md, Publications - Academic/Decades Journals/Journ. - Games & Culture 2020s.md
-  - `[[Justin Bortnick]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Juan Flores ≈ Juan Pablo Flores** (similarity 0.99)
-  - `[[Juan Flores]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Juan Pablo Flores]]` — 1 use(s) in 1 file(s), e.g. Conferences/ACM/ACM Hypertext Proceedings 2010s.md
-
-- **Joshua S. White ≈ Joshua White** (similarity 0.99)
-  - `[[Joshua S. White]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-  - `[[Joshua White]]` — 1 use(s) in 1 file(s), e.g. Archives/Rhizome Artbase.md
-
-- **Joshua Jennings Wood ≈ Joshua Wood** (similarity 0.99)
-  - `[[Joshua Jennings Wood]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 1-10.md
-  - `[[Joshua Wood]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Kairos - Technorhetoric 2010s.md, Publications - Lit Mags/Re•mediate.md
-
-- **Joshua Davis ≈ Joshua L. Davis** (similarity 0.99)
-  - `[[Joshua Davis]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
-  - `[[Joshua L. Davis]]` — 4 use(s) in 4 file(s), e.g. Publications - Art Mags/On NFTs.md, Archives/Répertoire NT2 - 1995-2006.md, Archives/Rhizome Artbase.md
-
-- **Joseph Butch Rovan ≈ Joseph Rovan** (similarity 0.99)
-  - `[[Joseph Butch Rovan]]` — 1 use(s) in 1 file(s), e.g. Conferences/Conference Decades/ELO Exhibitions 2010s.md
-  - `[[Joseph Rovan]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-
-- **Jonathan Gray ≈ Jonathan W. Y. Gray** (similarity 0.99)
-  - `[[Jonathan Gray]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
-  - `[[Jonathan W. Y. Gray]]` — 12 use(s) in 11 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md, Organizations/School for Poetic Computation.md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2010s.md
 
 - **John Murray ≈ John T. Murray** (similarity 0.99)
   - `[[John Murray]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2010s.md
@@ -551,7 +8,7 @@ Vault: ELitJournals — 74272 distinct link targets
 
 - **John Moore Williams ≈ John Williams** (similarity 0.99)
   - `[[John Moore Williams]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Mad Hatters' Review.md
-  - `[[John Williams]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
+  - `[[John Williams]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
 
 - **John K. Lewis ≈ John Lewis** (similarity 0.99)
   - `[[John K. Lewis]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/MQR CPU-Text Issue.md
@@ -633,6 +90,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[James K. Stewart]]` — 6 use(s) in 4 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (1998–2007).md, Publications - Academic/Decades Journals/Journ. - New Media & Society 1999-2009.md
   - `[[James Stewart]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
 
+- **James Brown ≈ James J. Brown** (similarity 0.99)
+  - `[[James Brown]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[James J. Brown]]` — 7 use(s) in 6 file(s), e.g. Conferences/Conference Decades/ELO Conferences 2010s.md, Organizations/ELO 2010s Teams.md, Publications - Academic/Decades Journals/Journ. - Computers & Composition 2010s.md
+
 - **James A. Hutchinson ≈ James Hutchinson** (similarity 0.99)
   - `[[James A. Hutchinson]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
   - `[[James Hutchinson]]` — 4 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Publications - Academic/Decades Journals/Hyperrhiz - New Media Cultures 2005-2015.md
@@ -680,6 +141,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **Hannah Brown ≈ Hannah L. P. Brown** (similarity 0.99)
   - `[[Hannah Brown]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
   - `[[Hannah L. P. Brown]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Dig Humanities Quarterly Index.md
+
+- **Haider Akmal ≈ Haider Ali Akmal** (similarity 0.99)
+  - `[[Haider Akmal]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Acta Ludologica.md
+  - `[[Haider Ali Akmal]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
 
 - **Gwen Lisa Shaffer ≈ Gwen Shaffer** (similarity 0.99)
   - `[[Gwen Lisa Shaffer]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md, Conferences/AoIR Papers (SPIR) (2011-2017).md
@@ -1137,6 +602,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[Floor Vande Berghe]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
   - `[[Floor Vanden Berghe]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
 
+- **Dimitrios Charitos ≈ Dimitris Charitos** (similarity 0.97)
+  - `[[Dimitrios Charitos]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Acta Ludologica.md
+  - `[[Dimitris Charitos]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md, Conferences/Transmediale/Transmediale 2010s.md
+
 - **Rosemarie Waldrop ≈ Rosmarie Waldrop** (similarity 0.97)
   - `[[Rosemarie Waldrop]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/3rd Bed.md
   - `[[Rosmarie Waldrop]]` — 5 use(s) in 5 file(s), e.g. Publications - Academic/Books/Book - Experimental Poetics to Creative Legacies.md, Publications - Academic/Presses/Press - Duration Press.md, Archives/Electronic Poetry Center Author Pages.md
@@ -1286,7 +755,7 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[Julian Thomas]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Conferences/AoIR Papers (SPIR) (2018 - 2027).md
 
 - **John Williams ≈ Jon Williams** (similarity 0.96)
-  - `[[John Williams]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
+  - `[[John Williams]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
   - `[[Jon Williams]]` — 4 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 1980s.md
 
 - **John Phillips ≈ Jon Phillips** (similarity 0.96)
@@ -1425,6 +894,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[Anne Murray]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Wrong Biennale 2010s.md
   - `[[Annie Murray]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Dig Humanities Quarterly Index.md
 
+- **Alex Wright ≈ Alexa Wright** (similarity 0.95)
+  - `[[Alex Wright]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[Alexa Wright]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Solo Journals/Journ. - International Journal of Creative Media Research.md, Archives/Rhizome Artbase.md
+
 - **Virginia L. Montgomery ≈ Virginia Lee Montgomery** (similarity 0.95)
   - `[[Virginia L. Montgomery]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
   - `[[Virginia Lee Montgomery]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Oral.pub.md
@@ -1484,6 +957,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **Hoa Nguyen ≈ Hoan Nguyen** (similarity 0.95)
   - `[[Hoa Nguyen]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/5_trope.md
   - `[[Hoan Nguyen]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Catalyst 2020s.md
+
+- **Eva Miller ≈ Evan Miller** (similarity 0.95)
+  - `[[Eva Miller]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[Evan Miller]]` — 1 use(s) in 1 file(s), e.g. Organizations/Reviews in DH Team.md
 
 - **Chris Jones ≈ Cris Jones** (similarity 0.95)
   - `[[Chris Jones]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Hypermedia 1989-1998.md, Conferences/Narrascope 2019-present.md
@@ -1869,6 +1346,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[Cynthia L. Walker]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Kairos - Technorhetoric 2000s.md
   - `[[Cynthia W. Walker]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Transformative Works + Cultures (2008-2017).md
 
+- **Christian Jones ≈ Christine Jones** (similarity 0.93)
+  - `[[Christian Jones]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Games & Culture 2020s.md, Publications - Academic/Decades Journals/Journ. - Game Studies 2010s.md
+  - `[[Christine Jones]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+
 - **Catherine Weiss ≈ Katherine Weiss** (similarity 0.93)
   - `[[Catherine Weiss]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 21-30.md
   - `[[Katherine Weiss]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Electronic Book Review/EBR Electropoetics.md
@@ -1948,6 +1429,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **Philip H. Howard ≈ Philip N. Howard** (similarity 0.92)
   - `[[Philip H. Howard]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media-N 2005-2016.md
   - `[[Philip N. Howard]]` — 4 use(s) in 4 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (1998–2007).md, Publications - Academic/Decades Journals/Journ. - New Media & Society 1999-2009.md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
+
+- **Michael W. Young ≈ R. Michael Young** (similarity 0.92)
+  - `[[Michael W. Young]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[R. Michael Young]]` — 10 use(s) in 2 file(s), e.g. Conferences/ICIDS/ICIDS 2010s Proceedings.md, Publications - Academic/Decades Journals/Journ. - Leonardo 2000s.md
 
 - **Michael Carter ≈ Michele Carter** (similarity 0.92)
   - `[[Michael Carter]]` — 1 use(s) in 1 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md
@@ -2134,7 +1619,7 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[Jorge H. García]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md
 
 - **John Williams ≈ Josh Williams** (similarity 0.92)
-  - `[[John Williams]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
+  - `[[John Williams]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md, Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2010s.md
   - `[[Josh Williams]]` — 1 use(s) in 1 file(s), e.g. Conferences/ICIDS/ICIDS 2000s Proceedings.md
 
 - **John O. Thompson ≈ Jon Thompson** (similarity 0.92)
@@ -2280,6 +1765,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **Steph Clark ≈ Stephan Clark** (similarity 0.91)
   - `[[Steph Clark]]` — 1 use(s) in 1 file(s), e.g. People + Labs/Babycastles.md
   - `[[Stephan Clark]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
+
+- **Siona Wilson ≈ Sonia Wilson** (similarity 0.91)
+  - `[[Siona Wilson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - October 2010s.md
+  - `[[Sonia Wilson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
 
 - **Shaun French ≈ Shawn French** (similarity 0.91)
   - `[[Shaun French]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Media, Cult. & Society 2000s.md
@@ -2533,6 +2022,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[Carl Martin]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Del Sol Review (1998-2007).md
   - `[[Clare L. Martin]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Mad Hatters' Review.md
 
+- **Brian Murray ≈ Bryan Murray** (similarity 0.91)
+  - `[[Brian Murray]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[Bryan Murray]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/The New River 2007-2017.md
+
 - **Brian Johnson ≈ Rin Johnson** (similarity 0.91)
   - `[[Brian Johnson]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Fandom Studies 2012-2020.md, Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
   - `[[Rin Johnson]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Tagvverk.md
@@ -2560,6 +2053,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **Alisha Harris ≈ Lisa Harris** (similarity 0.91)
   - `[[Alisha Harris]]` — 1 use(s) in 1 file(s), e.g. Conferences/New Media Conferences/New Media Caucus Symposia.md
   - `[[Lisa Harris]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md
+
+- **Alex Wright ≈ Alexis Wright** (similarity 0.91)
+  - `[[Alex Wright]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[Alexis Wright]]` — 1 use(s) in 1 file(s), e.g. Organizations/WordHack.md
 
 - **Marina Glez Guerreiro ≈ Marina Gonzalez Guerreiro** (similarity 0.90)
   - `[[Marina Glez Guerreiro]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
@@ -2692,6 +2189,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **R. Williams ≈ Ros Williams** (similarity 0.90)
   - `[[R. Williams]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 11-20.md
   - `[[Ros Williams]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
+
+- **Peng Zheng ≈ Pengze Zheng** (similarity 0.90)
+  - `[[Peng Zheng]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
+  - `[[Pengze Zheng]]` — 2 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Acta Ludologica.md
 
 - **Paul A. Weiss ≈ Paul S. Weiss** (similarity 0.90)
   - `[[Paul A. Weiss]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1968-1979.md
@@ -3485,6 +2986,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[John Lewis]]` — 2 use(s) in 2 file(s), e.g. Publications - Art Mags/Zine - Choicebeat.md, Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md
   - `[[Josh Lewis]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - I <3 E-Poetry.md
 
+- **Jo Livingstone ≈ Tom Livingstone** (similarity 0.89)
+  - `[[Jo Livingstone]]` — 2 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[Tom Livingstone]]` — 1 use(s) in 1 file(s), e.g. Conferences/MIX Conferences/MIX Conferences 2020s.md
+
 - **Jo Briggs ≈ John Briggs** (similarity 0.89)
   - `[[Jo Briggs]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
   - `[[John Briggs]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/Drunken Boat 2000-2012.md
@@ -3873,6 +3378,10 @@ Vault: ELitJournals — 74272 distinct link targets
   - `[[A. L. Thomas]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 11-20.md
   - `[[Neal Thomas]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Culture Machine.md, Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (1998–2007).md
 
+- **Ivana Baltezarević ≈ Vesna Baltezarević** (similarity 0.88)
+  - `[[Ivana Baltezarević]]` — 4 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Acta Ludologica.md
+  - `[[Vesna Baltezarević]]` — 3 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Acta Ludologica.md
+
 - **Evando Nascimento ≈ Fernando Nascimento** (similarity 0.88)
   - `[[Evando Nascimento]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Culture Machine.md
   - `[[Fernando Nascimento]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Dig Humanities Quarterly Index.md
@@ -3992,6 +3501,14 @@ Vault: ELitJournals — 74272 distinct link targets
 - **Mara Williams ≈ Mark J. Williams** (similarity 0.88)
   - `[[Mara Williams]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - ADA J'of Gender, New Media, Tech.md
   - `[[Mark J. Williams]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Dig Humanities Quarterly Index.md, Publications - Academic/Solo Journals/Journ. - Computational Humanities Research.md
+
+- **Lucas Thompson ≈ Lucy Thompson** (similarity 0.88)
+  - `[[Lucas Thompson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
+  - `[[Lucy Thompson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Big Data & Society 2020s.md
+
+- **Liam Mitchell ≈ Lissa Mitchell** (similarity 0.88)
+  - `[[Liam Mitchell]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Game Studies 2010s.md
+  - `[[Lissa Mitchell]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
 
 - **Lia Robinson ≈ Olivia Robinson** (similarity 0.88)
   - `[[Lia Robinson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md
@@ -4732,6 +4249,10 @@ Vault: ELitJournals — 74272 distinct link targets
 - **J. Wagner ≈ Jed Wagner** (similarity 0.88)
   - `[[J. Wagner]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Lit Mag Decades/DIAGRAM 1-10.md
   - `[[Jed Wagner]]` — 1 use(s) in 1 file(s), e.g. Publications - Art Mags/LOGIC(S).md
+
+- **J. S. Wilson ≈ Jé Wilson** (similarity 0.88)
+  - `[[J. S. Wilson]]` — 4 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 1980s.md, Publications - Academic/Decades Journals/Journ. - Leonardo 1968-1979.md
+  - `[[Jé Wilson]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Blogs/Blog - Public Domain Review.md
 
 - **J. Curtis ≈ Jim Curtis** (similarity 0.88)
   - `[[J. Curtis]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Hypermedia 1999-2008.md

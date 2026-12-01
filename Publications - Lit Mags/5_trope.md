@@ -280,7 +280,7 @@ _The server folder for this issue is empty, so no contributor list could be retr
 - [[Megan Burns]]
 - [[Thomas Fink]]
 - [[Lina Ramona Vitkauskas]]
-- [[Peter Conners]]
+- [[Peter H. Conners]]
 - [[Ron Bayes]]
 - [[Ian Alexander Faring]]
 - [[Norman Lock]]
