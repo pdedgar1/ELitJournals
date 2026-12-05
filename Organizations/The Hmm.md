@@ -283,7 +283,7 @@
 | [[Laura Splan]]                       |
 | [[Laura U. Marks]]                    |
 | [[Lauren Alexander]]                  |
-| [[Lauren McCarthy]]                   |
+| [[Lauren Lee McCarthy]]                   |
 | [[Léa Cadieux]]                       |
 | [[Leana Boven]]                       |
 | [[Leendert Sonnevelt]]                |
@@ -509,7 +509,7 @@
 | [[Shumon Basar]]                      |
 | [[Silvia Dal Dosso]]                  |
 | [[Silvio Lorusso]]                    |
-| [[Simone Niquille]]                   |
+| [[Simone C. Niquille]]                   |
 | [[Simone Zeefuik]]                    |
 | [[Sjef van Beers]]                    |
 | [[Sjoerd ter Borg]]                   |

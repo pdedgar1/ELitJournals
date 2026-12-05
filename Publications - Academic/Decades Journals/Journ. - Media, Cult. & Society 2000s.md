@@ -749,7 +749,7 @@
 - [[Michael J. Barker]]
 - [[Simon Cottle]]
 - [[Paul K. Jones]]
-- [[Justin Smith]]
+- [[Justin E. H. Smith]]
 
 ### Vol. 30, Issue 2 (March 2008)
 

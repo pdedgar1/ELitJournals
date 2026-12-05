@@ -222,7 +222,7 @@
 [[Melissa Holmes]]
 [[Mercurial Lore]]
 [[Michael Simpson]]
-[[Michael Yang]]
+[[Michael W. Yang]]
 [[Mike Walczyk]]
 [[Mini Kim]]
 [[Moises Sanabria]]

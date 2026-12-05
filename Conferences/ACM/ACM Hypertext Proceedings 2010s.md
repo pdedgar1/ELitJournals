@@ -165,7 +165,7 @@ Presiding, [[Paul De Bra]], [[Kaj Grønbæk]]
 |[[Helen L. Ashman]]|
 |[[Michael Antunovic]]|
 |[[Satit Chaprasit]]|
-|[[Gavin Smith]]|
+|[[Gavin J. D. Smith]]|
 |[[Mark Truran]]|
 |[[Na Dai]]|
 |[[Xiaoguang Qi]]|
@@ -683,7 +683,7 @@ Presiding, [[Yeliz Yesilada]], [[Rosta Farzan]], [[Geert-Jan Houben]]
 - [[Duen Horng Chau]]
 - [[Ling Chen]]
 - [[Wen-Haw Chong]]
-- [[Jinwook Chung]]
+- [[Jinwook J. Chung]]
 - [[Walter Colombo]]
 - [[Glen Coppersmith]]
 - [[Timothy Cribbin]]

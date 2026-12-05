@@ -70,7 +70,7 @@ https://journals.sagepub.com/loi/CON?_gl=1*1n588xs*_up*MQ..*_ga*MjAxOTE5MDg0NS4x
 | [[Andreas Lieberoth]]                |
 | [[Andrew J. Wilson]]                  |
 | [[Andrew Kirton]]                    |
-| [[Andrew R. Schrock]]                   |
+| [[Andrew Richard Schrock]]                   |
 | [[Andrew Skuse]]                     |
 | [[Andrew West]]                      |
 | [[Aneta Podkalicka]]                 |

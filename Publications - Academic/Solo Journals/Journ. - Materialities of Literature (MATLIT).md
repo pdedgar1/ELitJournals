@@ -215,7 +215,7 @@ Nair Renata Amâncio
 | [[Nuno Miguel Neves]], [[Tiago Schwäbl]] |
 | [[Américo Rodrigues]]                    |
 | [[Alfredo Costa Monteiro]]               |
-| [[John Bennett]]                         |
+| [[John M. Bennett]]                         |
 | [[Juan Angel Italiano]]                  |
 | [[Luis Bravo]]                           |
 | [[AG Davis]]                             |

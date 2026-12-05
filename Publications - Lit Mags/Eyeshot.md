@@ -443,7 +443,7 @@
 - [[Steven Coy]]
 - [[Charles Ullmann]]
 - [[Tao Lin]]
-- [[Joey Comeau]]
+- [[Joey Mitchell Comeau]]
 - [[Jenny Bitner]]
 - [[J. Sallini-Genovese]]
 - [[Caroline Kepnes]]

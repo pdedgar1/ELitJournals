@@ -345,7 +345,7 @@ Source: [TWC Archives](https://journal.transformativeworks.org/index.php/twc/iss
 **Authors:**
 
 
-- [[D. Wilson]]
+- [[D. Harlan Wilson]]
 - [[Sharon Wheeler]]
 - [[Paul Mason]]
 - [[Staci Stutsman]]

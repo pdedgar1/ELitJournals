@@ -1,71 +1,104 @@
 #archive 
-CELL Member : French-language E-lit 
+#archive CELL Member : French-language E-lit
 
-### Translators 
-[[Joël Gauthier]]
-[[Mathieu Simoneau]]
-[[Benoit Bordeleau]]
-[[Gabriel Tremblay-Gaudette]]
-[[Amélie Paquet]]
-[[Moana Ladouceur]]
-[[Valérie Comtois]]
-### Authors 
- [[Joseph Weizenbaum]]
-[[Geof Huth]]
-[[Judy Malloy]]
-[[Judy Malloy]]
-[[Michael Joyce]]
-[[Jeffrey Shaw]], [[Dirk Groeneveld]], 
-[[William Gillespie]], [[Anaïs Guilet]]
-[[Clark Humphrey]]
-[[Sarah Smith]]
-[[Stuart Moulthrop]], - 
-[[David Blair]], = [[Sandra Dubé]]
-[[Michael Shumate]], = [[Mathieu Simoneau]]
-[[François Coulon]], 
-[[John McDaid]]
-[[Carolyn Guyer]]
-[[Rüdiger Kramm]], [[Christian Moeller]] 
-[[Jason Edward Lewis]]
-[[Michael Hart]] = [[Marianne Girard]]
-[[Ana Richardson]], [[Bernard Demiaux]], [[Valérie Comtois]]
-[[Ana Richardson]], [[Bernard Demiaux]], [[Valérie Comtois]]
-[[Jim Rosenberg]]
-[[Judy Malloy]]
-[[Mary-Kim Arnold]]
-[[J. Yellowlees Douglas]]
-[[Hans Bjordahl]]
-[[John Mark Ockerbloom]], 
-[[David Madore]], [[Simon Brousseau]]
-[[Thomas E. Dell]], 
-[[Deena Larsen]], [[Kathleen A. Turner-Suarez]], 
-[[Ana Richardson]], [[Bernard Demiaux]], [[Valérie Comtois]]
-[[Thierry Saint Joanis]], 
-[[anonymous]]
-[[Collectif]], 
-[[Ana Richardson]], [[Bernard Demiaux]], [[Valérie Comtois]]
-[[Kathy Mac]]
-[[Kathryn Cramer]]
-[[Alan Sondheim]]
-[[Antonio Muntadas]]
-[[Mathieu Simoneau]]
-[[Carl Steadman]]
-[[Adrianne Wortzel]]
-[[Rick Pryll]], [[Simon Brousseau]]
-[[Rei]]
-[[Pierre Perroud]], [[Amélie Paquet]]
-[[undefined]]
-[[Xander Mellish]], [[Mathieu Simoneau]]
-[[Sara Greenwald]], 
-[[Jake Harris]], [[Matthew K. Gray]], 
-[[Loss Pequeño Glazier]]
-[[Lisa Bode]]
-[[François Almaleh]],
-[[AntiRom Collective]], [[Paule Mackrous]]
-[[Simon Biggs]], [[Marianne Cloutier]]
-[[Karen Dermineur]], [[Grégory Chatonsky]]
-[[Robin Pettered]], [[Diane Caney]], [[Sandra Dubé]] , 
-[[Hervé Graumann]], 
-[[Hervé Graumann]]
-[[Ana Richardson]]
+### Translators
 
+- [[Joël Gauthier]]
+- [[Mathieu Simoneau]]
+- [[Benoit Bordeleau]]
+- [[Anaïs Guilet]]
+- [[Gabriel Gaudette]]
+- [[Sandra Dubé]]
+- [[Moana Ladouceur]]
+- [[Marianne Girard]]
+- [[Valérie Comtois]]
+- [[Amélie Paquet]]
+- [[Simon Brousseau]]
+- [[Paule Mackrous]]
+- [[Marianne Cloutier]]
+
+### 1966
+
+- [[Joseph Weizenbaum]]
+
+### 1986
+
+- [[Geof Huth]]
+- [[Judy Malloy]]
+
+### 1987
+
+- [[Michael Joyce]]
+
+### 1989
+
+- [[Dirk Groeneveld]]
+- [[Jeffrey Shaw]]
+
+### 1990
+
+- [[William Gillespie]]
+
+### 1991
+
+- [[David Blair]]
+- [[François Coulon]]
+- [[Clark Humphrey]]
+- [[Stuart Moulthrop]]
+- [[Michael Shumate]]
+- [[Sarah Smith]]
+
+### 1992
+
+- [[Bernard Demiaux]]
+- [[Carolyn Guyer]]
+- [[Michael Hart]]
+- [[Ruediger Kramm]]
+- [[Jason E. Lewis]]
+- [[John McDaid]]
+- [[Christian Moeller]]
+- [[Ana Richardson]]
+
+### 1993
+
+- [[Mary-Kim Arnold]]
+- [[Hans Bjordahl]]
+- [[Thomas E. Dell]]
+- [[Bernard Demiaux]]
+- [[J. Yellowlees Douglas]]
+- [[Thierry Saint Joanis]]
+- [[Deena Larsen]]
+- [[David Madore]]
+- [[Judy Malloy]]
+- [[John Mark Ockerbloom]]
+- [[Ana Richardson]]
+- [[Jim Rosenberg]]
+- [[Kathleen A. Turner-Suarez]]
+
+### 1994
+
+- [[François Almaleh]]
+- [[Simon Biggs]]
+- [[Lisa Bode]]
+- [[Diane Caney]]
+- [[Grégory Chatonsky]]
+- [[AntiRom Collective]]
+- [[Kathryn Cramer]]
+- [[Bernard Demiaux]]
+- [[Karen Dermineur]]
+- [[Loss Pequeño Glazier]]
+- [[Hervé Graumann]]
+- [[Matthew K. Gray]]
+- [[Sara Greenwald]]
+- [[Jake Harris]]
+- [[Kathy Mac]]
+- [[Xander Mellish]]
+- [[Antonio Muntadas]]
+- [[Pierre Perroud]]
+- [[Robin Pettered]]
+- [[Rick Pryll]]
+- [[Rei]]
+- [[Ana Richardson]]
+- [[Alan Sondheim]]
+- [[Carl Steadman]]
+- [[Adrianne Wortzel]]

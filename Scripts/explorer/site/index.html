@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Lit Polar Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a scholar's atlas — calm, exact, room to read.
+   IDEA: a polar projection. ELO + E-Poetry is the pole; folder categories are territories; latitude = shared contributors.
+   PICTURE: one large circular map, canvas-drawn; a second mode facets the six data clusters as small polar maps.
+   COLOUR and TYPE: ice-white ground, deep polar ink, three validated cluster hues + gray. Newsreader titles, IBM Plex Sans text.
+   LAYOUT: finding as title, controls in one row, map left, reading panel right; stacks under 900px. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b1118);--ink:light-dark(#0d1b2a,#e8eef5);--muted:light-dark(#5b6878,#97a3b2);
+  --line:light-dark(#dfe5ec,#223040);--panel:light-dark(#f4f7fa,#111a24);--wedge:light-dark(#f1f5f9,#0f1822);
+  --c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);
+  --other:light-dark(#9aa5b1,#5d6b7a);
+  --t-lit:light-dark(#d64545,#d64545);--t-awd:light-dark(#ef8a17,#e07a0e);--t-con:light-dark(#d4a800,#b89100);--t-elo:light-dark(#8a6d00,#d8b84a);
+  --t-org:light-dark(#6cc24a,#5bb03a);--t-aca:light-dark(#5fb4f0,#4ea3e0);--t-ant:light-dark(#3a7cc2,#3a7cc2);--t-ppl:light-dark(#4b3fb5,#6a5fe0);
+  --t-arc:light-dark(#9b4dca,#a65fd6);--t-art:light-dark(#ec6fae,#dc5f9e);--t-uns:light-dark(#9aa5b1,#5d6b7a);--person:light-dark(#0d1b2a,#e8eef5);--hi:light-dark(#d1243a,#ff6b7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(3vw,14px);max-width:1680px;margin:0 auto}
+h1{font:600 clamp(28px,3.6vw,44px)/1.08 Newsreader,Georgia,serif;margin:0 0 10px;text-wrap:balance;max-width:24em}
+.lede{color:var(--muted);max-width:62em;margin:0 0 18px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 0;border-block:1px solid var(--line);margin-bottom:16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:none;color:var(--ink);padding:0 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+label.ctl{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+select,input[type=search]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:0 10px}
+input[type=range]{accent-color:var(--ink);width:120px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--c0);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;width:100%;aspect-ratio:1/1;max-height:94vh;background:var(--bg);border-radius:12px}
+.fig:fullscreen{max-height:none;border-radius:0}
+.zoom{position:sticky;float:right;top:10px;margin:10px 10px 0 0;display:flex;gap:6px;z-index:2}
+.fig.multi .zoom{position:absolute;right:10px;bottom:10px;top:auto;margin:0}
+.zoom button{font:inherit;font-size:18px;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer}
+.zoom .w{font-size:12px}
+.legend button{font:inherit;font-size:13px;background:none;border:1px solid transparent;border-radius:999px;color:var(--ink);padding:4px 10px;min-height:32px;cursor:pointer}
+.legend button[aria-pressed=true]{border-color:var(--ink)}
+.legend button[aria-pressed=false].off{opacity:.45}
+.hint{font-size:13px;color:var(--muted);margin:6px 0 0}
+.fig.multi{aspect-ratio:auto;max-height:none}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 20px rgb(0 0 0/.12);border-radius:8px;padding:6px 10px;font-size:13px;max-width:260px;z-index:3}
+.tip b{display:block;font-weight:500}
+.side{background:var(--panel);border-radius:12px;padding:18px;position:sticky;top:12px}
+.side h2{font:600 22px/1.15 Newsreader,Georgia,serif;margin:0 0 4px}
+.side .meta{color:var(--muted);font-size:14px;margin:0 0 12px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin:0 0 14px}
+.facts dt{color:var(--muted)}.facts dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.side ol{margin:0;padding:0 0 0 2.2em;font-size:14px;max-height:340px;overflow:auto}
+.side li button{font:inherit;background:none;border:0;color:var(--ink);text-align:left;padding:3px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.side li span{color:var(--muted);font-variant-numeric:tabular-nums}
+.results{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.results button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:4px 10px;min-height:32px;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-top:12px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.notes{color:var(--muted);font-size:14px;max-width:70em;margin-top:20px}
+.notes summary{cursor:pointer;color:var(--ink)}
+.status{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>How far is each venue from the pole of electronic literature?</h1>
+  <p class="lede">The center is ELO and E-Poetry: the eight ELO venues plus E-Poetry. Each venue sits as close to it as the share of its contributors who have also appeared there. Colors are the README's territories (the vault's folders) and dot size is the number of contributors. <b>Territories</b> slices the circle by folder; <b>Neighborhoods</b> slices it by communities found in shared contributors, with similar venues side by side. Scroll, pinch or use the buttons to zoom; names appear as you get closer.</p>
+
+  <div class="bar" role="toolbar" aria-label="Map controls">
+    <div class="seg" aria-label="View">
+      <button type="button" id="v-terr" aria-pressed="true">Territories</button>
+      <button type="button" id="v-hood" aria-pressed="false">Neighborhoods</button>
+      <button type="button" id="v-donut" aria-pressed="false">Donuts</button>
+    </div>
+    <div class="seg" aria-label="Neighborhood detail">
+      <button type="button" id="l-coarse" aria-pressed="true">Coarse</button>
+      <button type="button" id="l-medium" aria-pressed="false">Medium</button>
+      <button type="button" id="l-fine" aria-pressed="false">Fine</button>
+    </div>
+    <div class="seg" aria-label="Nodes">
+      <button type="button" id="n-venues" aria-pressed="true">Venues</button>
+      <button type="button" id="n-people" aria-pressed="false">+ people</button>
+    </div>
+    <label class="ctl" id="minwrap" hidden>People at <input type="range" id="minv" min="2" max="10" value="3" aria-label="Minimum venues per person"> <span id="minlbl">3+</span> venues</label>
+    <label class="ctl">Links into notes <select id="bl" aria-label="Count links into notes"><option value="all">Both ways (all notes)</option><option value="people">People &amp; programs only</option><option value="off">Off (outgoing only)</option></select></label>
+    <label class="ctl">Spotlight <select id="spot"><option value="">All neighborhoods</option></select></label>
+    <label class="ctl" style="flex:1 1 220px"><input type="search" id="q" placeholder="Find a venue or person" aria-label="Find a venue or person" style="width:100%"></label>
+  </div>
+  <div class="results" id="results"></div>
+
+  <div class="grid">
+    <div>
+      <div class="fig" id="fig"><div class="zoom"><button type="button" id="z-in" aria-label="Zoom in">+</button><button type="button" id="z-out" aria-label="Zoom out">−</button><button type="button" id="z-reset" aria-label="Reset zoom" class="w">Reset</button><button type="button" id="z-full" aria-label="Full screen" class="w">Full</button></div><canvas id="cv" role="img" aria-label="Polar map of e-lit venues by distance from ELO and E-Poetry"></canvas><div class="tip" id="tip" hidden></div></div>
+      <div class="legend" id="legend" aria-label="Territories: click to highlight"></div>
+      <p class="hint">Click a territory to highlight it. Drag to pan. Hover a slice's rim for its name.</p>
+      <p class="status" id="status">Loading the network…</p>
+    </div>
+    <aside class="side" id="side" aria-live="polite">
+      <h2 id="s-title">Pick a dot</h2>
+      <p class="meta" id="s-meta">Hover for a name; click a venue or person to see who and what it connects to.</p>
+      <dl class="facts" id="s-facts"></dl>
+      <p class="meta" id="s-listh" hidden></p>
+      <ol id="s-list"></ol>
+    </aside>
+  </div>
+
+  <details class="notes">
+    <summary>How the map is made</summary>
+    <p><b>Distance:</b> for each venue, the share of its contributors who also appear at any pole venue. The radius uses the square root of that share, so the many venues with low overlap spread out instead of piling up at the rim. Rings mark 50%, 25%, 10% and 2.5% overlap. Pole venues sit in the center circle.</p>
+    <p><b>Neighborhoods:</b> Louvain communities on shared-contributor overlap (Jaccard), at three resolutions: coarse (5 communities), medium (20) and fine (25). Communities under four venues are pooled as "Small groups". Slices are arranged around the full circle so that every pair of neighbors, the last and first included, is as similar as possible, where similarity is the overlap (Jaccard) of the two communities' contributors. Coarse is solved exactly; medium and fine by a search from 300 random starting orders. Inside a slice, venues sharing the most people sit together, turned so each end faces the neighboring slice it overlaps most. "Small groups" is placed wherever its contributors fit best. Titles were reviewed by P.D. Edgar.</p>
+    <p><b>People:</b> bridge people only (a byline at two or more venues). Each person sits at the average position of their venues.</p>
+    <p><b>Colors:</b> the README's Obsidian color groups, by folder: red literary magazines, orange awards, yellow conferences, dark yellow the ELO Conference, light green organizations, light blue academic publications (journals, books, blogs, presses, podcasts), steel blue anthologies, indigo people and labs, purple archives, pink art magazines, gray unspecified. Some neighboring hues are close; position and the tooltip carry the territory too.</p>
+    <p><b>Donuts:</b> one per neighborhood at the chosen detail level; the core is the neighborhood's most central venue (betweenness), with the rest in rings by centrality.</p>
+    <p><b>Source:</b> the ELitJournals vault (Scripts/graph_data.json), cleaned of venue names linked as people. Venues with fewer than 10 contributors are drawn faded.</p>
+  </details>
+</main>
+<span id="probe" hidden></span>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const cv = $('cv'), fig = $('fig'), tip = $('tip'), ctx = cv.getContext('2d');
+const REF = 400, RINGS = [0.5, 0.25, 0.1, 0.025], LEVELS = ['coarse', 'medium', 'fine'];
+const TERR = [['Literary Magazines','lit'],['Awards','awd'],['Conferences','con'],['ELO Conference','elo'],['Organizations','org'],['Academic Publications','aca'],['Anthologies','ant'],['People + Labs','ppl'],['Archives','arc'],['Art Magazines','art'],['Unspecified','uns']];
+const TKEY = Object.fromEntries(TERR);
+const st = {links: 'all', view: 'terr', level: 'coarse', nodes: 'venues', minv: 3, spot: '', terr: '', sel: null};
+let B, P0, D, N, V, P, LAY = {}, SLICE = {}, DON = {}, pts = [], wedgeHits = [], qt = null, zt = d3.zoomIdentity, raf = 0;
+const redraw = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw(); }); };
+const distOf = (v) => v.pole ? 0.07 : 0.16 + 0.84 * (1 - Math.sqrt(v.s));
+const sizeOf = (v) => 2.5 + Math.sqrt(v.p) * 0.42;
+const fmt = d3.format(','), pct = d3.format('.0%');
+
+function colors() {
+  const pr = $('probe'), out = {};
+  pr.hidden = false;
+  for (const k of ['ink','muted','line','wedge','bg','person','hi', ...TERR.map(t => 't-' + t[1])]) { pr.style.color = `var(--${k})`; out[k] = getComputedStyle(pr).color; }
+  pr.hidden = true; return out;
+}
+const vColor = (v, C) => C['t-' + (TKEY[v.g] || 'uns')];
+
+async function getJSON(url, label) {
+  const res = await fetch(url), rd = res.body.getReader(); let got = 0; const parts = [];
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; $('status').textContent = `Loading ${label}… ${(got / 1e6).toFixed(1)} MB`; }
+  const buf = new Uint8Array(got); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+// ---- block: polar layout from an ordered list of groups (pole venues stay in the center)
+function polarLayout(groups) {
+  const gs = groups.map(g => ({...g, venues: g.venues.filter(i => !V[i].pole)})).filter(g => g.venues.length);
+  const gap = 0.018, total = d3.sum(gs, g => g.venues.length), span = 2 * Math.PI - gap * gs.length;
+  let a0 = -Math.PI / 2; const ang = new Float64Array(V.length);
+  for (const g of gs) {
+    g.a0 = a0; g.a1 = a0 + span * g.venues.length / total; a0 = g.a1 + gap;
+    g.venues.forEach((i, j) => { ang[i] = g.a0 + (g.a1 - g.a0) * (j + 0.5) / g.venues.length; });
+  }
+  const poles = V.map((v, i) => i).filter(i => V[i].pole);
+  poles.forEach((i, j) => { ang[i] = -Math.PI / 2 + 2 * Math.PI * j / poles.length; });
+  const nodes = V.map((v, i) => { const r = distOf(v), tx = Math.cos(ang[i]) * r * REF, ty = Math.sin(ang[i]) * r * REF; return {tx, ty, x: tx, y: ty, rr: sizeOf(v)}; });
+  const sim = d3.forceSimulation(nodes).stop()
+    .force('x', d3.forceX(d => d.tx).strength(0.3)).force('y', d3.forceY(d => d.ty).strength(0.3))
+    .force('c', d3.forceCollide(d => d.rr + 0.8).iterations(2));
+  for (let t = 0; t < 260; t++) sim.tick();
+  const px = new Float32Array(P.length), py = new Float32Array(P.length);
+  P.forEach((p, k) => {
+    let sx = 0, sy = 0, dr = 0;
+    for (const i of p.v) { sx += Math.cos(ang[i]); sy += Math.sin(ang[i]); dr += distOf(V[i]); }
+    const a = Math.atan2(sy, sx) + ((p.h & 1023) / 1023 - 0.5) * 0.05, r = dr / p.v.length + (((p.h >> 10) & 255) / 255 - 0.5) * 0.02;
+    px[k] = Math.cos(a) * r * REF; py[k] = Math.sin(a) * r * REF;
+  });
+  return {wedges: gs, vx: nodes.map(d => d.x), vy: nodes.map(d => d.y), px, py};
+}
+
+// ---- block: donut positions for one level (core = most central, others in 3 rings by centrality)
+function donutLayout(groups) {
+  return groups.map(g => {
+    const vs = [...g.venues].sort((a, b) => V[b].b - V[a].b || V[b].p - V[a].p), pos = new Map();
+    pos.set(vs[0], [0, 0]);
+    const rest = vs.slice(1), c1 = Math.ceil(rest.length * 0.2), c2 = Math.ceil(rest.length * 0.55);
+    [rest.slice(0, c1), rest.slice(c1, c2), rest.slice(c2)].forEach((ring, ri) => {
+      ring.sort((a, b) => d3.ascending(V[a].g, V[b].g));
+      ring.forEach((i, j) => { const a = -Math.PI / 2 + 2 * Math.PI * (j + 0.5) / ring.length, r = (ri + 1) / 3.4; pos.set(i, [Math.cos(a) * r, Math.sin(a) * r]); });
+    });
+    return {title: g.title, key: g.key, core: vs[0], pos};
+  });
+}
+
+// ---- block: links into notes, counted both ways (Obsidian-style), applied in the browser
+function applyLinks(mode) {
+  st.links = mode; V = D.venues;
+  for (const v of V) { v.p = v.p0; v.q = v.q0; v.back = 0; }
+  const extra = []; let poleAdd = 0;
+  for (const e of B) {
+    const note = V[e.n];
+    if (mode === 'off' || (mode === 'people' && !['People + Labs', 'Unspecified'].includes(note.g))) continue;
+    const mem = [...new Set([...e.f, e.n])].sort((a, b) => a - b), isPole = mem.some(i => V[i].pole);
+    note.back = e.f.length;
+    for (const i of mem) { V[i].p += 1; if (isPole) V[i].q += 1; }
+    if (isPole) poleAdd++;
+    if (mem.length >= 2) extra.push({n: note.n, v: mem, a: isPole, y: null, yr: null, note: true});
+  }
+  for (const v of V) v.s = v.pole ? 1 : (v.p ? v.q / v.p : 0);
+  D.people = [...P0, ...extra]; st.poleN = D.polePeople0 + poleAdd; st.extra = extra.length;
+  prepare();
+}
+
+function prepare() {
+  V = D.venues; P = D.people;
+  for (const p of P) { let h = 0; for (const ch of p.n) h = (h * 31 + ch.charCodeAt(0)) | 0; p.h = h; }
+  const terrGroups = TERR.map(([t]) => ({key: 't:' + t, title: t, venues: V.map((v, i) => i).filter(i => V[i].g === t).sort((a, b) => d3.ascending(V[a].c, V[b].c) || V[b].p - V[a].p)})).filter(g => g.venues.length);
+  LAY.terr = polarLayout(terrGroups);
+  for (const l of LEVELS) {
+    LAY[l] = polarLayout(N[l]); DON[l] = donutLayout(N[l]);
+    SLICE[l] = new Array(V.length); N[l].forEach((g, gi) => g.venues.forEach(i => { SLICE[l][i] = gi; }));
+  }
+  for (const v of V) v.nb = new Map();
+  for (const p of P) for (const i of p.v) for (const j of p.v) if (i !== j) V[i].nb.set(j, (V[i].nb.get(j) || 0) + 1);
+  V.forEach((v, i) => { v.rank = 0; }); const byB = V.map((v, i) => i).sort((a, b) => V[b].b - V[a].b); byB.forEach((i, r) => { V[i].rank = r + 1; });
+}
+
+const sliceTitle = (i) => N[st.level][SLICE[st.level][i]].title;
+const visiblePeople = () => st.nodes === 'people' && st.view !== 'donut' ? P.map((p, k) => k).filter(k => P[k].v.length >= st.minv) : [];
+const dim = (i) => (st.spot !== '' && String(SLICE[st.level][i]) !== st.spot) || (st.terr !== '' && V[i].g !== st.terr);
+
+function size() {
+  const dpr = window.devicePixelRatio || 1, W = fig.clientWidth;
+  let H;
+  if (st.view === 'donut') { const cols = W > 640 ? 3 : 2; H = Math.ceil(DON[st.level].length / cols) * (W / cols + 28); fig.style.height = H + 'px'; }
+  else { fig.style.height = ''; H = fig.clientHeight; }
+  cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return {W, H};
+}
+
+function draw() {
+  if (!D) return;
+  const {W, H} = size(), C = colors();
+  ctx.clearRect(0, 0, W, H); pts = []; wedgeHits = [];
+  ctx.font = '12px "IBM Plex Sans", system-ui, sans-serif';
+  if (st.view === 'donut') drawDonuts(W, H, C); else drawPolar(W, H, C);
+  qt = d3.quadtree().x(d => d.sx).y(d => d.sy).addAll(pts);
+}
+
+function selection() {
+  const s = st.sel;
+  if (!s) return {lit: null};
+  if (s.t === 'v') return {v: s.i, lit: new Set([s.i, ...V[s.i].nb.keys()])};
+  return {p: s.k, lit: new Set(P[s.k].v)};
+}
+
+function drawPolar(W, H, C) {
+  const lay = LAY[st.view === 'terr' ? 'terr' : st.level];
+  const titleOf = (w) => w.title + ` (${w.venues.length})`;
+  const lw = W < 520 ? 0 : Math.min(170, d3.max(lay.wedges, w => ctx.measureText(titleOf(w)).width));
+  const padX = W < 520 ? 22 : Math.min(lw + 14, W * 0.17), padY = W < 520 ? 22 : 30;
+  const cx = W / 2, cy = H / 2, k = Math.min(W / 2 - padX, H / 2 - padY) / REF, sc = Math.max(0.55, k), zs = Math.sqrt(zt.k), R = REF * k;
+  ctx.save(); ctx.translate(zt.x, zt.y); ctx.scale(zt.k, zt.k);
+  lay.wedges.forEach((w, i) => { ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, R, w.a0, w.a1); ctx.closePath(); ctx.fillStyle = i % 2 ? C.bg : C.wedge; ctx.fill(); });
+  ctx.strokeStyle = C.line; ctx.fillStyle = C.muted; ctx.textAlign = 'left';
+  for (const s of [0, ...RINGS]) {
+    const r = (0.16 + 0.84 * (1 - Math.sqrt(s))) * R;
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.lineWidth = 1 / zt.k; ctx.stroke();
+    if (W >= 520 && s) { ctx.font = `${12 / zt.k}px "IBM Plex Sans", system-ui, sans-serif`; ctx.fillText(`${s * 100}%`, cx + 4 / zt.k, cy - r - 3 / zt.k); }
+  }
+  ctx.beginPath(); ctx.arc(cx, cy, 0.12 * R, 0, 2 * Math.PI); ctx.fillStyle = C.ink; ctx.globalAlpha = 0.08; ctx.fill(); ctx.globalAlpha = 1;
+  ctx.restore();
+  const X = (x) => zt.applyX(cx + x * k), Y = (y) => zt.applyY(cy + y * k);
+  // slice labels at the rim (collision-checked); every slice is also hoverable at the rim
+  ctx.font = '12px "IBM Plex Sans", system-ui, sans-serif'; ctx.fillStyle = C.ink; const wb = [];
+  for (const w of lay.wedges) wedgeHits.push({a0: w.a0, a1: w.a1, title: titleOf(w)});
+  for (const w of [...lay.wedges].sort((a, b) => b.venues.length - a.venues.length)) {
+    const a = (w.a0 + w.a1) / 2, x = zt.applyX(cx + Math.cos(a) * R) + Math.cos(a) * 10, y = zt.applyY(cy + Math.sin(a) * R) + Math.sin(a) * 10;
+    if (W < 520 || x < 0 || x > W || y < 0 || y > H) continue;
+    let t = titleOf(w); if (ctx.measureText(t).width > 170) { while (ctx.measureText(t + '…').width > 170) t = t.slice(0, -1); t += '…'; }
+    const tw = ctx.measureText(t).width;
+    const al = Math.cos(a) > 0.2 ? 'left' : Math.cos(a) < -0.2 ? 'right' : 'center', bl = Math.sin(a) > 0.2 ? 'top' : Math.sin(a) < -0.2 ? 'bottom' : 'middle';
+    const x0 = al === 'left' ? x : al === 'right' ? x - tw : x - tw / 2, y0 = bl === 'top' ? y : bl === 'bottom' ? y - 14 : y - 7, b = [x0 - 3, y0 - 2, x0 + tw + 3, y0 + 16];
+    if (wb.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]))) continue;
+    wb.push(b); ctx.textAlign = al; ctx.textBaseline = bl; ctx.fillText(t, x, y);
+  }
+  ctx.textBaseline = 'alphabetic';
+  st.geom = {cx, cy, R, k};
+  const S = selection();
+  // people
+  const vp = visiblePeople(), pr = Math.max(1, 1.3 * sc * zs);
+  ctx.fillStyle = C.person;
+  for (const kk of vp) {
+    const p = P[kk], lit = S.v != null ? p.v.includes(S.v) : S.p === kk;
+    ctx.globalAlpha = st.sel ? (lit ? 0.9 : 0.06) : 0.28;
+    const sx = X(lay.px[kk]), sy = Y(lay.py[kk]);
+    ctx.fillRect(sx - pr / 2, sy - pr / 2, pr, pr);
+    pts.push({sx, sy, r: 4, t: 'p', k: kk});
+  }
+  ctx.globalAlpha = 1;
+  // links
+  if (st.sel) {
+    const [fx, fy] = S.v != null ? [lay.vx[S.v], lay.vy[S.v]] : [lay.px[S.p], lay.py[S.p]];
+    const tos = S.v != null ? [...V[S.v].nb].sort((a, b) => b[1] - a[1]).slice(0, 15).map(([j]) => j) : P[S.p].v;
+    ctx.strokeStyle = C.hi; ctx.lineWidth = 1.2; ctx.globalAlpha = 0.6;
+    for (const j of tos) { ctx.beginPath(); ctx.moveTo(X(fx), Y(fy)); ctx.lineTo(X(lay.vx[j]), Y(lay.vy[j])); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+  }
+  // venues
+  V.forEach((v, i) => {
+    const sx = X(lay.vx[i]), sy = Y(lay.vy[i]), r = v.rr ? v.rr : sizeOf(v), rad = sizeOf(v) * sc * zs;
+    ctx.globalAlpha = (S.lit && !S.lit.has(i)) || dim(i) ? 0.15 : v.p < 10 ? 0.45 : 0.92;
+    ctx.beginPath(); ctx.arc(sx, sy, rad, 0, 2 * Math.PI); ctx.fillStyle = vColor(v, C); ctx.fill();
+    ctx.lineWidth = 1.5; ctx.strokeStyle = C.bg; ctx.stroke();
+    if (S.v === i) { ctx.lineWidth = 2.5; ctx.strokeStyle = C.hi; ctx.stroke(); }
+    pts.push({sx, sy, r: rad + 3, t: 'v', i});
+  });
+  ctx.globalAlpha = 1;
+  const minP = (W < 520 ? 900 : 400) / Math.pow(zt.k, 2);
+  labels(V.map((v, i) => i).filter(i => V[i].pole || V[i].p >= minP || S.v === i || zt.k >= 5), i => [X(lay.vx[i]), Y(lay.vy[i]), sizeOf(V[i]) * sc * zs], C, W, H, wb);
+}
+
+function drawDonuts(W, H, C) {
+  const cols = W > 640 ? 3 : 2, cw = W / cols, ch = cw + 28, S = selection();
+  DON[st.level].forEach((dn, n) => {
+    const ox = (n % cols) * cw, oy = Math.floor(n / cols) * ch;
+    const cx = zt.applyX(ox + cw / 2), cy = zt.applyY(oy + 28 + cw / 2), R = (cw / 2 - 18) * zt.k, zs = Math.sqrt(zt.k), sc = Math.max(0.45, cw / 420);
+    ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.font = '500 13px "IBM Plex Sans", system-ui, sans-serif';
+    let t = `${dn.title} · ${dn.pos.size}`; while (ctx.measureText(t).width > cw * zt.k - 12 && t.length > 8) t = t.slice(0, -2) + '…';
+    ctx.fillText(t, cx, zt.applyY(oy + 18));
+    ctx.font = '12px "IBM Plex Sans", system-ui, sans-serif'; ctx.strokeStyle = C.line; ctx.lineWidth = 1;
+    for (const f of [1, 2, 3]) { ctx.beginPath(); ctx.arc(cx, cy, R * f / 3.4, 0, 2 * Math.PI); ctx.stroke(); }
+    const lab = [];
+    for (const [i, [dx, dy]] of dn.pos) {
+      const v = V[i], sx = cx + dx * R, sy = cy + dy * R, r = Math.min(sizeOf(v) * sc * zs * (i === dn.core ? 1 : 0.6), R * (i === dn.core ? 0.14 : 0.08));
+      ctx.globalAlpha = (S.lit && !S.lit.has(i)) || (st.terr !== '' && v.g !== st.terr) ? 0.12 : v.p < 10 ? 0.45 : 0.9;
+      ctx.beginPath(); ctx.arc(sx, sy, r, 0, 2 * Math.PI); ctx.fillStyle = vColor(v, C); ctx.fill();
+      ctx.lineWidth = 1.5; ctx.strokeStyle = C.bg; ctx.stroke();
+      if (S.v === i) { ctx.lineWidth = 2.5; ctx.strokeStyle = C.hi; ctx.stroke(); }
+      pts.push({sx, sy, r: r + 3, t: 'v', i});
+      if (i === dn.core || v.p >= 600 / Math.pow(zt.k, 2) || zt.k >= 4) lab.push([i, sx, sy, r]);
+    }
+    ctx.globalAlpha = 1;
+    const m = new Map(lab.map(l => [l[0], l]));
+    labels(lab.map(l => l[0]), i => m.get(i).slice(1), C, W, H);
+  });
+}
+
+function labels(list, pos, C, W, H, taken) {
+  const boxes = taken ? [...taken] : [];
+  ctx.textAlign = 'left'; ctx.lineWidth = 3; ctx.font = '12px "IBM Plex Sans", system-ui, sans-serif';
+  for (const i of list.sort((a, b) => V[b].p - V[a].p)) {
+    const [x, y, r] = pos(i);
+    if (x < -20 || x > W + 20 || y < -10 || y > H + 10) continue;
+    const n = V[i].n, t = n.length > 26 ? n.slice(0, 24) + '…' : n, w = ctx.measureText(t).width;
+    let lx = x + r + 3; if (lx + w > W - 4) lx = x - r - 3 - w;
+    const b = [lx - 2, y - 9, lx + w + 2, y + 5];
+    if (boxes.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]))) continue;
+    boxes.push(b);
+    ctx.strokeStyle = C.bg; ctx.strokeText(t, lx, y + 4); ctx.fillStyle = C.ink; ctx.fillText(t, lx, y + 4);
+  }
+}
+
+function hit(ev) {
+  const b = cv.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top;
+  let best = null, bd = Infinity;
+  if (qt) qt.visit((node, x0, y0, x1, y1) => {
+    if (!node.length) { let d = node; do { const p = d.data, dd = Math.hypot(p.sx - x, p.sy - y), score = dd - (p.t === 'v' ? 3 : 0); if (dd <= p.r && score < bd) { bd = score; best = p; } } while ((d = d.next)); }
+    return x0 > x + 24 || x1 < x - 24 || y0 > y + 24 || y1 < y - 24;
+  });
+  if (best) return {h: best, x, y};
+  if (st.view !== 'donut' && st.geom) {   // rim of a slice: name the slice
+    const {cx, cy, R} = st.geom, px = (x - zt.x) / zt.k, py = (y - zt.y) / zt.k, d = Math.hypot(px - cx, py - cy);
+    if (d > R * 0.78 && d < R * 1.08) {
+      let a = Math.atan2(py - cy, px - cx); if (a < -Math.PI / 2) a += 2 * Math.PI;
+      const w = wedgeHits.find(w => a >= w.a0 && a <= w.a1);
+      if (w) return {h: {t: 'w', title: w.title}, x, y};
+    }
+  }
+  return null;
+}
+
+function showTip(r) {
+  if (!r) { tip.hidden = true; return; }
+  tip.replaceChildren();
+  const b = document.createElement('b'), s = document.createElement('div');
+  if (r.h.t === 'v') { const v = V[r.h.i]; b.textContent = v.n; s.textContent = `${v.g}${v.c !== v.g ? ' · ' + v.c : ''} · ${fmt(v.p)} contributors · ${v.pole ? 'pole venue' : pct(v.s) + ' overlap'} · ${sliceTitle(r.h.i)}`; }
+  else if (r.h.t === 'p') { const p = P[r.h.k]; b.textContent = p.n; s.textContent = `${p.v.length} venues${p.a ? ' · has appeared at the pole' : ''}`; }
+  else { b.textContent = r.h.title; s.textContent = st.view === 'terr' ? 'Territory' : `Neighborhood · ${st.level}`; }
+  tip.append(b, s); tip.hidden = false;
+  tip.style.left = Math.min(r.x + 14, fig.clientWidth - 270) + 'px'; tip.style.top = (r.y + 14) + 'px';
+}
+
+function select(s) {
+  st.sel = s; draw();
+  const facts = $('s-facts'), list = $('s-list'); facts.replaceChildren(); list.replaceChildren();
+  const fact = (k, v) => { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = k; dd.textContent = v; facts.append(dt, dd); };
+  const item = (label, n, fn) => { const li = document.createElement('li'), bt = document.createElement('button'), sp = document.createElement('span'); bt.type = 'button'; bt.textContent = label; bt.addEventListener('click', fn); sp.textContent = n == null ? '' : ` ${n}`; li.append(bt, sp); list.append(li); };
+  if (!s) { $('s-title').textContent = 'Pick a dot'; $('s-meta').textContent = 'Hover for a name; click a venue or person to see who and what it connects to.'; $('s-listh').hidden = true; return; }
+  if (s.t === 'v') {
+    const v = V[s.i];
+    $('s-title').textContent = v.n; $('s-meta').textContent = `${v.g} · ${v.c}`;
+    fact('Contributors', fmt(v.p)); fact('Overlap with pole', v.pole ? 'pole venue' : d3.format('.1%')(v.s));
+    fact('Betweenness rank', `${v.rank} of ${V.length}`); if (v.back) fact('Linked from other notes', v.back); fact('Start year', v.yr ?? 'undated');
+    for (const l of LEVELS) fact(`Neighborhood (${l})`, N[l][SLICE[l][s.i]].title);
+    $('s-listh').hidden = false; $('s-listh').textContent = 'Shares the most bridge people with:';
+    [...v.nb].sort((a, b) => b[1] - a[1]).slice(0, 15).forEach(([j, n]) => item(V[j].n, n, () => select({t: 'v', i: j})));
+  } else {
+    const p = P[s.k];
+    $('s-title').textContent = p.n; $('s-meta').textContent = (p.note ? 'A note in the vault, counted where other notes link to it. ' : '') + (p.a ? 'Has appeared at ELO or E-Poetry' : 'Not seen at ELO or E-Poetry');
+    fact('Venues', p.v.length); fact('First year seen', p.yr ?? '—');
+    $('s-listh').hidden = false; $('s-listh').textContent = 'Appears at:';
+    [...p.v].sort((a, b) => (V[b].pole - V[a].pole) || (V[b].s - V[a].s)).forEach(i => item(V[i].n, V[i].pole ? '· pole' : `· ${pct(V[i].s)}`, () => select({t: 'v', i})));
+  }
+}
+
+function search() {
+  const q = $('q').value.trim().toLowerCase(), box = $('results'); box.replaceChildren();
+  if (q.length < 2 || !D) return;
+  const hits = [...V.map((v, i) => ({label: v.n, go: () => select({t: 'v', i})})).filter(h => h.label.toLowerCase().includes(q)).slice(0, 6),
+                ...P.map((p, k) => k).filter(k => P[k].n.toLowerCase().includes(q)).slice(0, 8).map(k => ({label: P[k].n, go: () => { if (st.nodes === 'venues' && st.view !== 'donut') setNodes('people'); select({t: 'p', k}); }}))];
+  for (const h of hits) { const b = document.createElement('button'); b.type = 'button'; b.textContent = h.label; b.addEventListener('click', h.go); box.append(b); }
+}
+
+function press(ids, on) { for (const id of ids) $(id).setAttribute('aria-pressed', id === on); }
+function spotOptions() {
+  const sp = $('spot'), keep = sp.options[0]; sp.replaceChildren(keep);
+  N[st.level].forEach((g, gi) => { const o = document.createElement('option'); o.value = String(gi); o.textContent = `${g.title} (${g.venues.length})`; sp.append(o); });
+  st.spot = ''; sp.value = '';
+}
+const zoom = d3.zoom().scaleExtent([1, 14]).clickDistance(4).on('zoom', (e) => { zt = e.transform; redraw(); });
+d3.select(cv).call(zoom).on('dblclick.zoom', null);
+const resetZoom = () => d3.select(cv).call(zoom.transform, d3.zoomIdentity);
+function setView(v) { st.view = v; press(['v-terr', 'v-hood', 'v-donut'], 'v-' + v); fig.classList.toggle('multi', v === 'donut'); $('minwrap').hidden = st.nodes !== 'people' || v === 'donut'; resetZoom(); draw(); }
+function setLevel(l) { st.level = l; press(['l-coarse', 'l-medium', 'l-fine'], 'l-' + l); spotOptions(); if (st.view !== 'terr') resetZoom(); draw(); }
+function setNodes(n) { st.nodes = n; press(['n-venues', 'n-people'], 'n-' + n); $('minwrap').hidden = n !== 'people' || st.view === 'donut'; draw(); }
+
+function legend() {
+  const L = $('legend'); L.replaceChildren();
+  const n = d3.rollup(V, a => a.length, v => v.g);
+  for (const [name, key] of TERR) {
+    if (!n.get(name)) continue;
+    const b = document.createElement('button'), i = document.createElement('i');
+    b.type = 'button'; b.setAttribute('aria-pressed', 'false'); i.className = 'sw'; i.style.background = `var(--t-${key})`;
+    b.append(i, `${name} (${n.get(name)})`);
+    b.addEventListener('click', () => { st.terr = st.terr === name ? '' : name; for (const o of L.querySelectorAll('button')) { const on = o === b && st.terr !== ''; o.setAttribute('aria-pressed', on); o.classList.toggle('off', st.terr !== '' && !on); } draw(); });
+    L.append(b);
+  }
+}
+
+['terr', 'hood', 'donut'].forEach(v => $('v-' + v).addEventListener('click', () => setView(v)));
+LEVELS.forEach(l => $('l-' + l).addEventListener('click', () => setLevel(l)));
+$('n-venues').addEventListener('click', () => setNodes('venues'));
+$('n-people').addEventListener('click', () => setNodes('people'));
+$('minv').addEventListener('input', (e) => { st.minv = +e.target.value; $('minlbl').textContent = st.minv + '+'; draw(); });
+$('spot').addEventListener('change', (e) => { st.spot = e.target.value; draw(); });
+$('q').addEventListener('input', search);
+$('z-in').addEventListener('click', () => d3.select(cv).transition().duration(250).call(zoom.scaleBy, 1.8));
+$('z-out').addEventListener('click', () => d3.select(cv).transition().duration(250).call(zoom.scaleBy, 1 / 1.8));
+$('z-reset').addEventListener('click', () => d3.select(cv).transition().duration(250).call(zoom.transform, d3.zoomIdentity));
+$('z-full').addEventListener('click', () => { const p = document.fullscreenElement ? document.exitFullscreen() : fig.requestFullscreen?.(); if (p && p.catch) p.catch(() => { $('z-full').hidden = true; }); });
+cv.addEventListener('pointermove', (e) => { const r = hit(e); cv.style.cursor = r && r.h.t !== 'w' ? 'pointer' : 'grab'; showTip(r); });
+cv.addEventListener('pointerleave', () => showTip(null));
+cv.addEventListener('click', (e) => { const r = hit(e); select(r && r.h.t !== 'w' ? (r.h.t === 'v' ? {t: 'v', i: r.h.i} : {t: 'p', k: r.h.k}) : null); });
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape') select(null); });
+new MutationObserver(draw).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+
+const status = () => { $('status').textContent = `${V.length} venues · ${fmt(P.length)} bridge people${st.extra ? ` (incl. ${st.extra} linked notes)` : ''} · ${fmt(st.poleN)} people have appeared at the pole`; };
+$('bl').addEventListener('change', (e) => { st.sel = null; applyLinks(e.target.value); status(); select(null); });
+Promise.all([getJSON('radial.json', 'the network'), getJSON('neighborhoods.json', 'neighborhoods'), getJSON('backlinks.json', 'links')]).then(([d, n, b]) => {
+  D = d; N = n; B = b;
+  for (const v of D.venues) { v.yr = v.y; v.p0 = v.p; v.q0 = Math.round(v.s * v.p); }
+  for (const p of D.people) p.yr = p.y;
+  P0 = D.people; D.polePeople0 = D.polePeople;
+  applyLinks(st.links); legend(); spotOptions(); status();
+  const ro = new ResizeObserver(() => draw()); ro.observe(fig);
+  draw();
+}).catch((err) => { $('status').textContent = 'The network data could not load. Try reloading the page.'; console.error(err); });
+}
+</script>
+</body>
+</html>

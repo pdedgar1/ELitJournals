@@ -75,10 +75,10 @@ team
 
 ### Issue 6
 team
-Aditi Peyush  
-Iza Jablonska  
-Maïwenn Blunat   
-Nata Aguilar
+[[Aditi Peyush]]  
+[[Iza Jablonska]]  
+[[Maïwenn Blunat]]   
+[[Nata Aguilar]]
 pieces
 [[Eleni Maragkou]]
 [[Jackie Liu]]

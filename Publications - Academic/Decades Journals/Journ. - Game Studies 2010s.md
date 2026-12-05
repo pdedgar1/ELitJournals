@@ -49,7 +49,7 @@ Source: [Game Studies Archive](https://gamestudies.org/2201/archive)
     
 - [[Patrick W. Galbraith]]
     
-- [[Geoffrey M. Rockwell]]
+- [[Geoffrey Martin Rockwell]]
     
 - [[Kevin Kee]]
     
@@ -230,7 +230,7 @@ Source: [Game Studies Archive](https://gamestudies.org/2201/archive)
     
 - [[Esther MacCallum-Stewart]]
     
-- [[David Murphy]]
+- [[David Thomas Murphy]]
     
 - [[Edward Wesp]]
     
@@ -473,7 +473,7 @@ Source: [Game Studies Archive](https://gamestudies.org/2201/archive)
     
 - [[Jess Marcotte]]
     
-- [[Christopher Goetz]]
+- [[Christopher James Goetz]]
     
 - [[Braidon Schaufert]]
     

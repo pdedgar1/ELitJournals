@@ -45,7 +45,7 @@
 | [[Andrei Chitu]]                                                                                                  |     |
 | [[Mi You]]                                                                                                        |     |
 | [[Xenia Benivolski]]                                                                                              |     |
-| [[Ben Miller]]                                                                                                    |     |
+| [[Ben Rush Miller]]                                                                                                    |     |
 | [[Rachael Rakes]]                                                                                                 |     |
 | [[Rodolfo Sousa Ortega]]                                                                                          |     |
 | [[João Enxuto]] & [[Erica Love]]                                                                                  |     |

@@ -538,7 +538,7 @@
 - [[David Garcia]]
 - [[Didier Bigo]]
 - [[Dieter Kiessling]]
-- [[Dimitris Charitos]]
+- [[Dimitrios Charitos]]
 - [[DJ Telephones]]
 - [[Ed D'Souza]]
 - [[Edit Molnár]]

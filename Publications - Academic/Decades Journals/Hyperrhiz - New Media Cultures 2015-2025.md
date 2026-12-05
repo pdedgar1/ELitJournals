@@ -99,7 +99,7 @@ Advisory editors
 [[Seth Ellis]]
 [[Darren Tofts]]
 [[Barry J. Mauer]] and [[Craig J. Saper]]
-[[Steven Smith]] and [[Jeremiah Roberts]]
+[[Steven Ross Smith]] and [[Jeremiah Roberts]]
 [[Shane Denson]]
 [[Jim Andrews]]
 [[Jon Inscoe]]

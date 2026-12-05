@@ -4,7 +4,7 @@
 | [[Carole A. Goble]]                                                                |
 | [[Simon Harper]]                                                                |
 | [[Robert Stevens]]                                                              |
-| [[Jason Smith]]                                                            |
+| [[Jason E. Smith]]                                                            |
 | [[P. David Stotts]]                                                                |
 | [[Sang-Uok Kum]]                                                                |
 | [[Lloyd Rutledge]]                                                              |
@@ -234,7 +234,7 @@ Presiding, [[James Blustein]], [[Robert B. Allen]], [[Ken Anderson]], [[Stuart M
 |[[Kevin R. Page]]|
 |[[Mark J. Weal]]|
 |[[P. David Stotts]]|
-|[[Jason Smith]]|
+|[[Jason E. Smith]]|
 |[[Jim Rosenberg]]|
 |[[Mark Bernstein]]|
 |[[Cathy Marshall]]|
@@ -408,7 +408,7 @@ Presiding, [[Jim Whitehead]], [[David C. De Roure]]
 | [[E. James Whitehead]]             |
 | [[Dick C. A. Bulterman]]           |
 | [[P. David Stotts]]                   |
-| [[Jason Smith]]               |
+| [[Jason E. Smith]]               |
 | [[Karl Gyllstrom]]                 |
 | [[Unmil P. Karadkar]]              |
 | [[Richard Furuta]]                 |

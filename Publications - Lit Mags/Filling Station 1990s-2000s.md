@@ -70,7 +70,7 @@
 - [[Coral Bracho]]
 - [[Ross Priddle]]
 - [[Natalee Caple]]
-- [[tjsnow]]
+- [[tj snow]]
 - [[Anar Ali]]
 - [[Tammy McGrath]]
 - [[Robin Arsenault]]
@@ -104,7 +104,7 @@
 - [[damian lopes]]
 - [[Shane Rhodes]]
 - [[Darren Wershler-Henry]]
-- [[E.M. Schorb]]
+- [[E. M. Schorb]]
 - [[Benjamin Evans]]
 - [[Billy Mavreas]]
 - [[Ian Samuels]]
@@ -145,7 +145,7 @@
 
 ### filling Station Issue 20 [2000]
 
-- [[Erin Moure]]
+- [[Erín Moure]]
 - [[Gary Barwin]]
 - [[Robert Majzels]]
 - [[Kaie Kellough]]
@@ -155,7 +155,7 @@
 - [[Lynda Wilde]]
 - [[Stephen Collis]]
 - [[Thomas Michael McDade]]
-- [[K.I. Press]]
+- [[K. I. Press]]
 - [[M. Walker]]
 - [[Jonathon C. Wilcke]]
 - [[Nikki Reimer]]
@@ -217,8 +217,8 @@
 
 ### filling Station Issue 23 [2001]
 
-- [[Sarah Murphy]]
-- [[nathalie stephens]]
+- [[Sarah Xerar Murphy]]
+- [[Nath(alie) Stephens]]
 - [[Adrian Kelly]]
 - [[Jillian Hartman]]
 - [[Weyman Chan]]
@@ -239,7 +239,7 @@
 - [[Michael Basinski]]
 - [[Marina Costa]]
 - [[Melody Jaobson]]
-- [[Misa Nikolic]]
+- [[Miša Nikolić]]
 
 ### filling Station Issue 24 [2002]
 
@@ -434,7 +434,7 @@
 - [[Adam Seelig]]
 - [[Bradley Somer]]
 - [[Jacqueline Turner]]
-- [[K.R. Watt]]
+- [[K. R. Watt]]
 - [[Clement Yeh]]
 
 ### filling Station Issue 39 [2007]
@@ -451,7 +451,7 @@
 - [[Ben Hart]]
 - [[Haukur Màr Helgason]]
 - [[Jaspreet Singh]]
-- [[K.R. Watt]]
+- [[K. R. Watt]]
 - [[Eiríkur Örn Norðdahl]]
 - [[Vic Cavalli]]
 - [[Adam Bateman]]
@@ -513,7 +513,7 @@
 
 ### filling Station Issue 42 [2008]
 
-- [[Jesse Ferguson]]
+- [[Jesse Patrick Ferguson]]
 - [[Amanda Earl]]
 - [[Betty Stork]]
 - [[Changming Yuan]]
@@ -572,7 +572,7 @@
 - [[Amy Chandler]]
 - [[Evie Christie]]
 - [[David Daniels]]
-- [[Jesse Ferguson]]
+- [[Jesse Patrick Ferguson]]
 - [[ryan fitzpatrick]]
 - [[Samantha Garner]]
 - [[Neils Hav]]
@@ -594,7 +594,7 @@
 
 - [[Gary Barwin]]
 - [[Derek Beaulieu]]
-- [[Christian Bok]]
+- [[Christian Bök]]
 - [[Eva Maria Gonzales]]
 - [[Satu Kaikkonen]]
 - [[Ian Kinney]]
@@ -605,7 +605,7 @@
 - [[Allan Revich]]
 - [[John Moore Williams]]
 - [[Michael Yip]]
-- [[Kelly L Chouinard]]
+- [[Kelly L. Chouinard]]
 - [[Evie Christie]]
 - [[Sabrina Cost]]
 - [[Kim Goldberg]]
@@ -616,10 +616,10 @@
 - [[Lindsay Winters]]
 - [[Chris Blais]]
 - [[Natalee Caple]]
-- [[Nicole Markotic]]
+- [[Nicole Markotić]]
 - [[Mike Sauve]]
-- [[X.I. Selene]]
-- [[Jocelyn Grosse]]
+- [[X. I. Selene]]
+- [[Jocelyn Grossé]]
 - [[Paul Margach]]
 - [[Evelyn Kolijn]]
 

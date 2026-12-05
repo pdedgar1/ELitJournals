@@ -41,7 +41,7 @@ Source: [CutBank blog](http://cutbankpoetry.blogspot.com/) sidebar lists.
 - [[Amiri Baraka]]
 - [[Jaye Bartell]]
 - [[Wendell Berry]]
-- [[Erin Bertram]]
+- [[Erin M. Bertram]]
 - [[Adam Clay]]
 - [[Phil Cordelli]]
 - [[Joshua Corey]]

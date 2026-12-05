@@ -90,7 +90,7 @@
 - [[Jim Bee]]
 - [[Bob Franklin]]
 - [[Colin Sparks]]
-- [[David Murphy]]
+- [[David Thomas Murphy]]
 - [[Kay Richardson]]
 - [[Andy Medhurst]]
 - [[Alan Tomlinson]]
@@ -233,7 +233,7 @@
 - [[John Armitage]]
 - [[John Heritage]]
 - [[Chris Pawling]]
-- [[David Murphy]]
+- [[David Thomas Murphy]]
 - [[Carol Dahl]]
 - [[Aleks Sierz]]
 

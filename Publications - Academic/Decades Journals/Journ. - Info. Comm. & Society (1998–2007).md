@@ -547,7 +547,7 @@
 #### Volume 9 / Issue 3
 
 - [[Brian D. Loader]]
-- [[Amelia Arsenault]]
+- [[Amelia C. Arsenault]]
 - [[Manuel Castells]]
 - [[Gerard Goggin]]
 - [[Christopher Newell]]

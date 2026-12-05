@@ -218,7 +218,7 @@
  [[John Barton]]
  [[Derek Beaulieu]]
  [[Nicole Brossard]]
- [[John Paul Fiorentino]]
+ [[Jon Paul Fiorentino]]
  [[Joelle Hann]]
  [[Ken Howe]]
  [[Ray Hsu]]
@@ -226,7 +226,7 @@
  [[Erín Moure]]
  [[Trish Salah]]
  [[Jordan Scott]]
- [[Nathalie Stephens]]
+ [[Nath(alie) Stephens]]
  [[Todd Swift]]
  [[Rachel Zolf]]
  [[Shawn Micallef]]
@@ -520,8 +520,8 @@
 | [[Michelle Noteboom]]                                                    |
 | [[Craig Santos Perez]]                                                          |
 | [[Danny Snelson]]                                                        |
-| [[Adam Sorkin]]                                                          |
-| [[Nathalie Stephens]]                                                    |
+| [[Adam J. Sorkin]]                                                          |
+| [[Nath(alie) Stephens]]                                                    |
 | [[Cole Swensen]]                                                         |
 | [[Patricia Tomaszek]]                                                    |
 | [[Afaa Michael Weaver]]                                                  |
@@ -770,7 +770,7 @@
 |[[Donald Wellman]]|
 |[[Jennifer Whitaker]]|
 |[[Jerry Williams]]|
-|[[Elizabeth Willis]]|
+|[[Elizabeth M. Willis]]|
 |[[Joseph P. Wood]]|
 |[[Corey Zeller]]|
 

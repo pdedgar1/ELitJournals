@@ -147,7 +147,7 @@
 - [[Jackie Wang]]
 - [[Lara Weibgen]]
 - [[Martha Rosler]]
-- [[Andrew Ross]]
+- [[Andrew S. Ross]]
 - [[Martha Schwendener]]
 - [[Gregory Sholette]]
 - [[Emily Rose Apter]]

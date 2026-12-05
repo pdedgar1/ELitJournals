@@ -10,11 +10,11 @@ gone from internet?
 |55| [[Alex Chalk]], [[Mariah E. Marsden]], [[Kelsey Paige Mason]]
 |54| [[Giuseppe Femia]], [[Alex Chalk]], [[Adrianna Burton]], [[Aaron Trammell]], [[Elise Vist]]
 |53|
-|52| [[Alex Fleck]], [[Giuseppe Femia]], [[Collin Walsh]], [[Andrew Bailey]]?
-|51| [[Giuseppe Femia]], [[Sabrina Sgandurra]], [[Alex Chalk]], [[Aldijana Halilagic]], [[Andrew Bailey]]? 
+|52| [[Alex Fleck]], [[Giuseppe Femia]], [[Collin Walsh]], [[Andrew Remington Bailey]]?
+|51| [[Giuseppe Femia]], [[Sabrina Sgandurra]], [[Alex Chalk]], [[Aldijana Halilagic]], [[Andrew Remington Bailey]]? 
 |50| [[Emma Vossen]], [[Patrick R. Dolan]], [[Giuseppe Femia]], [[Alex Chalk]]
 |49| [[Alex Chalk]], [[Alison Harvey]], [[Daniel J. Joseph]]
-|48| [[Kacper Szozda]], [[Andrew Bailey]], [[Francis Parr]], [[Patrick R. Dolan]]
+|48| [[Kacper Szozda]], [[Andrew Remington Bailey]], [[Francis Parr]], [[Patrick R. Dolan]]
 |47| [[Giuseppe Femia]], [[Alex Chalk]], [[Patrick R. Dolan]]
 |46| [[Giuseppe Femia]], [[Sabrina Sgandurra]], [[Alex Chalk]], [[Patrick R. Dolan]]
 |45| [[Giuseppe Femia]], [[Sabrina Sgandurra]], [[Alex Chalk]], [[Patrick R. Dolan]]

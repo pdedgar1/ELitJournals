@@ -4,17 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "6ff30ad49d93bbec",
+        "id": "b83310a377cf9037",
         "type": "tabs",
         "children": [
           {
-            "id": "b071c33923686bda",
+            "id": "95cd432682116754",
             "type": "leaf",
             "state": {
               "type": "graph",
               "state": {},
               "icon": "lucide-git-fork",
               "title": "Graph view"
+            }
+          },
+          {
+            "id": "349879d6557e9ac4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Publications - Academic/Solo Journals/Journ. - Media Theory.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Journ. - Media Theory"
             }
           }
         ]
@@ -79,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 264.2506523132324,
-    "collapsed": true
+    "width": 367.0077934265137
   },
   "right": {
     "id": "5749d4d94d08711c",
@@ -184,34 +197,37 @@
       "3d-graph:3D Graph": false
     }
   },
-  "active": "b071c33923686bda",
+  "active": "95cd432682116754",
   "lastOpenFiles": [
-    "Publications - Lit Mags/UnderAcademy College.md",
-    "Publications - Lit Mags/Empty Set Magazine.md",
-    "Conferences/Conference Decades/ELO Conferences 2020s.md",
-    "Organizations/ELO 2020s Teams.md",
-    "Publications - Lit Mags/Dada Poetry (Catalá).md",
-    "Publications - Academic/Solo Journals/Journ. - Acta Ludologica.md",
-    "Publications - Academic/Blogs/Blog - Public Domain Review.md",
+    "Publications - Academic/Solo Journals/Journ. - Media Theory.md",
+    "Publications - Lit Mags/y2k quarterly.md",
     "Alias Report.md",
-    "Zoé Brunet-Jailly.md",
-    "Taína Cruz.md",
-    "Stéphane Marin.md",
-    "s-ara.md",
-    "Roger GrandLapin.md",
-    "Peter Wu.md",
-    "PeiXin Liu.md",
-    "Kinga Tóth.md",
-    "Iris Díaz.md",
-    "József Bartha.md",
-    "İrem Çoban.md",
-    "Gabriella Torres-Ferrer.md",
-    "Ernesto Salazar Rodríguez.md",
-    "DupMarl.md",
-    "Delta_Ark.md",
-    "Cosmin Haiaş.md",
-    "Carmel Barnea Brezner-Jonas.md",
-    "Cezar Lăzărescu.md",
+    "Allison Williams.md",
+    "Antonio Muntadas.md",
+    "Cristina Planas.md",
+    "Jennifer Willet.md",
+    "Jürgen Trautwein.md",
+    "Małgorzata Żurada.md",
+    "Matthias Pitscher.md",
+    "Rosmarie Waldrop.md",
+    "Dimitrios Charitos.md",
+    "Floor Vanden Berghe.md",
+    "Friederike Paetzold.md",
+    "Jon Paul Fiorentino.md",
+    "Liudmilla Siewerski.md",
+    "Lynn Hershman Leeson.md",
+    "Alfiya Shamsutdinova.md",
+    "Aristarkh Chernyshev.md",
+    "Melissa Wiederrecht.md",
+    "Démosthènes Agrafiotis.md",
+    "Ariana-Sophia Kartsonis.md",
+    "Paul Miller aka DJ Spooky.md",
+    "Jennifer Juniper Stratford.md",
+    "Javier Yeikob Sajor Sederap.md",
+    "Itzelle Aurora Medina Perea.md",
+    "Scripts/vault_data.json",
+    "Scripts/extract_vault_data.py",
+    "Scripts",
     "_site/excl/data/files/Screenshot 2026-09-18 at 11.08.44 AM.png",
     "_site/excl/data/notes/440.txt",
     "_site/excl/data/notes/439.txt",
@@ -220,9 +236,6 @@
     "_site/excl/data/notes/436.txt",
     "_site/excl/data/notes/435.txt",
     "_site/excl/data/notes/434.txt",
-    "_site/excl/data/notes/433.txt",
-    "_site/excl/data/notes/432.txt",
-    "_site/excl/data/notes/431.txt",
     "_site/check/data/files/Screenshot 2026-09-18 at 11.08.44 AM.png",
     "_site/data/files/Screenshot 2026-09-18 at 11.08.44 AM.png",
     "Screenshot 2026-09-18 at 11.08.44 AM.png",

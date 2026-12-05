@@ -521,7 +521,7 @@
 - [[Franco Zoppi]]
 - [[Gabriella Pardelli]]
 - [[Gaia Tomazzoli]]
-- [[Geoffrey M. Rockwell]]
+- [[Geoffrey Martin Rockwell]]
 - [[Giorgio Maria Di Nunzio]]
 - [[Giorgios Antoniou]]
 - [[Giovanni Moretti]]

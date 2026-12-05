@@ -34,7 +34,7 @@ https://journals.sagepub.com/loi/CON?_gl=1*1n588xs*_up*MQ..*_ga*MjAxOTE5MDg0NS4x
 | [[Andrew Flinn]]                |
 | [[Andrew Godbehere]]            |
 | [[Andrew Goodman]]              |
-| [[Andrew R. Schrock]]           |
+| [[Andrew Richard Schrock]]           |
 | [[Andrew Sockanathan]]          |
 | [[Andy Ruddock]]                |
 | [[Aneta Podkalicka]]            |
@@ -463,7 +463,7 @@ https://journals.sagepub.com/loi/CON?_gl=1*1n588xs*_up*MQ..*_ga*MjAxOTE5MDg0NS4x
 | [[Stefan Larsson]]              |
 | [[Stefan Weinzierl]]            |
 | [[Steffen Lepa]]                |
-| [[Stephanie Fisher]]            |
+| [[Stephanie J. Fisher]]            |
 | [[Stephanie Shreve]]            |
 | [[Stephen D. Perry]]            |
 | [[Steve Cleary]]                |

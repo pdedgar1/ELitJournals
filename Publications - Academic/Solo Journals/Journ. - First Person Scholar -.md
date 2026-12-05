@@ -24,7 +24,7 @@
 | [[Rob Parker]]                |
 | [[Sarah Marie Stang]]               |
 | [[Alex Chalk]]                |
-| [[Andrew Bailey]]            |
+| [[Andrew Remington Bailey]]            |
 | [[Scott DeJong]]              |
 | [[Jackson McLaren]]              |
 | [[Aleksander Franiczek]]      |

@@ -325,7 +325,7 @@
 | [[Peter Vorderer]]                  |
 | [[Christoph Klimmt]]                |
 | [[Ivar E. Vermeulen]]               |
-| [[Lori Shyba]]                      |
+| [[Lori M. Shyba]]                      |
 | [[Nicolas Szilas]]                  |
 | [[Thomas Boggini]]                  |
 | [[Paolo Petta]]                     |

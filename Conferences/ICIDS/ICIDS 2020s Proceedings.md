@@ -345,7 +345,7 @@
 | [[Aylish Turner]]                   |
 | [[Naomi Yonas]]                     |
 | [[Douglas A. Blackmon]]             |
-| [[Luis Garcia]]                     |
+| [[Luis Díaz García]]                     |
 | [[Chris Martens]]                   |
 | [[Max Kreminski]]                   |
 | [[Melanie Dickinson]]               |

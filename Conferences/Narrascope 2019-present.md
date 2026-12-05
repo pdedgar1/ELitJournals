@@ -156,7 +156,7 @@
 | [[Clara Fernández-Vara]]    |     |
 | [[Aster Fialla]]            |     |
 | [[Diana Flindt]]            |     |
-| [[Luis Garcia]]             |     |
+| [[Luis Díaz García]]             |     |
 | [[Amanda Gardner]]          |     |
 | [[Edmundo Ruiz Ghanem]]     |     |
 | [[Francisco González]]      |     |

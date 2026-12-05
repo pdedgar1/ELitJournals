@@ -60,7 +60,7 @@ chief editor [[Kara De Folo]], SFF ed [[Richard Hacker]], managing [[Lorena Knig
 - [[Victoria Redel]] — "Four Stories"
 - [[Flaminia Ocampo]] — "Wrong Husband"
 - [[Germaine Shames]] — "The Nightlife of Cats"
-- [[Ben Miller]] — "Under the Green Mountains"
+- [[Ben Rush Miller]] — "Under the Green Mountains"
 - [[Laura Chester]] — "Sonoita Creek"
 - [[Ichi Batacan]] — "No. 1 Pencil"
 - [[Robert de Lucca]] — "Gunplay"

@@ -1395,7 +1395,7 @@ _97 issues across 10 volumes._
 - [[Klaus Schoenbach]]
 - [[Jannick Schou]]
 - [[Lara Schreurs]]
-- [[Andrew R. Schrock]]
+- [[Andrew Richard Schrock]]
 - [[Ralph Schroeder]]
 - [[Peter J. Schulz]]
 - [[Bob De Schutter]]

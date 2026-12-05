@@ -93,7 +93,7 @@
 [[Shira Dentz]] — Reviews Editor (16, 17, 18, 19, 20, 21, 22)
 [[Sina Queyras]] — Contributing Editor (16, 17, 18)
 [[Sreedhevi Iyer]] — Fiction Reader (20, 22, 23); Hong Kong Editor (21)
-[[Stephen Lewis]] — Designer (18)
+[[Stephen P. Lewis]] — Designer (18)
 [[Summer Maxwell]] — Associate Editor (25)
 [[Sybil Baker]] — Fiction Editor (16, 17, 18, 19, 20, 21, 22, 23, 24)
 [[Thao Nguyen]] — Poetry Reader (20, 21, 22, 23)

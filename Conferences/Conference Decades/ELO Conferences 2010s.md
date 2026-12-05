@@ -207,7 +207,7 @@ MEDIA ARTS SHOW CLOSES AT NOON
 Session 10A Models of Narrative–Curtin 175
 Chair:[[Jessica Pressman]]
 ❏[[Natalie Funk]], ❏[[Serge Bouchardon]], ❏[[Aaron A. Reed]], ❏[[Daniela Côrtes Maduro]], Session10B Troubadours of Information: Aesthetic Experiments in Sonification and Sound Technology–Curtin 118Chair:[[Lori Emerson]]
-❏[[Andrew Klobucar]], ❏[[a rawlings]], ❏[[Jeffrey T. Johnson]], n❏[[Christopher Stroffolino]], Catered Lunch, Honoring Kate Hayles & presenting ELO Literary PrizesCatered Lunch–Golda Meir Library, Fourth Floor Conference Center
+❏[[Andrew Klobucar]], ❏[[A. Rawlings]], ❏[[Jeffrey T. Johnson]], n❏[[Christopher Stroffolino]], Catered Lunch, Honoring Kate Hayles & presenting ELO Literary PrizesCatered Lunch–Golda Meir Library, Fourth Floor Conference Center
 Session 11A Surfaces, Virtualities–Curtin 118
 Chair:[[M. D. Coverley aka Marjorie C. Luesebrink]]
 ❏[[Jeroen Gerrits]], ❏[[Kristopher Purzycki]], Session 11B Modes of Production–Curtin 175
@@ -252,7 +252,7 @@ Vancouver) 29 [[Domingo Sánchez-Mesa]] (University of Granada), [[Nieves Rosend
 
 Barcelona) 47 [[Kamil Kamysz]] (Jan Matejko Academy of Fine Arts in Krakow, Faculty of Industrial Design) and [[Marcin Wichrowski]] (Polish-Japanese Academy of Information Technology) 48 
 
-[[Agnieszka Przybyszewska]] (University of Lodz) 49 [[Lucile Haute]] (EnsadLab), [[Alexandra Saemmer]] (Université Paris 8), [[Aurélie Herbet]] (Université Paris 1), [[Emeline Brulé]] (TélécomParistech, Codesign Lab / Ensadlab) and [[Nolwenn Tréhondart]] (Université Paris 8) 51 [[Søren Bro Pold]], [[Christian Ulrik Andersen]] and [[Jonas Fritsch]] (Aarhus University) 53 [[Kathi Inman Berens]] (Portland State University) 54
+[[Agnieszka Przybyszewska]] (University of Lodz) 49 [[Lucile Haute]] (EnsadLab), [[Alexandra Saemmer]] (Université Paris 8), [[Aurélie Herbet]] (Université Paris 1), [[Émeline Brulé]] (TélécomParistech, Codesign Lab / Ensadlab) and [[Nolwenn Tréhondart]] (Université Paris 8) 51 [[Søren Bro Pold]], [[Christian Ulrik Andersen]] and [[Jonas Fritsch]] (Aarhus University) 53 [[Kathi Inman Berens]] (Portland State University) 54
 
 vii 
 
@@ -415,7 +415,7 @@ Chair: [[Sandy Baldwin]], Rochester Institute of Technology
 - "The Listeners," by [[John Cayley]], Brown University
 - "The ChessBard and 3D Poetry Project as Translational Ecosystems," [[Aaron Tucker]], [[Ryerson University]]
 - "News Wheel," [[Jody Zellen]], Independent Artist
-- "x-o-x-o-x.com," [[Erik Zepka]], Independent Artist
+- "x-o-x-o-x.com," [[Erik H. Zepka]], Independent Artist
 
 Co-Chairs: [[Philippe Bootz]], Université Paris 8; Riham Hosny, Rochester Institute of Technology/Minia University
 
@@ -1377,7 +1377,7 @@ E-Lit for Children [Chair: Astrid Ensslin]
 [[James O'Sullivan]]
 [[Lee Jenkins]]
 [[Donna Alexander]]
-[[David Murphy]]
+[[David Thomas Murphy]]
 [[Órla Murphy]]
 [[Pedro Nilsson-Fernández]]
 [[Chris Clarke]]
@@ -1408,7 +1408,7 @@ E-Lit for Children [Chair: Astrid Ensslin]
 | [[Leah Henrickson]]                                                                                     |
 | [[John F. Barber]]                                                                                      |
 | [[Justin Tonra]]                                                                                        |
-| [[Brian Davis]]                                                                                         |
+| [[Brian Joseph Davis]]                                                                                         |
 | [[David Kelly]]                                                                                        |
 | [[Waqas Khawaja]]                                                                                       |
 | [[Elizabeth Losh]]                                                                                      |
@@ -1425,7 +1425,7 @@ E-Lit for Children [Chair: Astrid Ensslin]
 | [[Krzysztof Kaz Ziembik]]                                                                               |
 | [[Andrew Haik Demirjian]]                                                                                    |
 | [[Thea Pitman]]                                                                                        |
-| [[Erik Zepka]]                                                                                          |
+| [[Erik H. Zepka]]                                                                                          |
 | [[David Roberto Núñez Ruiz]]                                                                                         |
 | [[Frédérique Santune]]                                                                                  |
 | [[María Mencía]]                                                                                        |
@@ -1491,7 +1491,7 @@ E-Lit for Children [Chair: Astrid Ensslin]
 | [[Will Luers]]                                                                                          |
 | [[Jordan Magnusson]]                                                                                    |
 | [[Justin Tonra]]                                                                                        |
-| [[Brian Davis]]                                                                                         |
+| [[Brian Joseph Davis]]                                                                                         |
 | [[David Kelly]]                                                                                        |
 | [[Waqas Khawaja]]                                                                                       |
 | [[Davin Heckman]]                                                                                       |
@@ -1552,7 +1552,7 @@ E-Lit for Children [Chair: Astrid Ensslin]
 | [[Zachary Mann]]                                                                                        |
 | [[Caleb Andrew Milligan]]                                                                               |
 | [[David Thomas Henry Wright]]                                                                           |
-| [[Erik Zepka]]                                                                                          |
+| [[Erik H. Zepka]]                                                                                          |
 | [[Pedro Nilsson-Fernández]]                                                                             |
 | [[Helena Van Praet]]                                                                                    |
 | [[Rob Wittig]]                                                                                          |

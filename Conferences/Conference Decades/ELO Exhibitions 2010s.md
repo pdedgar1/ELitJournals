@@ -9,7 +9,7 @@
 aoa_renci	[[Bill Seaman]]
 Attempting Ziggurats 4	[[Ed Osborn]]
 Between Page and Screen	[[Amaranth Borsuk]], [[Brad Bouse]]
-Big Swing	[[Kenneth Calhoun]]
+Big Swing	[[Kenneth James Calhoun]]
 Blue Lacuna	[[Aaron A. Reed]]
 Canticle	[[Samantha Gorman]], [[Danny Cannizzaro]]
 CityFish	[[J. R. Carpenter]]

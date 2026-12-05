@@ -2,7 +2,7 @@
 [[Future of Coding]]
 [[Rhizome Artbase]]
 [[School for Poetic Computation]]
-[[Naive Weekly]]
+[[Naive Weekly 2024- 2026]]
 [[Malleable Systems Collective]]
 [[Tiny internets]]
 [[OpenProcessing]]

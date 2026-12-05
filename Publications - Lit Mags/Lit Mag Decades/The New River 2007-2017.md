@@ -118,7 +118,7 @@ This issue includes work by [[Serge Bouchardon]], a collaboration between [[Mart
 
 This issue includes work by [[Salvador Barajas]], [[Roxanne Carter]], [[Susan M. Gibb]], [[A. J. Patrick Liszkiewicz]], [[Megan Moriarty]], and [[Jason Nelson]].
 
-## SPRING 2009— Managing Editor: [[Robert Walker]]
+## SPRING 2009— Managing Editor: [[Robert A. F. Walker]]
 
 This issue includes work by [[Alan Bigelow]] [[Jason Nelson]], and a collaborative piece by[[Denise Duhamel]] and [[Ico Bukvic]].
 
@@ -132,7 +132,7 @@ This issue includes work by [[aya karpińska]], [[Sara Sloan Bailey]], [[Travis 
 
 ## FALL 2007 —Managing Editor: [[Lauren Goldstein]]
 
-This issue includes work by [[Mark C. Marino]], [[Karin Kuhlman]], [[Tim Lockridge]], [[Agam Andreas]], [[Heather Raikes]], [[Jody Zellen]], and [[Carrie Meadows]].
+This issue includes work by [[Mark C. Marino]], [[Karin Kuhlman]], [[Tim Lockridge]], [[Agam (A.) Andreas]], [[Heather Raikes]], [[Jody Zellen]], and [[Carrie Meadows]].
 
 ## SPRING 2007—Managing Editor: [[Ben Kaja]]
 

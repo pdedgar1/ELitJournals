@@ -459,7 +459,7 @@
 - [[Slavoj Žižek]]
 - [[Joan Copjec]]
 - [[Jonathan Crary]]
-- [[Andrew Ross]]
+- [[Andrew S. Ross]]
 
 ### No. 51 — Winter 1989
 

@@ -121,7 +121,7 @@
 - [[Robbie Fordyce]]
 - [[Souvik Mukherjee]]
 - [[David O. Dowling]]
-- [[Christopher Goetz]]
+- [[Christopher James Goetz]]
 - [[Daniel Lathrop]]
 - [[Matthew E. Perks]]
 
@@ -235,7 +235,7 @@
 - [[Alexander Lambrow]]
 - [[Olli Sotamaa]]
 - [[Andrew Reinhard]]
-- [[Gregory Blomquist]]
+- [[Gregory Carl William Blomquist]]
 - [[Jeffrey A. Stone]]
 - [[Andrew P. Young]]
 

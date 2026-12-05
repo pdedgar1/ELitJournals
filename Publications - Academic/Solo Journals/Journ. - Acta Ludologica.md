@@ -146,7 +146,7 @@
 - [[Jan Miškov]]
 - [[Andrée Burlamaqui Ferreira]]
 - [[Rafael Marques de Albuquerque]]
-- [[Haider Akmal]]
+- [[Haider Ali Akmal]]
 - [[Paul Coulton]]
 - [[Mateo Terrasa-Torres]]
 - [[Martin Engler]]

@@ -17,7 +17,7 @@ Books :
 ## issue 2 
 [[Shelley Stoehr]]
 [[Rocko Foltz]]
-[[Ben Miller]] & [[Dale Williams]]
+[[Ben Rush Miller]] & [[Dale Williams]]
 [[Corey Kuebler]]
 
 #Litmag #publisher 

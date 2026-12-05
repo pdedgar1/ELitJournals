@@ -1,1214 +1,2435 @@
 #archive 
-CELL Member : French-language E-lit 
-
+#archive CELL Member : French-language E-lit
 
 ### Translators
 
-### Authors 
+- [[Jordan Diaz-Brosseau]]
+- [[Charles Marsolais-Ricard]]
+- [[Mathieu Mundviller]]
+- [[Joël Gauthier]]
+- [[Amélie Paquet]]
+- [[Gabriel Gaudette]]
+- [[Simon Brousseau]]
+- [[Sandra Dubé]]
+- [[Mathieu Simoneau]]
+- [[Marianne Cloutier]]
+- [[Valérie Comtois]]
+- [[Benoit Bordeleau]]
+- [[Marianne Girard]]
+- [[Paule Mackrous]]
+- [[Amélie Langlois Béliveau]]
+- [[Julie Châteauvert]]
+- [[Alexandra L. Martin]]
+- [[Gina Cortopassi]]
+- [[Sandrine Galand]]
+- [[Moana Ladouceur]]
+- [[Guillaume Bourque]]
+- [[Lisa Tronca]]
+- [[Ariane Mayer]]
+- [[Anaïs Guilet]]
+- [[Yan Rucar]]
+- [[Pierre-Louis Patoine]]
+- [[Geneviève Provencher]]
+- [[Odile Farge]]
+- [[Sébastien Hogue]]
+- [[Carl Thérien]]
+- [[Bertrand Gervais]]
+- [[Chantal T. Paris]]
+- [[Laboratoire NT2]]
+- [[Stéphanie Dauget]]
+- [[Hugo Lavallée]]
+- [[Gwendolyn Kergourlay]]
+- [[Alexandre Béland-Bernard]]
+- [[Alexandra Tremblay]]
+- [[Manon Picard]]
+- [[Sarah Grenier-Millette]]
+- [[Joanne Lalonde]]
+- [[Marie-Eve Dessureault]]
+- [[Laurence Perron]]
+- [[Allan Deneuville]]
+- [[David Duhamel]]
+- [[Patric Mondou]]
 
-**
+### 1995
 
-|                                                          |
-| -------------------------------------------------------- |
-| 0100101110101101.org]]                                   |
-| 16art]]                                                  |
-| 1h05]]                                                   |
-| 8Rolek]]                                                 |
-| [[Antoni Abad]]                                          |
-| [[Clara Abad]]                                           |
-| [[Donald Abad]]                                          |
-| [[Eric Abbot]]                                           |
-| [[Sylvie Abory]]                                         |
-| [[Annie Abrahams]]                                       |
-| [[Clément Charnet]]                                      |
-| Deweille]]                                               |
-| [[Reiner Strasser]]                                      |
-| [[Pete Abrams]]                                          |
-| [[Deanne Achong]]                                        |
-| Agence TOPO]]                                            |
-| [[Démosthènes Agrafiotis]]                                |
-| [[Agricola de Cologne]]                                  |
-| [[Andrea Aisa]]                                          |
-| [[Madeleine Aktypi]]                                     |
-| Akuvido]]                                                |
-| [[Alvaro Alas]]                                          |
-| [[Travis Alber]]                                         |
-| [[Bénédicte Albrecht]]                                   |
-| [[Nicolas Albrieux]]                                     |
-| [[Amy Alexander]]                                        |
-| [[Iris Alfaro]]                                          |
-| [[Faustine Allali]]                                      |
-| [[Martin Allman]]                                        |
-| [[François Almaleh]]                                     |
-| [[Udi Aloni]]                                            |
-| [[Michael Alstad]]                                       |
-| [[Jonathan Altschuler]]                                  |
-| Amanda]]                                                 |
-| [[Mark Amerika]]                                         |
-| [[Laurie Anderson]]                                      |
-| [[anDre]]                                                |
-| dll bolido_funesto]]                                     |
-| [[Ian Andrews]]                                          |
-| [[Jim Andrews]]                                          |
-| [[Andreja Andric]]                                       |
-| [[Dave Anez]]                                            |
-| Anima]]                                                  |
-| [[Ingrid Ankerson]]                                      |
-| Anonymous]]                                              |
-| [[Tomas Apodaca]]                                        |
-| [[Isabel Ara]]                                           |
-| [[Cory Arcangel]]                                        |
-| Area3]]                                                  |
-| [[John Armstrong]]                                       |
-| [[Kate Armstrong]]                                       |
-| [[Timo Arnall]]                                          |
-| [[Mary-Kim Arnold]]                                      |
-| [[Beatriz Asenjo]]                                       |
-| [[Levi Asher]]                                           |
-| [[Rain Anne Ashford]]                                         |
-| [[Association Wikipen]]                                  |
-| [[Michael Atavar]]                                       |
-| [[Robert Atwell]]                                        |
-| [[Olivier Auber]]                                        |
-| [[Amanda Auchter]]                                       |
-| [[Johannes Auer]]                                        |
-| [[Isabelle Aveline]]                                     |
-| [[Cécile Babiole]]                                       |
-| [[Patrick Baby]]                                         |
-| [[Ingrid Bachmann]]                                      |
-| [[Shawen Bailey]]                                        |
-| [[Christopher Baker]]                                    |
-| [[Robert Balder]]                                        |
-| [[Lew Baldwin]]                                          |
-| [[Sandy Baldwin]]                                        |
-| [[Amy Balkin]]                                           |
-| [[Cheryl E. Ball]]                                          |
-| [[Jean-Pierre Balpe]]                                    |
-| [[Julien Clauss]]                                        |
-| [[Aurélien Bambagioni]]                                  |
-| [[Richard Barbeau]]                                      |
-| [[Stéphane Barbery]]                                     |
-| [[Melaina Barnes]]                                       |
-| [[Nathan Barnett]]                                       |
-| [[Tony Barnstone]]                                       |
-| [[Hernando Barragan]]                                    |
-| [[Ambroise Barras]]                                      |
-| [[Laura Barrón]]                                         |
-| [[Magnus Bärtås]]                                        |
-| [[Catherine Bastère-Rainotti]]                           |
-| [[Det Bazelmans]]                                        |
-| [[Meredith Beam]]                                        |
-| [[Chantal Beasly]]                                       |
-| [[Zimmermann Beat Brogle]]                               |
-| [[Beat Suter]]                                           |
-| [[Jimmy Beaulieu]]                                       |
-| [[Mathieu Beauséjour]]                                   |
-| [[Martyn Bedford]]                                       |
-| Beflix]]                                                 |
-| [[Belén Beguiristain]]                                   |
-| [[Giselle Beiguelman]]                                   |
-| [[Alexandre Béland-Bernard]]                             |
-| [[Daniel Belasco Rogers]]                                |
-| [[Erik Belgum]]                                          |
-| [[Marie Bélisle]]                                        |
-| [[Marvin Bell]]                                          |
-| [[Thomas Bell]]                                          |
-| [[Julien Bellanger]]                                     |
-| [[Maurice Benayoun]]                                     |
-| [[Daniel Beorlegui Apesteguía]]                          |
-| [[Xavier Berenguer]]                                     |
-| [[Laura Berent]]                                         |
-| [[Susanne Berkenheger]]                                  |
-| [[Vadim Bernard]]                                        |
-| [[Isabelle Bernier]]                                     |
-| [[Tobias Bernstrup]]                                     |
-| [[Diane Bertolo]]                                        |
-| [[Bestario]]                                             |
-| [[Tom Betts]]                                            |
-| [[Samuel Bianchini]]                                     |
-| [[David Bickerstaff]]                                    |
-| [[Alan Bigelow]]                                         |
-| [[Simon Biggs]]                                          |
-| [[Vera Sylvia Bighetti]]                                 |
-| [[Pat Binder]]                                           |
-| [[Xavier Bismuth]]                                       |
-| [[Arup Biswas]]                                          |
-| [[Carolyn Black]]                                        |
-| [[Blast Theory]]                                         |
-| Bluescreen]]                                             |
-| [[Bill Bly]]                                             |
-| [[Magnus Bodin]]                                         |
-| [[Murat Bodur]]                                          |
-| [[Bill Bogart]]                                          |
-| [[Stéphanie Boisset]]                                    |
-| [[Bolide Funeste]]                                       |
-| [[Bombilidae]]                                           |
-| [[Natalie Bookchin]]                                     |
-| [[Philippe Bootz]]                                       |
-| [[Benoit Bordeleau]]                                     |
-| Boredomresearch]]                                        |
-| [[Michaël Borras aka Systaime]]                                       |
-| [[Bas Böttcher]]                                         |
-| [[Nadia Boucher]]                                        |
-| [[Gilles Boulet]]                                        |
-| [[Boris du Boullay]]                                     |
-| [[Guillaume Bourque]]                                    |
-| [[Boy In Static]]                                        |
-| [[Édouard Boyer]]                                        |
-| [[W. Bradford Paley]]                                    |
-| [[Anne-Cécile Brandenbourger]]                           |
-| [[Carol Brandon]]                                        |
-| [[Mez Breeze]]                                           |
-| [[Daniel Bressanutti]]                                   |
-| [[Sawad Brooks]]                                         |
-| [[Simon Brousseau]]                                      |
-| [[Richard D. Brown]]                                        |
-| [[Christophe Bruno]]                                     |
-| [[Oni Buchanan]]                                         |
-| [[Tim Buckley]]                                          |
-| [[Andrew Bucksbarg]]                                     |
-| [[Virginia Buitron]]                                     |
-| [[Andrew C. Bulhak]]                                     |
-| [[Eric Bunder]]                                          |
-| [[Heath Bunting]]                                        |
-| [[Patrick-Henri Burgaud]]                                |
-| [[Philippa J. Burne]]                                    |
-| [[Burnie Burns]]                                         |
-| [[Detlef Bursiek]]                                       |
-| [[Ed Burton]]                                            |
-| [[Jeremy P. Bushnell]]                                   |
-| Matt Butt]]                                              |
-| C5]]                                                     |
-| [[John Cabral]]                                          |
-| [[Adam Cadre]]                                           |
-| [[Patrick Cahuzac]]                                      |
-| [[Roland Caignard]]                                      |
-| [[Sophie Calle]]                                         |
-| [[Mike Calvert]]                                         |
-| [[Pierrick Calvez]]                                      |
-| [[Andy Campbell]]                                        |
-| [[Diane Caney]]                                          |
-| [[Keven Canty]]                                          |
-| [[Alessandro Capozzo]]                                   |
-| [[Carbonated Jazz]]                                      |
-| [[Patricia Cardesa]]                                     |
-| [[Carlos J. Carmona]]                                    |
-| [[Leonor Carnicer Badía]]                                |
-| [[Sara Carothers]]                                       |
-| [[J. R. Carpenter]]                                      |
-| [[Rollo Carpenter]]                                      |
-| [[Martha Carrer]]                                        |
-| [[Fausto Carrera]]                                       |
-| [[Linda Carroli]]                                        |
-| [[Roxanne Carter]]                                       |
-| [[Xabier Casimiro Erviti]]                               |
-| [[Laura Borràs Castanyer]]                               |
-| [[Philippe Castellin]]                                   |
-| [[J. M. Cauville]]                                        |
-| [[John Cayley]]                                          |
-| [[Philippe Cazal]]                                       |
-| [[Siegfried Ceballos]]                                   |
-| [[Tina Celona]]                                          |
-| [[Centre Pompidou]]                                      |
-| [[Saez César]]                                           |
-| [[Teresa Chamorro]]                                      |
-| [[Valérie Champenois]]                                   |
-| [[Alex (Koulamata) Chan]]                                |
-| [[Paul Chan]]                                            |
-| [[Isabel Chang]]                                         |
-| [[Rodney Chang]]                                         |
-| Chaos Computer Club]]                                    |
-| [[Wes Chapman]]                                          |
-| [[Sophie Charrier]]                                      |
-| [[Julie Châteauvert]]                                    |
-| [[Marianne Cloutier]]                                    |
-| [[Vuk Ćosić]]                                            |
-| [[Ricardo Dominguez]]                                    |
-| [[Marc Dorinel]]                                         |
-| [[Sergio Messina]]                                       |
-| Nursex]]                                                 |
-| [[Annie Sprinkle]]                                       |
-| [[Anne-James Chaton]]                                    |
-| [[Enna Chaton]]                                          |
-| [[Grégory Chatonsky]]                                    |
-| [[Shu Lea Cheang]]                                       |
-| [[Edith Checa]]                                          |
-| [[Alexander Chen]]                                       |
-| [[Chih-min Chen]]                                        |
-| [[Paul Cherry]]                                          |
-| Chicago University]]                                     |
-| [[Peter Cho]]                                            |
-| [[Jason Choi]]                                           |
-| Chose]]                                                  |
-| City Lore]]                                              |
-| [[David Clark]]                                          |
-| [[Jeff Howard]]                                          |
-| [[Chris Mendis]]                                         |
-| [[Nicolas Clauss]]                                       |
-| [[Samia Ahbizat]]                                        |
-| [[Meïssa Belharat]]                                      |
-| [[Jean-Jacques Birgé]]                                   |
-| [[François (musique) Baxas]]                             |
-| [[Frédéric Durieux]]                                     |
-| [[Jean-Luc Lemarque]]                                    |
-| [[Didier Silhol]]                                        |
-| [[Patricia Dallio]]                                      |
-| [[Thomas Le Saulnier]]                                   |
-| [[Hervé Zénouda]]                                        |
-| [[Paul Clay]]                                            |
-| [[Sébastien Cliche]]                                     |
-| [[Alison Clifford]]                                      |
-| [[Curt Cloninger]]                                       |
-| [[Claude Closky]]                                        |
-| [[Leon Cmielewski]]                                      |
-| [[Maria Colino]]                                         |
-| Collectif]]                                              |
-| Collectif Le Club Survie]]                               |
-| [[Susan Collins]]                                        |
-| [[Jaime Combarros Arrondo]]                              |
-| [[Valérie Comtois]]                                      |
-| [[Brody Condon]]                                         |
-| [[Coniglioviola]]                                        |
-| [[Poggi Coniglioviola]]                                  |
-| [[Arcangel Constantini]]                                 |
-| [[Pascal Contamine]]                                     |
-| [[Martha Conway]]                                        |
-| [[Baily Corby]]                                          |
-| [[Steve Heimbecker]]                                     |
-| [[Cheryl L'Hirondelle-Waynohtew]]                        |
-| [[Ahasiw Maskegon-Iskwew]]                               |
-| [[Brian Kim Stefans]]                                    |
-| [[Martin S. Cossette]]                                   |
-| [[Robert Cottet]]                                        |
-| [[François Coulon]]                                      |
-| [[Pilot Coumpound]]                                      |
-| [[M. D. Coverley aka Marjorie C. Luesebrink]]            |
-| [[Stephanie Strickland]]                                 |
-| [[Alison Craighead]]                                     |
-| [[Jackie Craven]]                                        |
-| [[David L. Crawford]]                                       |
-| Cult of Marms]]                                          |
-| [[Cassidy Curtis]]                                       |
-| [[Philippe Cyroulnik]]                                   |
-| [[Julien d'Abrigeon]]                                    |
-| [[Charles Pennequin]]                                    |
-| [[Francesca da Rimini]]                                  |
-| [[Philippe Dabasse]]                                     |
-| [[Julien d'abrigeon]]                                     |
-| [[Mark Dagget]]                                          |
-| [[Mark Daggett]]                                         |
-| [[Kathleen Dale]]                                        |
-| [[Carol Dallaire]]                                       |
-| [[Gérard Dalmon]]                                        |
-| DalTex-lab]]                                             |
-| Cottet DalTex-lab]]                                      |
-| [[Maria Damon]]                                          |
-| [[Alexander Danner]]                                     |
-| [[Mike Darby]]                                           |
-| [[Tenaya Darlington]]                                    |
-| [[Stéphanie Dauget]]                                     |
-| [[Joëlle Dautricourt]]                                   |
-| [[Dylan Davis]]                                          |
-| [[Joshua L. Davis]]                                         |
-| [[Adrianna de Barros]]                                   |
-| [[Lucie de Boutiny]]                                     |
-| [[Amaya de Esteban]]                                     |
-| [[Philippe De Jonckheere]]                               |
-| [[Elout De kok]]                                         |
-| [[Pierre de La Coste]]                                   |
-| [[Jaime Pineda Abel De la Cruz]]                         |
-| [[Rodrigo de Toledo]]                                    |
-| [[Roberto de Vicq de Cumptich]]                          |
-| [[Andy Deck]]                                            |
-| [[Martha Deed]]                                          |
-| [[Stéphane Degoutin]]                                    |
-| [[Dusty Del Rosario]]                                    |
-| [[Pierre Delayin]]                                       |
-| [[Gregor Delisle]]                                       |
-| [[Sophie Delouche]]                                      |
-| Demian5]]                                                |
-| [[Bernard Demiaux]]                                      |
-| [[Allan Deneuville]]                                     |
-| [[Antoine Denize]]                                       |
-| [[Karen Dermineur]]                                      |
-| [[Marika Dermineur]]                                     |
-| [[Marie-Eve Dessureault]]                                |
-| [[Serge Destalle-Larkske]]                               |
-| [[Jordan Diaz-Brosseau]]                                 |
-| [[Jay Dillemuth]]                                        |
-| [[Claire Allen Dinsmore]]                                |
-| [[Boris Dionne]]                                         |
-| [[Reinhard Döhl]]                                        |
-| [[Nuria Rubio Domingo]]                                  |
-| [[A Dontigny]]                                           |
-| [[Ryan Douglas]]                                         |
-| [[Drucpa Dracous]]                                       |
-| [[Tom Drahos]]                                           |
-| [[Zulaica Drone]]                                        |
-| [[Reynald Drouhin]]                                      |
-| [[Sandra Dubé]]                                          |
-| [[David Duhamel]]                                        |
-| [[Gilles Dumoulin]]                                      |
-| Duodecimo+Dream7]]                                       |
-| [[Paul Dupouy]]                                          |
-| [[Dominique Dussidour]]                                  |
-| [[Marco E-troubadour]]                                   |
-| [[Douglas Easterly]]                                     |
-| [[Rachel Echenberg]]                                     |
-| [[Beatriz Echeverria]]                                   |
-| [[Nicholas Economos]]                                    |
-| [[Sylvia Egger]]                                         |
-| [[Adrienne Eisen]]                                       |
-| [[Amy Eisner]]                                           |
-| [[Bret Easton Ellis]]                                    |
-| [[Aline Elorn]]                                          |
-| [[marc Em]]                                              |
-| En.ve.lope]]                                             |
-| [[Angie Eng]]                                            |
-| Entropy8Zuper!]]                                         |
-| Erational]]                                              |
-| [[Inés Escauriaza]]                                      |
-| [[Ali Eslami]]                                           |
-| [[Dragan Espenschied]]                                   |
-| [[Olia Lialina]]                                         |
-| Marc Etc]]                                               |
-| [[Kirk Ewing]]                                           |
-| Exonemo]]                                                |
-| [[Sharif Ezzat]]                                         |
-| [[Edward Falco]]                                         |
-| [[Odile Farge]]                                          |
-| [[Guillaume Fayard]]                                     |
-| [[Jonathan Feinberg]]                                    |
-| [[Frederic Fenollabbate]]                                |
-| [[Marc Fernandez]]                                       |
-| [[Olivier Feuillet]]                                     |
-| [[Pierre-Olivier Fineltin]]                              |
-| [[Allen S. Firstenberg]]                                 |
-| [[David Firth]]                                          |
-| [[Caitlin Fisher]]                                       |
-| [[Mary Flanagan]]                                        |
-| [[Monika Fleischmann]]                                   |
-| [[Harrell Fletcher]]                                     |
-| [[Nick Flynn]]                                           |
-| [[Cédric Fockeu]]                                        |
-| [[Terri Ford]]                                           |
-| [[Lynn Forest]]                                          |
-| [[Hooshla Fox]]                                          |
-| [[Joel Fox]]                                             |
-| [[César Sastre Franco]]                                  |
-| [[Frantico]]                                             |
-| [[Gonzalo Frasca]]                                       |
-| [[Carl Frederick]]                                       |
-| [[Jason Freeman]]                                        |
-| [[Muriel Frega]]                                         |
-| [[Nicolas Frespech]]                                     |
-| [[Jon Fried]]                                            |
-| [[Pierre Frigon]]                                        |
-| [[Benjamin Fry]]                                         |
-| [[Shiho Fukuhara]]                                       |
-| Fur]]                                                    |
-| [[Belén Gache]]                                          |
-| [[Philip Gaedke]]                                        |
-| [[Colette Gaiter]]                                       |
-| [[Rainer Ganahl]]                                        |
-| [[Daniel García Andújar]]                                |
-| [[Nicolas Gardenne]]                                     |
-| [[Marc Garret]]                                          |
-| [[Jose Gasco]]                                           |
-| [[Oliver Gassner]]                                       |
-| [[Cheryl Gatling]]                                       |
-| [[Geoffrey Gatza]]                                       |
-| [[Gabriel Tremblay-Gaudette]]                            |
-| [[Hortense Gauthier]]                                    |
-| [[Joël Gauthier]]                                        |
-| [[Jean-Michel Gautreau]]                                 |
-| [[Yannick B. Gélinas]]                                   |
-| [[Christine Genin]]                                      |
-| [[Geniwate aka Jenny Weight]]                            |
-| [[Oscar Ferreiro]] and [[Geniwate aka Jenny Weight]]     |
-| [[Brian Kim Stefans]] and  [[Geniwate aka Jenny Weight]] |
-| [[Ted Genoways]]                                         |
-| [[Alistair Gentry]]                                      |
-| Geoff]]                                                  |
-| [[Lisa Gerrard]]                                         |
-| [[Sharon Daniel]]                                        |
-| [[Julie Morel]]                                          |
-| [[Michaël Sellam]]                                       |
-| [[Richard Gess]]                                         |
-| [[Alexandre Gherban]]                                    |
-| [[Gijs Gieskes]]                                         |
-| [[Daniel Craig Giffen]]                                  |
-| [[Jesse Gilbert]]                                        |
-| [[William Gillespie]]                                    |
-| [[Dylan Meissner]]                                       |
-| [[Nick Montfort]]                                        |
-| Gimmick]]                                                |
-| [[Catherine Ginapé]]                                     |
-| [[Pierre Giner]]                                         |
-| [[Benjamin Gibeaux]]                                     |
-| [[Alain Gicquel]]                                        |
-| [[Carroline Hazard]]                                     |
-| [[Chamonix Designers]]                                   |
-| [[Michel Lemaire]]                                       |
-| [[Xavier Malbreil]]                                      |
-| [[Wilfried Pinel]]                                       |
-| [[Elisabeth Plumier]]                                    |
-| [[Fred Romano]]                                          |
-| [[Carl Thérien]]                                         |
-| [[Pascal Tremblay]]                                      |
-| [[Pascale Trudel]]                                       |
-| [[Bernard Werber]]                                       |
-| [[Randall Glass]]                                        |
-| [[Michele Glazer]]                                       |
-| [[Loss Pequeño Glazier]]                                 |
-| [[Glorious Ninth]]                                       |
-| [[Tymothi Godek]]                                        |
-| [[Cecile Goding]]                                        |
-| [[Libe Otegui Goiburu]]                                  |
-| [[Ken Goldberg]]                                         |
-| [[Kenneth Goldsmith]]                                    |
-| [[Antonio Jorge Gonçalves]]                              |
-| [[Teresa Ojer Goñi]]                                     |
-| [[Marta Gonzalez]]                                       |
-| [[Daniel Merlin Goodbrey]]                                      |
-| [[Marientina Gotsis]]                                    |
-| [[Valéry Grancher]]                                      |
-| GRATIN]]                                                 |
-| [[Diane Greco]]                                          |
-| [[Chris Green]]                                          |
-| [[Sarah Grenier-Millette]]                               |
-| [[Ryan Griffis]]                                         |
-| [[Dene Grigar]]                                          |
-| [[Fred Griot]]                                           |
-| Group Z]]                                                |
-| GroupeRegart.net]]                                       |
-| [[Alain Guerry]]                                         |
-| [[Carolyn Guertin]]                                      |
-| [[Tamisier Guilhem]]                                     |
-| [[Alexis Guillot]]                                       |
-| [[Jenn Guitart]]                                         |
-| [[Brent Gustafson]]                                      |
-| [[Pello Gutiérrez Peñalba]]                              |
-| [[Juan B. Gutiérrez]]                                    |
-| [[Michael Joyce]]                                        |
-| [[Stuart Moulthrop]]                                     |
-| [[Guykayser]]                                            |
-| [[John Haddock]]                                         |
-| [[Ian Haig]]                                             |
-| [[Tal Halpern]]                                          |
-| [[Susan Harman]]                                         |
-| [[Curtis Harrell]]                                       |
-| [[Jonathan Harris]]                                      |
-| [[Flick Harrison]]                                       |
-| [[Auriea Harvey]]                                        |
-| [[Gita Hashemi]]                                         |
-| [[Isabelle Hayeur]]                                      |
-| [[Mary Hedger]]                                          |
-| [[Joan Heemskerk]]                                       |
-| [[David Hellman]]                                        |
-| [[Neil Hennessy]]                                        |
-| [[Mario Hergueta]]                                       |
-| [[Frederik Hermund]]                                     |
-| [[David Herrstrom]]                                      |
-| [[Garnet Hertz]]                                         |
-| [[Megan Heyward]]                                        |
-| [[Bob Hicok]]                                            |
-| [[Rozalie Hirs]]                                         |
-| [[Edward Hirsch]]                                        |
-| [[Sébastien Hogue]]                                      |
-| [[Richard Holeton]]                                      |
-| [[Michael Holochwost]]                                   |
-| [[Jenny Holzer]]                                         |
-| [[Brandi Homan]]                                         |
-| [[Han Hoogerbrugge]]                                      |
-| [[Staoshi Horii]]                                        |
-| [[Peter Horvath]]                                        |
-| [[Sylvain Hourany]]                                      |
-| [[Peter Howard]]                                         |
-| [[Adam Hoyle]]                                           |
-| [[John Hudak]]                                           |
-| [[Maria Hummel]]                                         |
-| [[Huntington]]                                           |
-| [[Leslie Huppert]]                                       |
-| [[Lisa Hutton]]                                          |
-| IAP GmbH]]                                               |
-| [[Ana Ibáñez]]                                           |
-| [[Ricardo Iglesias]]                                     |
-| [[Gavin D. Inglis]]                                         |
-| [[Jon Ingold]]                                           |
-| Invader]]                                                |
-| Iridescent]]                                             |
-| [[Jeremy Irish]]                                         |
-| [[Vicky Isley]]                                          |
-| [[Judith Jackson Fossett]]                               |
-| [[Richard Jackson]]                                      |
-| [[Shelley Jackson]]                                      |
-| [[Andreas María Jacobs]]                                 |
-| [[Mogens Jacobsen]]                                      |
-| [[Guy Jacquesson]]                                       |
-| [[Agathe Jacquillat]]                                    |
-| [[Michel Jaffrennou]]                                    |
-| [[Marta Jaime]]                                          |
-| [[Narciso Jaramillo]]                                    |
-| [[Régis Jauffret]]                                       |
-| [[Adriene Jenik]]                                        |
-| [[Neil Jenkins]]                                         |
-| JiF]]                                                    |
-| Jimpunk]]                                                |
-| Jivezi]]                                                 |
-| Jlndrr]]                                                 |
-| Jodi ]]                                                  |
-| [[david jhave johnston]]                                 |
-| [[Benjamin Jones]]                                       |
-| [[Chris Joseph]]                                         |
-| [[David Humes]]                                          |
-| [[Kate Pullinger]]                                       |
-| [[Jérôme Joy]]                                           |
-| [[Matthew Hanlon]]                                       |
-| [[Rosemary Joyce]]                                       |
-| Jpye]]                                                   |
-| [[Brian Judy]]                                           |
-| [[Felix Jung]]                                           |
-| [[Eduardo Kac]]                                          |
-| [[Wolf Kahlen]]                                          |
-| [[Rufus Kahler]]                                         |
-| [[Sep Kamvar]]                                           |
-| [[Yael Kanarek]]                                         |
-| [[Katherine Anna Kang]]                                  |
-| [[Frederic Kaplan]]                                      |
-| [[Nancy Kaplan]]                                         |
-| [[Carmin Karasic]]                                       |
-| [[aya karpińska]]                                        |
-| [[Daniel C. Howe]]                                       |
-| [[Anne Kawala]]                                          |
-| [[Sally Keith]]                                          |
-| [[Roshini Kempadoo]]                                     |
-| [[Brigit Kempler]]                                       |
-| [[Robert Kendall]]                                       |
-| [[Rob Swigart]]                                          |
-| [[Judith Kerman]]                                        |
-| [[Brian Kerr]]                                           |
-| [[David Kersan]]                                         |
-| [[Maïté Kessler]]                                        |
-| [[Chris Keulemans]]                                      |
-| [[Vandana Khanna]]                                       |
-| [[Martina Kieninger]]                                    |
-| D. Kimm]]                                                |
-| [[Simon King]]                                           |
-| [[Dylan Kinnett]]                                        |
-| [[Martin Kippenberger]]                                  |
-| [[Friedrich Kirschner]]                                  |
-| [[Terry Kirts]]                                          |
-| [[Chris Klimas]]                                         |
-| [[Frank Klötgen]]                                        |
-| [[Michiel Knaven]]                                       |
-| [[Matthew Knight]]                                       |
-| [[Kenji Kojima]]                                         |
-| [[Tanaka Koki]]                                          |
-| KOP]]                                                    |
-| [[Kim Köster]]                                           |
-| [[Shirin Kouldaji]]                                      |
-| [[Dina Kraft]]                                           |
-| [[Mark Kremers]]                                         |
-| KRN]]                                                    |
-| Dermineur KRN]]                                          |
-| [[Orit Kruglanski]]                                      |
-| [[Jaroslaw Kujda]]                                       |
-| [[John Kusch]]                                           |
-| [[Abdellatif Laâbi]]                                     |
-| Abendroth LAb[au]]]                                      |
-| [[Lewis LaCook]]                                         |
-| [[Moana Ladouceur]]                                      |
-| [[Tamara Laï]]                                           |
-| [[Simon Lalli]]                                          |
-| [[Joanne Lalonde]]                                       |
-| [[Jonathan Land]]                                        |
-| [[Andreas Angelidakis]]                                  |
-| [[Monique Antelme]]                                      |
-| [[Artcart]]                                              |
-| [[Michael Benedetti]]                                    |
-| [[Layla Curtis]]                                         |
-| [[Cyril De Graeve]]                                      |
-| [[Sinclair Dumontais]]                                   |
-| [[Lucie Duval]]                                          |
-| [[Myriam Bernardi]]                                      |
-| [[Pierre-Louis Patoine]]                                 |
-| [[Guy-Max Jacquemelle]]                                  |
-| [[Jeannette Lambert]]                                    |
-| [[Michel Lefebvre]]                                      |
-| [[Judy Malloy]]                                          |
-| [[Mitsiko Miller]]                                       |
-| [[Arturo Piza]]                                          |
-| [[Catherine Ramus]]                                      |
-| [[Ann Rocard]]                                           |
-| [[Mariana Rubio]]                                        |
-| [[Isabel Saij]]                                          |
-| [[John David Zuern]]                                     |
-| [[Pär Lannerö]]                                          |
-| [[Jean-Pierre Lapointe]]                                 |
-| [[Tina LaPorta]]                                         |
-| [[Deena Larsen]]                                         |
-| [[Matthieu Laurette]]                                    |
-| [[Dorianne Laux]]                                        |
-| [[Hugo Lavallée]]                                        |
-| [[Sophie Lavaud]]                                        |
-| [[Philippe Lavergne]]                                    |
-| [[Kerry Lawrynovicz]]                                    |
-| Le Cercle Ramo Nash]]                                    |
-| [[Martin Le Chevallier]]                                 |
-| [[Mael Le Mée]]                                          |
-| [[Karen Le Ninan]]                                       |
-| [[Juan Jean-Claude Le Parc]]                             |
-| [[Juan Jean-Claude Le Parc]]                                         |
-| [[Karine Lebrun]]                                        |
-| [[Danny Ledonne]]                                        |
-| [[Ang Lai Lee]]                                          |
-| [[Joseph Lefévre]]                                       |
-| [[Jael Lehmann]]                                         |
-| [[Donna Leishman]]                                       |
-| [[Davis B. Lektrogirl]]                                  |
-| [[Willy LeMaitre]]                                       |
-| [[Brian Lennon]]                                         |
-| [[J. B. Lenoir]]                                         |
-| [[Philipp Lenssen]]                                      |
-| [[Richard Leopold]]                                      |
-| [[Zoe Leoudaki]]                                         |
-| [[Kurtis Lesick]]                                        |
-| [[Yvan Lessard]]                                         |
-| [[Xavier Leton]]                                         |
-| [[Florence Levert]]                                      |
-| [[Golan Levin]]                                          |
-| Ars Electronica]]                                        |
-| [[Kamal Nigam]]                                          |
-| [[Paula Levine]]                                         |
-| [[Céline Lévy Bosio]]                                    |
-| [[Jason Edward Lewis]]                                   |
-| [[Jennifer Ley]]                                         |
-| The Light Surgeons]]                                     |
-| [[María Guzmán Ligorit]]                                 |
-| [[Stephen Linhart]]                                      |
-| [[Gregory Little]]                                       |
-| [[Timothy Liu]]                                          |
-| [[Victor Liu]]                                           |
-| [[Serge Livrozet]]                                       |
-| [[Fernando Llanos]]                                      |
-| [[Alexis Lloyd]]                                         |
-| [[Jayne Loader]]                                         |
-| [[Sebastien Loghman]]                                    |
-| [[Eric Londaits]]                                        |
-| [[Jess Loseby]]                                          |
-| [[Benjamin Louis]]                                       |
-| [[Mireille Loup]]                                        |
-| [[Brighid Lowe]]                                         |
-| [[Erik Loyer]]                                           |
-| Loz]]                                                    |
-| [[Rafael Lozano-Hemmer]]                                 |
-| [[Kristin Lucas]]                                        |
-| [[Hubert Lucot]]                                         |
-| [[Peter Luining]]                                        |
-| [[Aleksandar Maćašev]]                                   |
-| [[Gwen MacGregor]]                                       |
-| [[Paule Mackrous]]                                       |
-| [[Sushma Madan]]                                         |
-| [[Frédéric Madre]]                                       |
-| [[John Maeda]]                                           |
-| [[Jill Magid]]                                           |
-| [[Bjørn Magnhildøen]]                                    |
-| [[Michael Takeo Magruder]]                               |
-| [[Éric Maillet]]                                         |
-| [[Katia Kaméli]]                                         |
-| [[Martin Mainguy]]                                       |
-| Maiueda]]                                                |
-| [[Jey Malaiperuma]]                                      |
-| [[Javier Lucia Maldonado]]                               |
-| [[David Malki]]                                          |
-| [[Cathy Marshall]]                                       |
-| [[Sonya Rapoport]]                                       |
-| [[Dave Mandi]]                                           |
-| [[Michael Mandiberg]]                                    |
-| [[Miltos Manetas]]                                       |
-| [[Chris Mann]]                                           |
-| [[Valeria Marcon Gamboa]]                                |
-| [[Javier Marín]]                                         |
-| [[Chico Marinho]]                                        |
-| [[Mark C. Marino]]                                       |
-| [[Paul Marino]]                                          |
-| [[Farah Marklevits]]                                     |
-| [[Amaia Markuleta]]                                      |
-| [[Bill Marsh]]                                           |
-| [[Garry Newman]]                                         |
-| [[Charles Marsolais-Ricard]]                             |
-| [[Lisa Tronca]]                                          |
-| [[Alexandra L. Martin]]                                   |
-| [[Hilary Martin]]                                        |
-| [[Juliet Ann Martin]]                                    |
-| [[Tony Martin]]                                          |
-| [[Irene Martinez]]                                       |
-| [[Sara Martorell]]                                       |
-| [[Olivier Marty]]                                        |
-| [[Wade Marynowsky]]                                      |
-| [[James Masi]]                                           |
-| [[Isabelle Massu]]                                       |
-| [[Pauline Masurel]]                                      |
-| [[Julia Masvernat]]                                      |
-| [[Michael Mateas]]                                       |
-| Mattbutt]]                                               |
-| [[Eva Mattes]]                                           |
-| [[Sonja Max]]                                            |
-| [[Merche Mayayo]]                                        |
-| [[Ariane Mayer]]                                         |
-| [[Marcello Mazzella]]                                    |
-| [[Scott McCloud]]                                        |
-| [[Jillian Mcdonald]]                                     |
-| [[Conor McGarrigle]]                                     |
-| [[Tammy McGovern]]                                       |
-| [[Tim McLaughlin]]                                       |
-| [[Leire Medrano]]                                        |
-| [[Nekane Navarro]]                                       |
-| [[Julie Mehretu]]                                        |
-| [[Miranda F. Mellis]]                                    |
-| [[Xander Mellish]]                                       |
-| [[Talan Memmott]]                                        |
-| [[Pierre Ménard]]                                        |
-| [[María Mencía]]                                         |
-| [[Antonio Mendoza]]                                      |
-| Menear]]                                                 |
-| [[Lorenzo Menoud]]                                       |
-| [[Yucef Merhi]]                                          |
-| [[Natacha Merritt]]                                      |
-| [[Richard Merwarth]]                                     |
-| [[Trevor Van Meter]]                                     |
-| [[Albertine Meunier]]                                    |
-| [[Jean-Paul Meunier]]                                    |
-| [[Wesley Thomas Meyer]]                                  |
-| [[Abinadi Meza]]                                         |
-| [[K. Michel]]                                             |
-| [[Cinader Miekal And]]                                   |
-| [[Rob Mikuriya]]                                         |
-| [[Matthew Thomas Miller]]                                       |
-| [[Wayne Miller]]                                         |
-| [[Stéphane Million]]                                     |
-| [[Graham Milton]]                                        |
-| [[Hidekazu Minami]]                                      |
-| [[Jonathan Minton]]                                      |
-| [[Francis Mizio]]                                        |
-| [[Christian Moeller]]                                    |
-| [[Molleindustria]]                                       |
-| [[Patric Mondou]]                                        |
-| [[Ander Monson]]                                         |
-| [[Jeremy Thorp]]                                         |
-| [[Mónica Montes]]                                        |
-| [[Scott Rettberg]]                                       |
-| [[Janire Morales]]                                       |
-| [[Volker Morawe]]                                        |
-| [[Antoine Moreau]]                                       |
-| [[Dave Morice]]                                          |
-| [[Jef Morlan]]                                           |
-| Morrigan]]                                               |
-| [[Judd Morrissey]]                                       |
-| [[Przemyslaw Moskal]]                                    |
-| [[Jackie Moss]]                                          |
-| [[Thylias Moss]]                                         |
-| [[Alexander Mouton]]                                     |
-| [[Nils Mühlenbruch]]                                     |
-| [[Rick Mullarky]]                                        |
-| [[Andreas Müller]]                                       |
-| [[Markus Müller]]                                        |
-| [[Mathieu Mundviller]]                                   |
-| [[Jim Munroe]]                                           |
-| [[Anna Munster]]                                         |
-| [[Robbin Murphy]]                                        |
-| [[Amaya Muruzabal]]                                      |
-| [[Maitena Muruzabal]]                                    |
-| [[Ciro Múseres]]                                         |
-| [[Marye Musset]]                                         |
-| [[Bruno Nadeau]]                                         |
-| [[Motomichi Nakamura]]                                   |
-| [[Thomas Swiss]]                                           |
-| [[Yugo Nakamura]]                                        |
-| [[Napier]]                                               |
-| [[Mark Napier]]                                          |
-| [[Steve Napierski]]                                      |
-| [[Norman Nawrocki]]                                      |
-| [[Linda Hammond]]                                        |
-| [[Lisa Ndejuru]]                                         |
-| [[Martine Neddam]]                                       |
-| [[Neen Stars]]                                           |
-| [[Nekomook]]                                             |
-| [[Jason Nelson]]                                         |
-| [[Alexis Nema]]                                          |
-| [[Ruth Nestvold]]                                        |
-| [[Norie Neumark]]                                        |
-| [[Meghan Newell]]                                        |
-| [[Huong Ngo]]                                            |
-| [[Thuyen Nguyen]]                                        |
-| [[Roland Niccoli]]                                       |
-| [[Robert Nideffer]]                                      |
-| [[Jogchem Niemandsverdriet]]                             |
-| [[Marko Niemi]]                                          |
-| [[Nino]]                                                 |
-| [[Briggs Nisbet]]                                        |
-| [[Millie Niss]]                                          |
-| [[Christian Nold]]                                       |
-| [[Lisa Nold]]                                            |
-| [[Nadine Norman]]                                        |
-| [[Ryan North]]                                           |
-| [[Casimir Nozkowski]]                                    |
-| [[Aisling O'Beirn]]                                      |
-| [[Pat O'Neill]]                                          |
-| [[Karen O'Rourke]]                                       |
-| [[Mendi Obadike]]                                        |
-| [[J. Oda]]                                                |
-| [[Dietmar Offenhuber]]                                   |
-| [[Ragnar Helgi Olafsson]]                                |
-| [[Ainara Echaniz Olaizola]]                              |
-| [[Lance Olsen]]                                          |
-| [[Chris Onstad]]                                         |
-| [[Ophélia]]                                              |
-| [[Julian Opie]]                                          |
-| [[Ornières]]                                             |
-| [[Santiago Ortiz]]                                       |
-| [[Ovosite]]                                              |
-| [[Zanas Pablo]]                                          |
-| [[Sugar Seville Pacino Hercules]]                        |
-| [[Friederike Paetzold]]                                   |
-| [[Stéphan Pain]]                                         |
-| [[Mads Skovbjerg Paldam]]                                |
-| [[Palle Torsson]]                                        |
-| [[Bernstrup Palle Torsson]]                              |
-| [[Amélie Paquet]]                                        |
-| [[Roc Parés]]                                            |
-| [[Charley Parker]]                                       |
-| [[Jeff Parker]]                                          |
-| [[James Paterson]]                                       |
-| [[Simon Patterson]]                                      |
-| [[Milorad Pavic]]                                        |
-| [[K. M. Payne]]                                           |
-| [[Alan Peacok]]                                          |
-| [[Daniel Pearce]]                                        |
-| [[Derek Pearcy]]                                         |
-| [[Alix Pearlstein]]                                      |
-| [[Xavier Pehuet]]                                        |
-| [[Vic Pelletier]]                                        |
-| [[Wili Peloche]]                                         |
-| [[Simon Perchik]]                                        |
-| [[Jacques Perconte]]                                     |
-| [[Chelsea Peretti]]                                      |
-| [[Jonah Peretti]]                                        |
-| [[Isabel Pérez]]                                         |
-| [[Giles Perring]]                                        |
-| [[Laurence Perron]]                                      |
-| [[Pablo Peschiera]]                                      |
-| [[M. R. Petit]]                                           |
-| [[Kiki Petrosino]]                                       |
-| [[Patrick Phillips]]                                     |
-| [[Manon Picard]]                                         |
-| [[Erik Pihel]]                                           |
-| [[Juan Pintabona]]                                       |
-| [[Jörg Piringer]]                                        |
-| [[Émilie Pitoiset]]                                      |
-| [[Angelo Plessas]]                                       |
-| [[Esther Polak]]                                         |
-| [[Jenny Pollak]]                                         |
-| [[Janis Pönisch]]                                        |
-| [[Tristan Pope]]                                         |
-| [[Zurine Porres Monreal]]                                |
-| [[Beth Porter]]                                          |
-| [[Julie Potvin]]                                         |
-| [[William Poundstone]]                                   |
-| [[Melvil Poupaud]]                                       |
-| [[Derek Powazek]]                                        |
-| [[Tom Cosgrave]]                                         |
-| [[John Prendergast]]                                     |
-| [[Rebeca Antolin Prieto]]                                |
-| [[Claudia Probst]]                                       |
-| [[Geneviève Provencher]]                                 |
-| [[Stefan Schemat]]                                       |
-| [[Pyo]]                                                  |
-| [[Eva Quintas]]                                          |
-| [[Robert Arellano aka Bobby Rabyd]]                      |
-| [[Melinda Rackham]]                                      |
-| [[Leila Rae]]                                            |
-| [[Heather Raikes]]                                       |
-| [[Emma Ramey]]                                           |
-| [[Adam Randy]]                                           |
-| [[Jean Ranger]]                                          |
-| [[Marie-José Sat]]                                       |
-| [[Rechord]]                                              |
-| [[Aaron A. Reed]]                                        |
-| [[David Rees]]                                           |
-| [[Alvaro del Val Resano]]                                |
-| [[Jay Resop]]                                            |
-| [[Jean-Hugues Réty]]                                     |
-| [[Mikel Rey]]                                            |
-| [[Oskia Parada Rey]]                                     |
-| [[Owain Rich]]                                           |
-| [[Urs Richle]]                                           |
-| [[John Riddell]]                                         |
-| [[Shawn Rider]]                                          |
-| [[Eric Riel]]                                            |
-| [[Ken Rinaldo]]                                          |
-| [[Don Ritter]]                                           |
-| [[Raquel Rivera]]                                        |
-| [[Benoît Robin]]                                         |
-| [[Régine Robin]]                                         |
-| [[Zev Robinson]]                                         |
-| [[Joellyn Rock]]                                         |
-| [[Donald Rodney]]                                        |
-| [[Tania Jimena Rodríguez García]]                        |
-| [[Jaime Alejandro Rodríguez Ruiz]]                            |
-| [[Thimothée Rolin]]                                      |
-| [[Gustavo Romano]]                                       |
-| [[Nicolas Rome]]                                         |
-| [[Sam Baas Ronald Meijers]]                              |
-| [[Nik Roope]]                                            |
-| [[Roosterteeth]]                                         |
-| [[Jim Rosenberg]]                                        |
-| [[Tony Round]]                                           |
-| [[Rafaël Rozendaal]]                                     |
-| RTMARK]]                                                 |
-| [[Teri Rueb]]                                            |
-| [[Ana Biurrun Ruiz]]                                     |
-| [[Jean-Jacques Rullier]]                                 |
-| [[Frieder Rusmann]]                                      |
-| [[Patricia Rydzok]]                                      |
-| [[Geoffrey Ryman]]                                       |
-| [[Éric Sadin]]                                           |
-| [[Alexandra Saemmer]]                                    |
-| [[Jean-Noël Saintrapt]]                                  |
-| [[David Z. Saltz]]                                          |
-| [[Eryk Salvaggio]]                                       |
-| [[Alain Salvatore]]                                      |
-| [[Jes Sambola]]                                          |
-| [[Bertrand Sampeur]]                                     |
-| [[Michaël Samyn]]                                        |
-| [[Christy Sheffield Sanford]]                            |
-| [[Barbara Sansone]]                                      |
-| [[Verónica Perez Santamaria]]                            |
-| [[Frédérique Santune]]                                   |
-| [[Megan Sapnar]]                                         |
-| [[Galina Savitskaia]]                                    |
-| [[Suza Scalora]]                                         |
-| [[Steven Schkolne]]                                      |
-| [[Anne-Marie Schleinner]]                                |
-| [[karsten schmidt]]                                      |
-| [[Sebastian Schmieg]]                                    |
-| [[Antoine Schmitt]]                                      |
-| [[Klaus F. Schneider]]                                   |
-| [[Tamar Schori]]                                         |
-| [[Raimund Schreiber]]                                    |
-| [[Dirk Schröder]]                                        |
-| [[Heather Lee Schroeder]]                                |
-| [[Susan Schwartzenberg]]                                 |
-| Second Front]]                                           |
-| [[Seelans]]                                              |
-| [[sumoto.iki]] [[anDre]]                                 |
-| [[Gebhard Sengmüller]]                                   |
-| [[Éric Sérandour]]                                       |
-| Sero]]                                                   |
-| [[Marianne Shaneen]]                                     |
-| Shape2]]                                                 |
-| [[Annie Shapiro]]                                        |
-| [[Brenda Shaugnessy]]                                    |
-| [[B. T. Shaw]]                                            |
-| [[Tomoo Shimomura]]                                      |
-| [[Dan Shiovitz]]                                         |
-| [[Emily Short]]                                          |
-| [[Stephan Shröder]]                                      |
-| [[Alexei Shulgin]]                                       |
-| [[Cary Shulman]]                                         |
-| [[Michael Shumate]]                                      |
-| [[Isabelle Sigal]]                                       |
-| [[Juliette Silva]]                                       |
-| [[Rick Silva]]                                           |
-| [[John F. Simon]]                                    |
-| [[Mathieu Simoneau]]                                     |
-| [[Candas Sisman]]                                        |
-| [[John Slepian]]                                         |
-| [[D. Smirnoff]]                                          |
-| [[Bruce Smith]]                                          |
-| [[Harry Smith]]                                          |
-| [[Hazel Smith]]                                          |
-| [[Barry Smylie]]                                         |
-| [[John Bell]]                                            |
-| [[Ian Campbell]]                                         |
-| [[Susan Katz]]                                           |
-| [[Alan Sondheim]]                                        |
-| [[Jeff Wietor]]                                          |
-| [[Richard Smyth]]                                        |
-| [[Johnathan Snyder]]                                     |
-| [[Laurel Snyder]]                                        |
-| [[Yoshi Sodeoka]]                                        |
-| [[Braxton Soderman]]                                     |
-| [[Leonardo Solaas]]                                      |
-| [[Cornelia Sollfrank]]                                   |
-| [[Kean Soo]]                                             |
-| [[Angela Sorby]]                                         |
-| [[Paul Soriano]]                                         |
-| [[Mauricio Sosa Noreña]]                                 |
-| Soundtoys.net]]                                          |
-| [[Kate Southworth]]                                      |
-| [[Robert Spahr]]                                         |
-| [[Teo Spiller]]                                          |
-| Spookyrobot]]                                            |
-| Squidsoup]]                                              |
-| [[Joseph Squier]]                                        |
-| [[Carrie St. George]]                                    |
-| [[Stamen Design]]                                        |
-| [[Curtis Stamen]]                                        |
-| [[Stanza]]                                               |
-| [[Jacqueline Starer]]                                    |
-| [[Rose Stasuk]]                                          |
-| [[John Steeplechase]]                                    |
-| [[Jyanni Steffenson]]                                    |
-| [[Darcey Steinke]]                                       |
-| [[Shirley Stephenson]]                                   |
-| [[J. Richard Stevens]]                                      |
-| [[Still Water Lab]]                                      |
-| [[Storybeat]]                                            |
-| [[Lynn Stowe]]                                           |
-| [[Mauricio Islas Strassburger]]                          |
-| [[Otto Von Strassenbach]]                                |
-| [[Cynthia Lawson]]                                       |
-| [[Kim Stringfellow]]                                     |
-| [[Eugene Stroble]]                                       |
-| [[Igor Štromajer]]                                       |
-| [[Beth Stryker]]                                         |
-| [[Shao-lien Su]]                                         |
-| sumoto.iki]]                                             |
-| [[Michael Szpakowski]]                                   |
-| [[Athena Tacha]]                                         |
-| [[Atau Tanaka]]                                          |
-| [[Christiane Tantôt Carlut]]                             |
-| tats]]                                                   |
-| [[Michael Teig]]                                         |
-| [[Texelse boys]]                                         |
-| [[Eugene Thacker]]                                       |
-| [[Klaus Thaler]]                                         |
-| [[Pall Thayer]]                                          |
-| DBox The Builders Association]]                          |
-| The Cornell University Library]]                         |
-| [[The Panty Raiders]]                                    |
-| [[Katie Marsh]]                                          |
-| [[The Polyphonic Spree]]                                 |
-| [[The Rangers]]                                          |
-| [[The Synthetic Characters Group]]                       |
-| [[The Van Gogh-Goghs]]                                   |
-| [[Thierry Théolier]]                                     |
-| [[Axel Heide]]                                           |
-| [[Tamiko Thiel]]                                         |
-| [[Mark A. Thomas]]                                       |
-| [[Sue Thomas]]                                           |
-| [[Andrei R. Thomaz]]                                     |
-| [[Jeffrey Thomson]]                                      |
-| [[Jon Thomson]]                                          |
-| [[Helen Thorington]]                                     |
-| [[Jo-Anne Green]]                                        |
-| [[Eric Schefter]]                                        |
-| [[Ainhoa Tilves]]                                        |
-| Time's Up]]                                              |
-| [[Ernesto Timor]]                                        |
-| [[Mark Tinkler]]                                         |
-| [[Ainara Tirapu]]                                        |
-| [[Wolfgang Tischer]]                                     |
-| [[Eugenio Tisselli]]                                     |
-| [[Daniele Tito]]                                         |
-| [[Laure Tixier]]                                         |
-| TNWK]]                                                   |
-| [[Brad Todd]]                                            |
-| [[Enrico Tomaselli]]                                     |
-| [[John Tonkin]]                                          |
-| [[Jan Torpus]]                                           |
-| [[Rui Torres]]                                           |
-| [[Toschiendo]]                                           |
-| [[Nikola Tosic]]                                         |
-| Toxi]]                                                   |
-| [[Gilles Tran]]                                          |
-| Trashconnection]]                                        |
-| [[Christopher K. Travis]]                                |
-| [[Alexandra Tremblay]]                                   |
-| [[Trip dixon]] dogsbollocks                              |
-| [[Michael Trommer]]                                      |
-| [[Lewis Trondheim]]                                      |
-| [[Colleen Tully]]                                        |
-| [[Michele Turre]]                                        |
-| [[Gabe Tycho]]                                           |
-| [[Louis Ucciani]]                                        |
-| [[Ralph Ueltzhoeffer]]                                   |
-| [[Gregory L. Ulmer]]                                        |
-| Universidad de Navarra]]                                 |
-| [[Ana María Uribe]]                                      |
-| [[Andrea Urlberger]]                                     |
-| [[Jason Van Anden]]                                      |
-| [[Michel van der Haagen]]                                |
-| [[A. Van Jordan]]                                        |
-| [[Michael van Mantgem]]                                  |
-| [[Jilt Van Moorst]]                                      |
-| [[Patrick Vanhaverbeke]]                                 |
-| [[Alexandre Venera]]                                     |
-| [[Ainhoa Ventura]]                                       |
-| [[Suzete Venturelli]]                                    |
-| [[Renaud Vercey]]                                        |
-| [[Aymeric Vergnon d'Alançon]]                            |
-| [[Jean-François Verreault]]                              |
-| [[Victoria Vesna]]                                       |
-| [[Gerrie Villon]]                                        |
-| [[Danny Vinik]]                                          |
-| [[Stephen Vitiello]]                                     |
-| [[Ethan Vogt]]                                           |
-| [[Vlasta Volcano]]                                       |
-| [[Ana Clara Voog]]                                       |
-| [[Sylvain Vriens]]                                       |
-| [[Tamara Vukov]]                                         |
-| [[Dan Waber]]                                            |
-| [[Emmanuelle Waeckerle]]                                 |
-| [[Gwenola Wagon]]                                        |
-| [[Josh Carroll]]                                         |
-| [[Noah Wardrip-Fruin]]                                   |
-| [[Mary Warnell]]                                         |
-| [[Junji Watanabe]]                                         |
-| [[Wayne Dunkley]]                                        |
-| [[Annette Weintraub]]                                    |
-| [[Joel Weishaus]]                                        |
-| [[Christopher Werby]]                                    |
-| [[Marta L. Werner]]                                         |
-| [[Kim White]]                                            |
-| [[Michael White]]                                        |
-| [[Helen Whitehead]]                                      |
-| [[Ryan Whyte]]                                           |
-| [[Kate Wild]]                                            |
-| [[Harald Winkler]]                                       |
-| [[Ronald Wisse]]                                         |
-| [[Rob Wittig]]                                           |
-| [[Eva Wohlgemuth]]                                       |
-| [[Andrea Wollensak]]                                     |
-| [[Jeremy Wood]]                                          |
-| [[Philip Wood]]                                          |
-| Worlds Apart Production]]                                |
-| [[Sean Woznicki]]                                        |
-| [[Alyssa Wright]]                                        |
-| [[Andrew D. Wright]]                                     |
-| [[Robert Wright]]                                        |
-| [[Nanette Wylde]]                                        |
-| [[xtine burrough]]                                       |
-| Xurban collective]]                                      |
-| [[Year01]]                                               |
-| [[C. J. Yeh]]                                            |
-| [[Yenz]]                                                 |
-| [[Young-Hae Chang Heavy Industries]]                     |
-| [[Jimpunk Exonemo]]                                      |
-| [[Jonathan Yuen]]                                        |
-| [[Jéro Yun]]                                             |
-| [[Zazalie Z.]]                                           |
-| [[Horacio Zabala]]                                       |
-| [[Carlo Zanni]]                                          |
-| [[Hydi Zaster]]                                          |
-| [[Paul Zelevansky]]                                      |
-| [[Jody Zellen]]                                          |
-| [[Marina Zerbarini]]                                     |
-| [[Philippe Zulaica]]                                     |
-| [[Ricardo Miranda Zúñiga]]                               |
+- [[Laurie Anderson]]
+- [[Jim Andrews]]
+- [[Levi Asher]]
+- [[Michael Benedetti]]
+- [[Stephane Bonnard]]
+- [[Sawad Brooks]]
+- [[J. R. Carpenter]]
+- [[Shu Lea Cheang]]
+- [[Martha Conway]]
+- [[Char Davies]]
+- [[Bernard Demiaux]]
+- [[Claire Allan Dinsmore]]
+- [[Pierre Duforeau]]
+- [[Christa Erickson]]
+- [[Edward Falco]]
+- [[Lynn Forest]]
+- [[Richard Gess]]
+- [[Alain Gicquel]]
+- [[Loss Pequeño Glazier]]
+- [[Ken Goldberg]]
+- [[Shelley Jackson]]
+- [[Philippe De Jonckheere]]
+- [[Yael Kanarek]]
+- [[Nancy Kaplan]]
+- [[Judith Kerman]]
+- [[Michiel Knaven]]
+- [[Judy Malloy]]
+- [[Michael van Mantgem]]
+- [[Cathy Marshall]]
+- [[Tim McLaughlin]]
+- [[Stuart Moulthrop]]
+- [[Ruth Nestvold]]
+- [[Briggs Nisbet]]
+- [[Charley Parker]]
+- [[Ana Richardson]]
+- [[Benoît Robin]]
+- [[Lisa Robin]]
+- [[Gustavo Romano]]
+- [[Joseph Santarromana]]
+- [[Eric Schefter]]
+- [[Annie Shapiro]]
+- [[Joseph Squier]]
+- [[Jyanni Steffenson]]
+- [[Beth Stryker]]
+- [[Rob Swigart]]
+- [[Mark A. Thomas]]
+- [[Helen Thorington]]
+- [[Gregory L. Ulmer]]
+- [[Danny Vinik]]
+- [[Lisa Marie Walker]]
+- [[Harald Winkler]]
+- [[Group Z.]]
 
+### 1996
 
+- [[Jim Andrews]]
+- [[Daniel García Andújar]]
+- [[Johannes Auer]]
+- [[Isabelle Aveline]]
+- [[Aurélien Bambagioni]]
+- [[Ambroise Barras]]
+- [[Hugues Bartnig]]
+- [[Meredith Beam]]
+- [[Stephen D. Benning]]
+- [[Tobias Bernstrup]]
+- [[Simon Biggs]]
+- [[Philippa J. Burne]]
+- [[Christiane Tantôt Carlut]]
+- [[Martha Carrer]]
+- [[Sean Cohen]]
+- [[Pierre de La Coste]]
+- [[François Coulon]]
+- [[M. D. Coverley]]
+- [[Alison Craighead]]
+- [[Karlyn Crowley]]
+- [[Philippe Cyroulnik]]
+- [[Char Davies]]
+- [[Andy Deck]]
+- [[Pascal Delhom]]
+- [[Bernard Demiaux]]
+- [[Jay Dillemuth]]
+- [[Reinhard Döhl]]
+- [[Diana Maria Gallicchio Domingues]]
+- [[Reynald Drouhin]]
+- [[Heidi Anne Duerr]]
+- [[Marc Etc]]
+- [[Elspeth Fahey]]
+- [[Allen S. Firstenberg]]
+- [[Andrea M. Fontaine]]
+- [[Tania Fraga]]
+- [[Nicolas Frespech]]
+- [[S. A Fulkerson]]
+- [[Jean-Michel Gautreau]]
+- [[Karen Geer]]
+- [[Jesse Gilbert]]
+- [[Jean-Rémi Gratadour]]
+- [[Jo-Anne Green]]
+- [[Angela Gunn]]
+- [[Carolyn Guyer]]
+- [[Jenny Hanna]]
+- [[Curtis Harrell]]
+- [[David Herrstrom]]
+- [[Micheal House]]
+- [[Andrew Hubbard]]
+- [[Gavin D. Inglis]]
+- [[Jadimo]]
+- [[Narciso Jaramillo]]
+- [[Jodi]]
+- [[Michael Joyce]]
+- [[Matt Kirschenbaum]]
+- [[Jean-Pierre Lapointe]]
+- [[Alex Lesman]]
+- [[Olia Lialina]]
+- [[Dawn M. Lincicome]]
+- [[Stephen Linhart]]
+- [[Victor Little]]
+- [[Jayne Loader]]
+- [[Frédéric Madre]]
+- [[Judy Malloy]]
+- [[Duke Marr]]
+- [[Ahasiw Maskegon-Iskwew]]
+- [[Xander Mellish]]
+- [[Shar Milano]]
+- [[Matthew Thomas Miller]]
+- [[Jennifer Mnookin]]
+- [[Antoine Moreau]]
+- [[Stuart Moulthrop]]
+- [[Martine Neddam]]
+- [[Adam Ott]]
+- [[Wili Peloche]]
+- [[Martha Petry]]
+- [[Derek Powazek]]
+- [[Guilberto Prado]]
+- [[Worlds Apart Production]]
+- [[Kent Puckett]]
+- [[Robert Arellano aka Bobby Rabyd]]
+- [[Melinda Rackham]]
+- [[Leila Rae]]
+- [[Sonya Rapoport]]
+- [[Rhizome]]
+- [[Ana Richardson]]
+- [[Jennifer Ringley]]
+- [[Raquel Rivera]]
+- [[Jim Rosenberg]]
+- [[Geoffrey Ryman]]
+- [[Richard de Seze]]
+- [[Michael Shumate]]
+- [[John F. Simon]]
+- [[Richard Smyth]]
+- [[Paul Soriano]]
+- [[Rose Stasuk]]
+- [[Athena Tacha]]
+- [[Helen Thorington]]
+- [[Palle Torsson]]
+- [[Catherine Tousignant]]
+- [[Christopher K. Travis]]
+- [[Lewis Trondheim]]
+- [[Louis Ucciani]]
+- [[Ben Vautier]]
+- [[Suzete Venturelli]]
+- [[Christopher Werby]]
+- [[Helen Whitehead]]
+- [[Philip Wood]]
 
-**
+### 1997
+
+- [[Annie Abrahams]]
+- [[Pete Abrams]]
+- [[Nicolas Albrieux]]
+- [[Mark Amerika]]
+- [[Jim Andrews]]
+- [[Joan Ashworth]]
+- [[Johannes Auer]]
+- [[Olivier Balmat]]
+- [[Nick Bantock]]
+- [[Richard Barbeau]]
+- [[Det Bazelmans]]
+- [[Chantal Beasly]]
+- [[Susanne Berkenheger]]
+- [[Diane Bertolo]]
+- [[Dan Blore]]
+- [[Bill Bly]]
+- [[Magnus Bodin]]
+- [[Jeff de Boer]]
+- [[Bas Böttcher]]
+- [[Catherine Bourgeois]]
+- [[Lucie de Boutiny]]
+- [[Sawad Brooks]]
+- [[Richard Brown]]
+- [[Detlef Bursiek]]
+- [[Laure Carlon]]
+- [[J. R. Carpenter]]
+- [[Rollo Carpenter]]
+- [[Philippe Castellin]]
+- [[Deborah Castignoli]]
+- [[Rodney Chang]]
+- [[Wes Chapman]]
+- [[Claude Closky]]
+- [[Leon Cmielewski]]
+- [[Susan Collins]]
+- [[Nicolas Corniglion]]
+- [[Vuk Ćosić]]
+- [[Alison Craighead]]
+- [[Céline Curiol]]
+- [[Carol Dallaire]]
+- [[Luc Dall'Armellina]]
+- [[Mike Darby]]
+- [[Char Davies]]
+- [[Michael Dean]]
+- [[Fabien Dekeyser]]
+- [[Bernard Demiaux]]
+- [[Marie-Christine d'Erceville]]
+- [[Mireille Disdero-Seassau]]
+- [[Reinhard Döhl]]
+- [[Ricardo Dominguez]]
+- [[Aline Elorn]]
+- [[Nicolas Espitalier]]
+- [[Edward Falco]]
+- [[Oscar Ferreiro]]
+- [[Geoffroy Filho]]
+- [[Mary Flanagan]]
+- [[Nicolas Frespech]]
+- [[Geniwate]]
+- [[Alex Gifford]]
+- [[Bedric Glaser]]
+- [[Cyril De Graeve]]
+- [[Michael Grimm]]
+- [[David Herrstrom]]
+- [[Garnet Hertz]]
+- [[Jonathan Hodgson]]
+- [[Shelley Jackson]]
+- [[Adriene Jenik]]
+- [[Eduardo Kac]]
+- [[Frederic Kaplan]]
+- [[Andy Kennedy]]
+- [[Martina Kieninger]]
+- [[Bernhard Knoblach]]
+- [[Abdellatif Laâbi]]
+- [[Jeannette Lambert]]
+- [[Deena Larsen]]
+- [[Yvan Lessard]]
+- [[Golan Levin]]
+- [[The Cornell University Library]]
+- [[Ruth Lingford]]
+- [[Miltos Manetas]]
+- [[Juliet Ann Martin]]
+- [[Ron Mastine]]
+- [[Alex Mayhew]]
+- [[Philippe Meuriot]]
+- [[Anika Mignotte]]
+- [[Christian Moeller]]
+- [[Jef Morlan]]
+- [[Stuart Moulthrop]]
+- [[Le Cercle Ramo Nash]]
+- [[Ms. Neko]]
+- [[Ovosite]]
+- [[Alix Pearlstein]]
+- [[Karolyn Pike]]
+- [[Joshua Portway]]
+- [[The Rangers]]
+- [[Ana Richardson]]
+- [[Francesca da Rimini]]
+- [[Jennifer Ringley]]
+- [[Raquel Rivera]]
+- [[Claude Rouah]]
+- [[Alain Salvatore]]
+- [[Christy Sheffield Sanford]]
+- [[Antoine Schmitt]]
+- [[Klaus F. Schneider]]
+- [[Alfred Schreiber]]
+- [[Raimund Schreiber]]
+- [[Sero]]
+- [[Brian Short]]
+- [[John F. Simon]]
+- [[Stanza]]
+- [[Josephine Starrs]]
+- [[Andy Staveley]]
+- [[Reiner Strasser]]
+- [[Stephanie Strickland]]
+- [[Beth Stryker]]
+- [[Silvere Tajan]]
+- [[Jeannette Taylor]]
+- [[Klaus Thaler]]
+- [[Sue Thomas]]
+- [[Helen Thorington]]
+- [[Matthew Thurling]]
+- [[Wolfgang Tischer]]
+- [[Laure Tixier]]
+- [[John Tonkin]]
+- [[Palle Torsson]]
+- [[Pascale Trudel]]
+- [[Michele Turre]]
+- [[Darren Umney]]
+- [[Ana María Uribe]]
+- [[Béatriz De Val]]
+- [[Gerrie Villon]]
+- [[Ana Clara Voog]]
+- [[Jennifer Weise]]
+- [[Helen Whitehead]]
+- [[Daniel Withrow]]
+- [[Eva Wohlgemuth]]
+- [[Andrew D. Wright]]
+- [[Horacio Zabala]]
+
+### 1998
+
+- [[Annie Abrahams]]
+- [[Amanda]]
+- [[Frank Amos]]
+- [[Miekal And]]
+- [[Jim Andrews]]
+- [[John Armstrong]]
+- [[Michael Atavar]]
+- [[Johannes Auer]]
+- [[Richard Barbeau]]
+- [[Susanne Berkenheger]]
+- [[Simon Biggs]]
+- [[Bluescreen]]
+- [[Natalie Bookchin]]
+- [[Martin Boudreault]]
+- [[Anne-Cécile Brandenbourger]]
+- [[Sawad Brooks]]
+- [[Heath Bunting]]
+- [[Ian Campbell]]
+- [[J. R. Carpenter]]
+- [[Linda Carroli]]
+- [[Philippe Castellin]]
+- [[Philippe Cazal]]
+- [[Enna Chaton]]
+- [[Grégory Chatonsky]]
+- [[CodieKitty]]
+- [[Sir Adam Cooper]]
+- [[Martin S. Cossette]]
+- [[Alison Craighead]]
+- [[Jackie Craven]]
+- [[Julien d'Abrigeon]]
+- [[Luc Dall'Armellina]]
+- [[Maria Damon]]
+- [[Char Davies]]
+- [[Bernard Demiaux]]
+- [[Reinhard Döhl]]
+- [[Ricardo Dominguez]]
+- [[Exonemo]]
+- [[Cédric Fockeu]]
+- [[Nicolas Frespech]]
+- [[Gabe]]
+- [[Oliver Gassner]]
+- [[Geniwate]]
+- [[William Gillespie]]
+- [[Loss Pequeño Glazier]]
+- [[Ken Goldberg]]
+- [[Carolyn Guertin]]
+- [[Ian Haig]]
+- [[Gita Hashemi]]
+- [[H. Hoogerbrugge]]
+- [[Leslie Huppert]]
+- [[Guy Jacquesson]]
+- [[Philippe De Jonckheere]]
+- [[Carmin Karasic]]
+- [[Robert Kendall]]
+- [[Elout De kok]]
+- [[Lemmy Koopa]]
+- [[Dina Kraft]]
+- [[Deena Larsen]]
+- [[Michel Lefebvre]]
+- [[Zoe Leoudaki]]
+- [[Florence Levert]]
+- [[Jennifer Ley]]
+- [[Erik Loyer]]
+- [[Kristin Lucas]]
+- [[M. D. Coverley aka Marjorie C. Luesebrink]]
+- [[Éric Maillet]]
+- [[Frank Marquardt]]
+- [[Wade Marynowsky]]
+- [[Eva Mattes]]
+- [[Franco Mattes]]
+- [[Scott McCloud]]
+- [[Talan Memmott]]
+- [[Lorenzo Menoud]]
+- [[Yucef Merhi]]
+- [[Julie Morel]]
+- [[Robert Nideffer]]
+- [[Jogchem Niemandsverdriet]]
+- [[Milorad Pavic]]
+- [[K. M. Payne]]
+- [[Régis Quesada]]
+- [[Eva Quintas]]
+- [[Sonya Rapoport]]
+- [[Steven Reich]]
+- [[Lord Reid]]
+- [[Jay Resop]]
+- [[Scott Rettberg]]
+- [[Jean-Hugues Réty]]
+- [[Ana Richardson]]
+- [[John Riddell]]
+- [[Jennifer Ringley]]
+- [[Jean-Jacques Rullier]]
+- [[Marie-José Sat]]
+- [[Antoine Schmitt]]
+- [[Éric Sérandour]]
+- [[Sero]]
+- [[Alexei Shulgin]]
+- [[Cary Shulman]]
+- [[George Simmers]]
+- [[Nancy Smith]]
+- [[Yoshi Sodeoka]]
+- [[Sheila Sofrenovic]]
+- [[Soundtoys.net]]
+- [[Lynn Stowe]]
+- [[Dirk Stratton]]
+- [[Beth Stryker]]
+- [[Rob Swigart]]
+- [[Atau Tanaka]]
+- [[Leif Tande]]
+- [[Blast Theory]]
+- [[Jon Thomson]]
+- [[Helen Thorington]]
+- [[Kasper T. Toeplitz]]
+- [[Agence TOPO]]
+- [[Jean Torregrosa]]
+- [[Pascal Tremblay]]
+- [[Pascale Trudel]]
+- [[Tycho]]
+- [[Time's Up]]
+- [[Patrick VanDusen]]
+- [[Jean-François Verreault]]
+- [[Bernard Werber]]
+- [[Josephine Wilson]]
+- [[Stefan Wray]]
+- [[Year01]]
+- [[Group Z.]]
+
+### 1999
+
+- [[Reed 013]]
+- [[Annie Abrahams]]
+- [[Travis Alber]]
+- [[Monique Antelme]]
+- [[Mary-Kim Arnold]]
+- [[Johannes Auer]]
+- [[Cheryl E. Ball]]
+- [[Best Before.]]
+- [[Béhel]]
+- [[Thomas Bell]]
+- [[Samuel Bianchini]]
+- [[Simon Biggs]]
+- [[Joachim Blank]]
+- [[Nadia Boucher]]
+- [[Heath Bunting]]
+- [[Detlef Bursiek]]
+- [[Patrick Cahuzac]]
+- [[Roland Caignard]]
+- [[Diane Caney]]
+- [[J. R. Carpenter]]
+- [[Philippe Castellin]]
+- [[J. M. Cauville]]
+- [[John Cayley]]
+- [[Siegfried Ceballos]]
+- [[Katie Chaple]]
+- [[Sophie Charrier]]
+- [[Grégory Chatonsky]]
+- [[Edith Checa]]
+- [[Vuk Ćosić]]
+- [[M. D. Coverley]]
+- [[Joëlle Dautricourt]]
+- [[Char Davies]]
+- [[Roger T. Dean]]
+- [[Bernard Demiaux]]
+- [[Fabrice Demurger]]
+- [[Antoine Denize]]
+- [[Matthew Derby]]
+- [[Stamen Design]]
+- [[Chamonix Designers]]
+- [[Martin Diamant]]
+- [[Claire Allan Dinsmore]]
+- [[Ryan Douglas]]
+- [[Tom Drahos]]
+- [[Reynald Drouhin]]
+- [[Sinclair Dumontais]]
+- [[Paul Dupouy]]
+- [[Lucie Duval]]
+- [[Angie Eng]]
+- [[Günter Erhart]]
+- [[Exonemo]]
+- [[Edward Falco]]
+- [[Gérard Ferrandez]]
+- [[Carl Frederick]]
+- [[Nicolas Frespech]]
+- [[Collective Feels Like Friday]]
+- [[Benjamin Fry]]
+- [[Belén Gache]]
+- [[Rainer Ganahl]]
+- [[Phillip Gelher]]
+- [[Christine Genin]]
+- [[Lisa Gerrard]]
+- [[William Gillespie]]
+- [[Catherine Ginapé]]
+- [[Loss Pequeño Glazier]]
+- [[Kenneth Goldsmith]]
+- [[Carolyn Guertin]]
+- [[Jean-Philippe Halgand]]
+- [[Rebecca Harrison]]
+- [[Carroline Hazard]]
+- [[Richard E. Higgason]]
+- [[Dave Higginbotham]]
+- [[Jenny Holzer]]
+- [[Lisa Hutton]]
+- [[Gavin D. Inglis]]
+- [[Invader]]
+- [[Guy-Max Jacquemelle]]
+- [[Chris Joseph]]
+- [[Jérôme Joy]]
+- [[Michael Joyce]]
+- [[Eduardo Kac]]
+- [[Susan Katz]]
+- [[Robert Kendall]]
+- [[David Kersan]]
+- [[D. Kimm]]
+- [[Patric King]]
+- [[Frank Klötgen]]
+- [[Elout De kok]]
+- [[Tina LaPorta]]
+- [[Deena Larsen]]
+- [[Sophie Lavaud]]
+- [[Michel Lefebvre]]
+- [[Joseph Lefévre]]
+- [[Willy LeMaitre]]
+- [[Jennifer Ley]]
+- [[Olia Lialina]]
+- [[Serge Livrozet]]
+- [[Erik Loyer]]
+- [[Loz]]
+- [[Bernard Magné]]
+- [[James Masi]]
+- [[Miko Matsumura]]
+- [[Mitsiko Miller]]
+- [[Antoine Moreau]]
+- [[Julie Morel]]
+- [[Stuart Moulthrop]]
+- [[Marye Musset]]
+- [[Yugo Nakamura]]
+- [[Mark Napier]]
+- [[Jason Nelson]]
+- [[Michelle Newcome]]
+- [[Juan Jean-Claude Le Parc]]
+- [[Juan Le Parc]]
+- [[Roc Parés]]
+- [[Jeff Parker]]
+- [[James Paterson]]
+- [[Stanley Péan]]
+- [[Derek Pearcy]]
+- [[René Pibroch]]
+- [[Claudia Probst]]
+- [[Eva Quintas]]
+- [[Melinda Rackham]]
+- [[Jean-Hugues Réty]]
+- [[Ana Richardson]]
+- [[Jennifer Ringley]]
+- [[Fred Romano]]
+- [[Nik Roope]]
+- [[Eric Rosenzveig]]
+- [[RTMARK]]
+- [[Teri Rueb]]
+- [[Frieder Rusmann]]
+- [[Chuck Samuels]]
+- [[Michaël Samyn]]
+- [[Christy Sheffield Sanford]]
+- [[karsten schmidt]]
+- [[Klaus F. Schneider]]
+- [[Gebhard Sengmüller]]
+- [[Dan Shiovitz]]
+- [[MIchael Shpaizman]]
+- [[Stephan Shröder]]
+- [[Sam Simon]]
+- [[Hazel Smith]]
+- [[Barry Smylie]]
+- [[Cornelia Sollfrank]]
+- [[John Steeplechase]]
+- [[Darcey Steinke]]
+- [[Lynn Stowe]]
+- [[Reiner Strasser]]
+- [[Stephanie Strickland]]
+- [[Kim Stringfellow]]
+- [[MFA students]]
+- [[Eugene Thacker]]
+- [[Klaus Thaler]]
+- [[Clément Thomas]]
+- [[Jeffrey Thomson]]
+- [[Agence TOPO]]
+- [[Palle Torsson]]
+- [[Élène Tremblay]]
+- [[Michael Trommer]]
+- [[Michele Turre]]
+- [[Rick Valicenti]]
+- [[Von Arnold Wedemeyer]]
+- [[Joel Weishaus]]
+- [[Marta L. Werner]]
+- [[Michael White]]
+- [[Helen Whitehead]]
+- [[Jeff Wietor]]
+- [[Rob Wittig]]
+- [[Nanette Wylde]]
+- [[Yenz]]
+- [[Group Z.]]
+
+### 2000
+
+- [[0100101110101101.org]]
+- [[Antoni Abad]]
+- [[Annie Abrahams]]
+- [[Madeleine Aktypi]]
+- [[Elias Alvord]]
+- [[Miekal And]]
+- [[Jim Andrews]]
+- [[Dave Anez]]
+- [[Andreas Angelidakis]]
+- [[Ingrid Ankerson]]
+- [[Cory Arcangel]]
+- [[Artcart]]
+- [[Michael Atavar]]
+- [[Johannes Auer]]
+- [[Institute for Applied Autonomy]]
+- [[Richard Barbeau]]
+- [[Nathan Barnett]]
+- [[Martyn Bedford]]
+- [[Michel Bernard]]
+- [[Diane Bertolo]]
+- [[Samuel Bianchini]]
+- [[Alan Bigelow]]
+- [[Simon Biggs]]
+- [[Pat Binder]]
+- [[Jean-Jacques Birgé]]
+- [[Carolyn Black]]
+- [[Bluescreen]]
+- [[Murat Bodur]]
+- [[Philippe Bootz]]
+- [[Boris du Boullay]]
+- [[Édouard Boyer]]
+- [[Texelse boys]]
+- [[Étienne Brunet]]
+- [[Andrew C. Bulhak]]
+- [[Patrick-Henri Burgaud]]
+- [[Detlef Bursiek]]
+- [[C5]]
+- [[Pierrick Calvez]]
+- [[Andy Campbell]]
+- [[Ian Campbell]]
+- [[Diane Caney]]
+- [[J. R. Carpenter]]
+- [[Linda Carroli]]
+- [[Isabel Chang]]
+- [[Anne-James Chaton]]
+- [[Grégory Chatonsky]]
+- [[Martha J. Cinader]]
+- [[Nicolas Clauss]]
+- [[Arcangel Constantini]]
+- [[Vuk Ćosić]]
+- [[M. D. Coverley]]
+- [[Alison Craighead]]
+- [[David L. Crawford]]
+- [[Julien d'Abrigeon]]
+- [[Gérard Dalmon]]
+- [[Tenaya Darlington]]
+- [[Char Davies]]
+- [[Joshua Davis]]
+- [[Andy Deck]]
+- [[Bernard Demiaux]]
+- [[Claire Allan Dinsmore]]
+- [[Reinhard Döhl]]
+- [[Tom Drahos]]
+- [[Reynald Drouhin]]
+- [[Frédéric Durieux]]
+- [[Beatriz Echeverria]]
+- [[Amy Eisner]]
+- [[Entropy8Zuper!]]
+- [[Xabier Casimiro Erviti]]
+- [[Marco E-troubadour]]
+- [[Exonemo]]
+- [[FILE Electronic Language International Festival]]
+- [[Pierre-Olivier Fineltin]]
+- [[Francine Fortin]]
+- [[Nicolas Frespech]]
+- [[Pierre Frigon]]
+- [[Philip Gaedke]]
+- [[Colette Gaiter]]
+- [[Valeria Marcon Gamboa]]
+- [[Geoffrey Gatza]]
+- [[Alistair Gentry]]
+- [[Geoff]]
+- [[Benjamin Gibeaux]]
+- [[William Gillespie]]
+- [[The Van Gogh-Goghs]]
+- [[Ken Goldberg]]
+- [[Diane Greco]]
+- [[Chris Green]]
+- [[Brent Gustafson]]
+- [[Carolyn Guyer]]
+- [[Guykayser]]
+- [[Matthew Hanlon]]
+- [[Susan Harman]]
+- [[Auriea Harvey]]
+- [[Isabelle Hayeur]]
+- [[Neil Hennessy]]
+- [[Richard E. Higgason]]
+- [[Véronica Holguin]]
+- [[John Hudak]]
+- [[Jeremy Irish]]
+- [[Vicky Isley]]
+- [[Philippe De Jonckheere]]
+- [[Michael Joyce]]
+- [[Rosemary Joyce]]
+- [[Wolf Kahlen]]
+- [[Robert Kendall]]
+- [[Martin Kippenberger]]
+- [[Elout De kok]]
+- [[John Kusch]]
+- [[Jeannette Lambert]]
+- [[Pär Lannerö]]
+- [[Josh Larios]]
+- [[Deena Larsen]]
+- [[Sophie Lavaud]]
+- [[Ang Lai Lee]]
+- [[Jael Lehmann]]
+- [[Donna Leishman]]
+- [[Michel Lemaire]]
+- [[Brian Lennon]]
+- [[Gregory Little]]
+- [[Peter Luining]]
+- [[Xavier Malbreil]]
+- [[Christine Malden]]
+- [[Judy Malloy]]
+- [[Miko Matsumura]]
+- [[Conor McGarrigle]]
+- [[Tammy McGovern]]
+- [[Dylan Meissner]]
+- [[Talan Memmott]]
+- [[Natacha Merritt]]
+- [[Richard Merwarth]]
+- [[K. Michel]]
+- [[Nick Montfort]]
+- [[Julie Morel]]
+- [[Andrea Morris]]
+- [[Judd Morrissey]]
+- [[Jackie Moss]]
+- [[Robbin Murphy]]
+- [[Amaya Muruzabal]]
+- [[Mark Napier]]
+- [[Napier]]
+- [[Jason Nelson]]
+- [[Robert Nideffer]]
+- [[Aisling O'Beirn]]
+- [[Ainara Echaniz Olaizola]]
+- [[Karen O'Rourke]]
+- [[Jeff Parker]]
+- [[Simon Patterson]]
+- [[Pello Gutiérrez Peñalba]]
+- [[Marjetica Potrc]]
+- [[William Poundstone]]
+- [[Hugh Pryor]]
+- [[Adam Randy]]
+- [[Ana Richardson]]
+- [[Ken Rinaldo]]
+- [[Jennifer Ringley]]
+- [[Régine Robin]]
+- [[Thimothée Rolin]]
+- [[Bryan Roth]]
+- [[Mariana Rubio]]
+- [[Christy Sheffield Sanford]]
+- [[Megan Sapnar]]
+- [[Galina Savitskaia]]
+- [[Suza Scalora]]
+- [[Rachel Schreiber]]
+- [[Michaël Sellam]]
+- [[Emily Short]]
+- [[Stéfan Sinclair]]
+- [[Andrea Slane]]
+- [[Bruce Smith]]
+- [[Paul Smith]]
+- [[Barry Smylie]]
+- [[Alan Sondheim]]
+- [[Teo Spiller]]
+- [[Squidsoup]]
+- [[Stanza]]
+- [[Neen Stars]]
+- [[Brian Kim Stefans]]
+- [[Richard Stevens]]
+- [[Lynn Stowe]]
+- [[Reiner Strasser]]
+- [[Igor Štromajer]]
+- [[Collectif Le Club Survie]]
+- [[Rob Swigart]]
+- [[Thomas Swiss]]
+- [[Sue Thomas]]
+- [[Jeffrey Thomson]]
+- [[Mark Tinkler]]
+- [[Brad Todd]]
+- [[Gilles Tran]]
+- [[Michele Turre]]
+- [[Christian Vanderdorpe]]
+- [[Victoria Vesna]]
+- [[Dirk Vis]]
+- [[Mary Warnell]]
+- [[Annette Weintraub]]
+- [[Joel Weishaus]]
+- [[Helen Whitehead]]
+- [[Jeremy Wood]]
+- [[xtine]]
+
+### 2001
+
+- [[16art]]
+- [[Annie Abrahams]]
+- [[Deanne Achong]]
+- [[Mark Amerika]]
+- [[Jim Andrews]]
+- [[Ingrid Ankerson]]
+- [[étudiants du Massachusetts Institute of Technology Anonyme]]
+- [[Isabel Ara]]
+- [[Beatriz Asenjo]]
+- [[Michael Atavar]]
+- [[Johannes Auer]]
+- [[Baily]]
+- [[Robert Balder]]
+- [[Lew Baldwin]]
+- [[Jean-Pierre Balpe]]
+- [[Laura Barrón]]
+- [[Adrianna de Barros]]
+- [[Catherine Bastère-Rainotti]]
+- [[François Baxas]]
+- [[Beflix]]
+- [[Giselle Beiguelman]]
+- [[Erik Belgum]]
+- [[Zoe Beloff]]
+- [[Tobias Bernstrup]]
+- [[Tom Betts]]
+- [[Samuel Bianchini]]
+- [[David Bickerstaff]]
+- [[Alan Bigelow]]
+- [[Simon Biggs]]
+- [[Jean-Jacques Birgé]]
+- [[Bill Bogart]]
+- [[Stéphanie Boisset]]
+- [[Lucie de Boutiny]]
+- [[Christophe Bruno]]
+- [[Jeremy P. Bushnell]]
+- [[John Cabral]]
+- [[Sophie Calle]]
+- [[Mike Calvert]]
+- [[Andy Campbell]]
+- [[Keven Canty]]
+- [[Douglas Cape]]
+- [[Philippe Castellin]]
+- [[John Cayley]]
+- [[Paul Chan]]
+- [[Isabel Chang]]
+- [[Grégory Chatonsky]]
+- [[Chih-min Chen]]
+- [[Martin Le Chevallier]]
+- [[Peter Cho]]
+- [[In Choi]]
+- [[Paula Chou]]
+- [[Nicolas Clauss]]
+- [[Paul Clay]]
+- [[Curt Cloninger]]
+- [[Coniglioviola]]
+- [[Martha Conway]]
+- [[Corby]]
+- [[Tom Cosgrave]]
+- [[Robert Cottet]]
+- [[M. D. Coverley]]
+- [[Alison Craighead]]
+- [[Roberto de Vicq de Cumptich]]
+- [[Julien d'Abrigeon]]
+- [[Mark Daggett]]
+- [[Josch Dahl]]
+- [[Aymeric Vergnon d'Alançon]]
+- [[Gérard Dalmon]]
+- [[Char Davies]]
+- [[Demian5]]
+- [[Trip dixon]]
+- [[dogsbollocks]]
+- [[Reinhard Döhl]]
+- [[Ryan Douglas]]
+- [[Tom Drahos]]
+- [[Reynald Drouhin]]
+- [[Wayne Dunkley]]
+- [[Michel Durieux]]
+- [[Sylvia Egger]]
+- [[Adrienne Eisen]]
+- [[Angie Eng]]
+- [[Exonemo]]
+- [[Jonathan Feinberg]]
+- [[Víctor Molino Fernandez]]
+- [[Caitlin Fisher]]
+- [[Mary Flanagan]]
+- [[Terri Ford]]
+- [[César Sastre Franco]]
+- [[Gonzalo Frasca]]
+- [[Nicolas Frespech]]
+- [[Belén Gache]]
+- [[Yannick B. Gélinas]]
+- [[Geniwate]]
+- [[Ted Genoways]]
+- [[Daniel Craig Giffen]]
+- [[Jesse Gilbert]]
+- [[William Gillespie]]
+- [[Libe Otegui Goiburu]]
+- [[Antonio Jorge Gonçalves]]
+- [[Teresa Ojer Goñi]]
+- [[Daniel Merlin Goodbrey]]
+- [[Diane Greco]]
+- [[Jo-Anne Green]]
+- [[The Synthetic Characters Group]]
+- [[Carolyn Guertin]]
+- [[Guykayser]]
+- [[John Haddock]]
+- [[Auriea Harvey]]
+- [[Rocío Hernández]]
+- [[Richard E. Higgason]]
+- [[Richard Holeton]]
+- [[H. Hoogerbrugge]]
+- [[Peter Howard]]
+- [[Maria Hummel]]
+- [[Huntington]]
+- [[Ricardo Iglesias]]
+- [[Young-Hae Chang Heavy Industries]]
+- [[Jon Ingold]]
+- [[Jimpunk]]
+- [[Jodi]]
+- [[Philippe De Jonckheere]]
+- [[A. Van Jordan]]
+- [[Chris Joseph]]
+- [[Michael Joyce]]
+- [[Eduardo Kac]]
+- [[Katia Kaméli]]
+- [[aya karpińska]]
+- [[Sally Keith]]
+- [[Roshini Kempadoo]]
+- [[Vandana Khanna]]
+- [[D. Kimm]]
+- [[Simon King]]
+- [[Terry Kirts]]
+- [[Kenji Kojima]]
+- [[Elout De kok]]
+- [[KRN]]
+- [[Tina LaPorta]]
+- [[Deena Larsen]]
+- [[Dorianne Laux]]
+- [[Zoltán Lehoczki]]
+- [[Jason E. Lewis]]
+- [[Jennifer Ley]]
+- [[Iñaki de Lorenzo]]
+- [[Katrin Loss]]
+- [[Erik Loyer]]
+- [[Kristin Lucas]]
+- [[Cyprien Luraghi]]
+- [[Éric Maillet]]
+- [[Martin Mainguy]]
+- [[Maiueda]]
+- [[Xavier Malbreil]]
+- [[Javier Lucia Maldonado]]
+- [[Judy Malloy]]
+- [[Miltos Manetas]]
+- [[Julia Masvernat]]
+- [[Miko Matsumura]]
+- [[Marcello Mazzella]]
+- [[María Mencía]]
+- [[Antonio Mendoza]]
+- [[Wesley Thomas Meyer]]
+- [[Jonathan Minton]]
+- [[Francis Mizio]]
+- [[Mónica Montes]]
+- [[Nick Montfort]]
+- [[Rosa Moore]]
+- [[Antoine Moreau]]
+- [[Morrigan]]
+- [[Alexander Mouton]]
+- [[Anna Munster]]
+- [[Jay Murphy]]
+- [[Maitena Muruzabal]]
+- [[Motomichi Nakamura]]
+- [[Yugo Nakamura]]
+- [[Mark Napier]]
+- [[Martine Neddam]]
+- [[Nino]]
+- [[Mauricio Sosa Noreña]]
+- [[Mendi Obadike]]
+- [[Chris Onstad]]
+- [[Ophélia]]
+- [[Charles Pennequin]]
+- [[Chelsea Peretti]]
+- [[Jonah Peretti]]
+- [[Giles Perring]]
+- [[Erik Pihel]]
+- [[Wilfried Pinel]]
+- [[Angelo Plessas]]
+- [[Elisabeth Plumier]]
+- [[Derek Powazek]]
+- [[Andrés Salaberri Pueyo]]
+- [[David Redín]]
+- [[David Rees]]
+- [[Alvaro del Val Resano]]
+- [[Alain Martin Richard]]
+- [[Eric Riel]]
+- [[Michelle Riel]]
+- [[Jennifer Ringley]]
+- [[Joellyn Rock]]
+- [[Donald Rodney]]
+- [[Dina Roisman]]
+- [[Thimothée Rolin]]
+- [[Rafaël Rozendaal]]
+- [[Teri Rueb]]
+- [[Kate Rush]]
+- [[Frieder Rusmann]]
+- [[Éric Sadin]]
+- [[Jes Sambola]]
+- [[Michaël Samyn]]
+- [[Iker Sánchez]]
+- [[Verónica Perez Santamaria]]
+- [[Frédérique Santune]]
+- [[Megan Sapnar]]
+- [[Thomas Le Saulnier]]
+- [[Steven Schkolne]]
+- [[Antoine Schmitt]]
+- [[Michaël Sellam]]
+- [[Éric Sérandour]]
+- [[B. T. Shaw]]
+- [[Tomoo Shimomura]]
+- [[Alexei Shulgin]]
+- [[Isabelle Sigal]]
+- [[John F. Simon]]
+- [[Patrick Simons]]
+- [[Harry Smith]]
+- [[Barry Smylie]]
+- [[Braxton Soderman]]
+- [[Alan Sondheim]]
+- [[Angela Sorby]]
+- [[Kate Southworth]]
+- [[Stanza]]
+- [[Otto Von Strassenbach]]
+- [[Reiner Strasser]]
+- [[Stephanie Strickland]]
+- [[Beat Suter]]
+- [[Thomas Swiss]]
+- [[Blast Theory]]
+- [[Jon Thomson]]
+- [[Helen Thorington]]
+- [[Ainara Tirapu]]
+- [[Jan Torpus]]
+- [[Nikola Tosic]]
+- [[Trashconnection]]
+- [[Esther Echeverría Ugalde]]
+- [[Ana María Uribe]]
+- [[Stephen Vitiello]]
+- [[Vlasta Volcano]]
+- [[James Waite]]
+- [[Marek Walczak]]
+- [[Martin Wattenberg]]
+- [[Kim White]]
+- [[Helen Whitehead]]
+- [[Ryan Whyte]]
+- [[Ronald Wisse]]
+- [[Alyssa Wright]]
+- [[Nanette Wylde]]
+- [[xtine]]
+- [[C. J. Yeh]]
+- [[Group Z.]]
+- [[Jody Zellen]]
+
+### 2002
+
+- [[1h05]]
+- [[Clara Abad]]
+- [[Annie Abrahams]]
+- [[Joan Elies Adell]]
+- [[Bénédicte Albrecht]]
+- [[Iris Alfaro]]
+- [[Eva Alfonso]]
+- [[Udi Aloni]]
+- [[anDre]]
+- [[Ian Andrews]]
+- [[Jim Andrews]]
+- [[Andreja Andric]]
+- [[Cory Arcangel]]
+- [[Margarida Aritzeta]]
+- [[Johannes Auer]]
+- [[Aurélien Bambagioni]]
+- [[Hernando Barragan]]
+- [[René Bauer]]
+- [[Belén Beguiristain]]
+- [[Giselle Beiguelman]]
+- [[Xavier Berenguer]]
+- [[Vadim Bernard]]
+- [[Myriam Bernardi]]
+- [[Simon Biggs]]
+- [[Jean-Jacques Birgé]]
+- [[Bluescreen]]
+- [[Stéphanie Boisset]]
+- [[Boredomresearch]]
+- [[Céline Lévy Bosio]]
+- [[Christophe Bruno]]
+- [[Tim Buckley]]
+- [[Virginia Buitron]]
+- [[Patrick-Henri Burgaud]]
+- [[Pierrick Calvez]]
+- [[Diane Caney]]
+- [[Carlos J. Carmona]]
+- [[Martha Carrer]]
+- [[Josh Carroll]]
+- [[Laura Borràs Castanyer]]
+- [[John Cayley]]
+- [[Sophie Charrier]]
+- [[Grégory Chatonsky]]
+- [[Paul Cherry]]
+- [[David Clark]]
+- [[Nicolas Clauss]]
+- [[Curt Cloninger]]
+- [[Xurban_collective]]
+- [[Brody Condon]]
+- [[Robert Coover]]
+- [[Chris Cummings]]
+- [[Cassidy Curtis]]
+- [[Julien d'Abrigeon]]
+- [[Joëlle Dautricourt]]
+- [[Char Davies]]
+- [[Joshua Davis]]
+- [[Karen Dermineur]]
+- [[Marika Dermineur]]
+- [[Stamen Design]]
+- [[Reinhard Döhl]]
+- [[Nuria Rubio Domingo]]
+- [[Marc Dorinel]]
+- [[Ryan Douglas]]
+- [[Reynald Drouhin]]
+- [[Frédéric Durieux]]
+- [[Adrienne Eisen]]
+- [[Entropy8Zuper!]]
+- [[Ali Eslami]]
+- [[Dragan Espenschied]]
+- [[Amaya de Esteban]]
+- [[Exonemo]]
+- [[Edward Falco]]
+- [[Jonathan Feinberg]]
+- [[Harrell Fletcher]]
+- [[Nick Flynn]]
+- [[Hooshla Fox]]
+- [[Jason Freeman]]
+- [[Muriel Frega]]
+- [[Nicolas Frespech]]
+- [[Jon Fried]]
+- [[Ars Electronica Futurelab]]
+- [[Itziar Garcia]]
+- [[Tania Jimena Rodríguez García]]
+- [[Oliver Gassner]]
+- [[Gabriel Gaudette]]
+- [[Gijs Gieskes]]
+- [[Lauren Gill]]
+- [[William Gillespie]]
+- [[Pierre Giner]]
+- [[Randall Glass]]
+- [[Loss Pequeño Glazier]]
+- [[Kenneth Goldsmith]]
+- [[Daniel Merlin Goodbrey]]
+- [[Marientina Gotsis]]
+- [[Shawn Greenlee]]
+- [[Ryan Griffis]]
+- [[GroupeRegart.net]]
+- [[Jenn Guitart]]
+- [[Juan B. Gutiérrez]]
+- [[Guykayser]]
+- [[Tal Halpern]]
+- [[Auriea Harvey]]
+- [[Joan Heemskerk]]
+- [[Axel Heide]]
+- [[Mario Hergueta]]
+- [[Richard E. Higgason]]
+- [[Michael Holochwost]]
+- [[Staoshi Horii]]
+- [[Peter Horvath]]
+- [[Mogens Jacobsen]]
+- [[Agathe Jacquillat]]
+- [[Michel Jaffrennou]]
+- [[Carbonated Jazz]]
+- [[Jivezi]]
+- [[Jodi]]
+- [[David Jhave Johnston]]
+- [[Philippe De Jonckheere]]
+- [[Chris Joseph]]
+- [[Jpye]]
+- [[Miranda July]]
+- [[Robert Kendall]]
+- [[Michiel Knaven]]
+- [[Elout De kok]]
+- [[KOP]]
+- [[Mark Kremers]]
+- [[Tamara Laï]]
+- [[Jonathan Land]]
+- [[Deena Larsen]]
+- [[Cynthia Lawson]]
+- [[Golan Levin]]
+- [[Olia Lialina]]
+- [[Sébastien Lopez]]
+- [[Jess Loseby]]
+- [[Benjamin Louis]]
+- [[Mireille Loup]]
+- [[Erik Loyer]]
+- [[Peter Luining]]
+- [[Maiueda]]
+- [[Jey Malaiperuma]]
+- [[Xavier Malbreil]]
+- [[Fabian Malin]]
+- [[Judy Malloy]]
+- [[Michael Mandiberg]]
+- [[Miltos Manetas]]
+- [[Mark C. Marino]]
+- [[Bill Marsh]]
+- [[María Martínez]]
+- [[Maite Perez Martinwz]]
+- [[Sara Martorell]]
+- [[Olivier Marty]]
+- [[Miko Matsumura]]
+- [[Eva Mattes]]
+- [[Franco Mattes]]
+- [[Laura May]]
+- [[Merche Mayayo]]
+- [[Brian Mayberry]]
+- [[Andrew McClain]]
+- [[Jillian Mcdonald]]
+- [[Miranda F. Mellis]]
+- [[Trevor Van Meter]]
+- [[André Meunier]]
+- [[Jacques Meunier]]
+- [[Jean-Paul Meunier]]
+- [[Rob Mikuriya]]
+- [[Stéphane Million]]
+- [[Francis Mizio]]
+- [[Zurine Porres Monreal]]
+- [[Nick Montfort]]
+- [[Antoine Moreau]]
+- [[Chris Morton]]
+- [[Rick Mullarky]]
+- [[Mark Napier]]
+- [[Jason Nelson]]
+- [[Meghan Newell]]
+- [[Millie Niss]]
+- [[Nadine Norman]]
+- [[Nursex]]
+- [[Dietmar Offenhuber]]
+- [[Ragnar Helgi Olafsson]]
+- [[Pat O'Neill]]
+- [[Onesandzeros]]
+- [[Ornières]]
+- [[Ion Orzaiz]]
+- [[Pablo]]
+- [[Dirk Paesmans]]
+- [[Friederike Paetzold]]
+- [[Stéphan Pain]]
+- [[Mads Skovbjerg Paldam]]
+- [[W. Bradford Paley]]
+- [[Alan Peacok]]
+- [[Chelsea Peretti]]
+- [[Jonah Peretti]]
+- [[Loulou Picasso]]
+- [[Jörg Piringer]]
+- [[Émilie Pitoiset]]
+- [[Angelo Plessas]]
+- [[Philip Pocock]]
+- [[Esther Polak]]
+- [[Jenny Pollak]]
+- [[Centre Pompidou]]
+- [[William Poundstone]]
+- [[Rebeca Antolin Prieto]]
+- [[Sonya Rapoport]]
+- [[Rechord]]
+- [[Scott Rettberg]]
+- [[Mikel Rey]]
+- [[Shawn Rider]]
+- [[Jennifer Ringley]]
+- [[Mercè Pujol Rius]]
+- [[Ann Rocard]]
+- [[Rafaël Rozendaal]]
+- [[Amaia Pina Ruiz]]
+- [[Gaspar Ruiz-Canela]]
+- [[Frieder Rusmann]]
+- [[Alon Salant]]
+- [[Eryk Salvaggio]]
+- [[Michaël Samyn]]
+- [[Michaël Sellam]]
+- [[Marianne Shaneen]]
+- [[Emily Short]]
+- [[John F. Simon]]
+- [[Barry Smylie]]
+- [[Johnathan Snyder]]
+- [[Sonia Sola]]
+- [[Spookyrobot]]
+- [[Stanza]]
+- [[Jacqueline Starer]]
+- [[Gregor Stehle]]
+- [[Stephanie Strickland]]
+- [[Eugene Stroble]]
+- [[Beat Suter]]
+- [[Rob Swigart]]
+- [[Michael Szpakowski]]
+- [[Thierry Théolier]]
+- [[Nikola Tosic]]
+- [[Sam Trychin]]
+- [[Ralph Ueltzhoeffer]]
+- [[Chicago University]]
+- [[Paloma Urieta]]
+- [[Igor Vasiljev]]
+- [[Ainhoa Ventura]]
+- [[Maria Vidal]]
+- [[Vollauschek]]
+- [[Sylvain Vriens]]
+- [[Tamara Vukov]]
+- [[Noah Wardrip-Fruin]]
+- [[Bernard Werber]]
+- [[Helen Whitehead]]
+- [[Jonathan Yuen]]
+- [[Zanas]]
+- [[Hervé Zénouda]]
+
+### 2003
+
+- [[Annie Abrahams]]
+- [[Akuvido]]
+- [[Alvaro Alas]]
+- [[Amy Alexander]]
+- [[Faustine Allali]]
+- [[Chris Allen]]
+- [[Udi Aloni]]
+- [[Michael Alstad]]
+- [[anDre]]
+- [[Jim Andrews]]
+- [[Andreja Andric]]
+- [[Daniel Beorlegui Apesteguía]]
+- [[Raquel Arévalo Apesteguía]]
+- [[Area3]]
+- [[Robert Atwell]]
+- [[Johannes Auer]]
+- [[Cécile Babiole]]
+- [[Patrick Baby]]
+- [[Ingrid Bachmann]]
+- [[Shawen Bailey]]
+- [[Sandy Baldwin]]
+- [[Jean-Pierre Balpe]]
+- [[Anthony Bansfield]]
+- [[Melaina Barnes]]
+- [[Mathieu Beauséjour]]
+- [[John Bell]]
+- [[Julien Bellanger]]
+- [[Alexis Bernard]]
+- [[Fermín Elizari Bidaurre]]
+- [[Simon Biggs]]
+- [[Jean-Jacques Birgé]]
+- [[Bluescreen]]
+- [[Andrea Blundell]]
+- [[Philippe Bootz]]
+- [[Michaël Systaime Borras]]
+- [[Boris du Boullay]]
+- [[Thomas Braichet]]
+- [[Anne-Cécile Brandenbourger]]
+- [[Mary-Anne Breeze]]
+- [[Beat Brogle]]
+- [[Sawad Brooks]]
+- [[Thierry Brunet]]
+- [[Christophe Bruno]]
+- [[Eric Bunder]]
+- [[Patrick-Henri Burgaud]]
+- [[Ed Burton]]
+- [[Mike Calvert]]
+- [[Andy Campbell]]
+- [[Leonardo Campoamor]]
+- [[Patricia Cardesa]]
+- [[J. R. Carpenter]]
+- [[Martha Carrer]]
+- [[Saez César]]
+- [[Valérie Champenois]]
+- [[Clément Charnet]]
+- [[Thomas Chatard]]
+- [[Grégory Chatonsky]]
+- [[Alexander Chen]]
+- [[Nicolas Clauss]]
+- [[Curt Cloninger]]
+- [[Maria Colino]]
+- [[Coniglioviola]]
+- [[Arcangel Constantini]]
+- [[Pascal Contamine]]
+- [[François Coulon]]
+- [[Florian Cramer]]
+- [[David L. Crawford]]
+- [[Jaime Pineda Abel De la Cruz]]
+- [[Philippe Dabasse]]
+- [[Julien d'Abrigeon]]
+- [[Kathleen Dale]]
+- [[Gérard Dalmon]]
+- [[Juliet Davis]]
+- [[Stéphane Degoutin]]
+- [[Mathieu Delalle]]
+- [[Julien Demeuzois]]
+- [[Guy Denning]]
+- [[Karen Dermineur]]
+- [[Marika Dermineur]]
+- [[Serge Destalle-Larkske]]
+- [[Neale Mc Devitt]]
+- [[Reinhard Döhl]]
+- [[A Dontigny]]
+- [[Douglas]]
+- [[John Douglas]]
+- [[Ryan Douglas]]
+- [[Drucpa Dracous]]
+- [[Tom Drahos]]
+- [[Charles Dreyfus]]
+- [[Reynald Drouhin]]
+- [[Yannick Duguay]]
+- [[Gilles Dumoulin]]
+- [[David G. Durand]]
+- [[Nicholas Economos]]
+- [[Laura Engelbrecht]]
+- [[Entropy8Zuper!]]
+- [[En.ve.lope]]
+- [[Inés Escauriaza]]
+- [[Dragan Espenschied]]
+- [[Exonemo]]
+- [[Guillaume Fayard]]
+- [[Frederic Fenollabbate]]
+- [[Mary Flanagan]]
+- [[Joel Fox]]
+- [[Jason Freeman]]
+- [[Muriel Frega]]
+- [[Nicolas Frespech]]
+- [[Elaine Froehlich]]
+- [[Mike Frumin]]
+- [[Matthew Fuller]]
+- [[Bolide Funeste]]
+- [[Philip Gaedke]]
+- [[Guillermo García-Alfageme]]
+- [[Rebecca Gardachal]]
+- [[Marc Garret]]
+- [[Nerea Garrido]]
+- [[Josep Gatell]]
+- [[Yannick B. Gélinas]]
+- [[Geniwate]]
+- [[William Gillespie]]
+- [[Loss Pequeño Glazier]]
+- [[Yoana Logroño Glez]]
+- [[IAP GmbH]]
+- [[Josh Goldblum]]
+- [[Olga Goriunova]]
+- [[Valéry Grancher]]
+- [[Hector Gratk]]
+- [[Tamisier Guilhem]]
+- [[Philippe Gully]]
+- [[Linda Hammond]]
+- [[Curtis Harrell]]
+- [[Caroline Hayeur]]
+- [[Isabelle Hayeur]]
+- [[Steve Heimbecker]]
+- [[Alain Helissen]]
+- [[Stephen Honegger]]
+- [[Peter Horvath]]
+- [[I8U]]
+- [[Ana Ibáñez]]
+- [[Leire Ibarzábal]]
+- [[Young-Hae Chang Heavy Industries]]
+- [[Ainhoa Irarragorri]]
+- [[Iridescent]]
+- [[Marta Sáinz Jáuregui]]
+- [[Oihana Jauregui]]
+- [[Neil Jenkins]]
+- [[Jlndrr]]
+- [[David Jhave Johnston]]
+- [[Angelina Jolie]]
+- [[Philippe De Jonckheere]]
+- [[Chris Joseph]]
+- [[Rufus Kahler]]
+- [[Katherine Anna Kang]]
+- [[aya karpińska]]
+- [[Ariana-Sophia Kartsonis]]
+- [[Michelle Kasprzak]]
+- [[Susan Katz]]
+- [[Thomax Kaulmann]]
+- [[Maïté Kessler]]
+- [[Catherine Kidd]]
+- [[Martina Kieninger]]
+- [[Friedrich Kirschner]]
+- [[Michiel Knaven]]
+- [[Elout De kok]]
+- [[Martine Koutnouyan]]
+- [[KRN]]
+- [[Orit Kruglanski]]
+- [[Still Water Lab]]
+- [[Deena Larsen]]
+- [[Ian Lauzon]]
+- [[Shuen-shing Lee]]
+- [[Joseph Lefévre]]
+- [[J. B. Lenoir]]
+- [[Jean-Jacques Leroux]]
+- [[Jason E. Lewis]]
+- [[María Guzmán Ligorit]]
+- [[Victor Liu]]
+- [[Fernando Llanos]]
+- [[Jess Loseby]]
+- [[Brighid Lowe]]
+- [[Erik Loyer]]
+- [[Rafael Lozano-Hemmer]]
+- [[Peter Luining]]
+- [[Sushma Madan]]
+- [[Julie Mahfood]]
+- [[Maiueda]]
+- [[Ian Malcolm]]
+- [[David Malki]]
+- [[Judy Malloy]]
+- [[Miltos Manetas]]
+- [[Cult of Marms]]
+- [[Bill Marsh]]
+- [[Jean-Marc Massie]]
+- [[Pauline Masurel]]
+- [[Michael Mateas]]
+- [[Sonia Maza]]
+- [[Jillian Mcdonald]]
+- [[Alex McLean]]
+- [[Julie Mehretu]]
+- [[Talan Memmott]]
+- [[The Yes Men]]
+- [[Ana Menéndez]]
+- [[Lorenzo Menoud]]
+- [[Graham Milton]]
+- [[Marco Mischi]]
+- [[Nick Montfort]]
+- [[Jilt Van Moorst]]
+- [[Volker Morawe]]
+- [[Antoine Moreau]]
+- [[Przemyslaw Moskal]]
+- [[Brion Moss]]
+- [[Stuart Moulthrop]]
+- [[Jim Munroe]]
+- [[Motomichi Nakamura]]
+- [[Mark Napier]]
+- [[Norman Nawrocki]]
+- [[Lisa Ndejuru]]
+- [[Nekomook]]
+- [[Jason Nelson]]
+- [[Alexis Nema]]
+- [[Huong Ngo]]
+- [[Roland Niccoli]]
+- [[Karen Le Ninan]]
+- [[Neil Noakes]]
+- [[Ryan North]]
+- [[Keith Obadike]]
+- [[Mendi Obadike]]
+- [[Julian Oliver]]
+- [[Antonio Palazuelos]]
+- [[Tommy Pallota]]
+- [[Edward Parsons]]
+- [[Milorad Pavic]]
+- [[Xavier Pehuet]]
+- [[Vic Pelletier]]
+- [[Charles Pennequin]]
+- [[Jacques Perconte]]
+- [[Jonah Peretti]]
+- [[Maite Pérez]]
+- [[Pablo Peschiera]]
+- [[Pierre Le Pilloüer]]
+- [[Émilie Pitoiset]]
+- [[Angelo Plessas]]
+- [[Manuel Poggi]]
+- [[Marie Hélène Poitras]]
+- [[Mar Izquierdo Pombar]]
+- [[Beth Porter]]
+- [[Julie Potvin]]
+- [[William Poundstone]]
+- [[John Prendergast]]
+- [[Kate Pullinger]]
+- [[Pyo]]
+- [[Nathalie Quintaine]]
+- [[Eva Quintas]]
+- [[The Panty Raiders]]
+- [[Rob Rainbow]]
+- [[Thierry Rat]]
+- [[Tilman Reiff]]
+- [[Scott Rettberg]]
+- [[Owain Rich]]
+- [[Jennifer Ringley]]
+- [[Don Ritter]]
+- [[Daniel Belasco Rogers]]
+- [[Roosterteeth]]
+- [[Rafaël Rozendaal]]
+- [[Ana Biurrun Ruiz]]
+- [[Frieder Rusmann]]
+- [[Jim Ruxton]]
+- [[Alexandra Saemmer]]
+- [[Cesar Saëz]]
+- [[Isabel Saij]]
+- [[Antonio J. Ortiz Saiz]]
+- [[Bertrand Sampeur]]
+- [[Edoardo Sandoval]]
+- [[Tamar Schori]]
+- [[Heather Lee Schroeder]]
+- [[Pit Schultz]]
+- [[Michaël Sellam]]
+- [[Frank Serra]]
+- [[Alexei Shulgin]]
+- [[Didier Silhol]]
+- [[Juliette Silva]]
+- [[Doug Simms]]
+- [[Barry Smylie]]
+- [[Kean Soo]]
+- [[Spookyrobot]]
+- [[Stanza]]
+- [[Andrew Stern]]
+- [[Storybeat]]
+- [[Beth Stryker]]
+- [[Shao-lien Su]]
+- [[sumoto.iki]]
+- [[The Light Surgeons]]
+- [[Laurent De Sutter]]
+- [[Nicolas Tardy]]
+- [[Pall Thayer]]
+- [[Ainhoa Tilves]]
+- [[Rodrigo de Toledo]]
+- [[Enrico Tomaselli]]
+- [[Agence TOPO]]
+- [[Toschiendo]]
+- [[Nikola Tosic]]
+- [[Tony Tremblay]]
+- [[Scimmia Truccatrice]]
+- [[Colleen Tully]]
+- [[Camille Turner]]
+- [[Anne-Lise Vacher-Morazzani]]
+- [[Carlos José Lezana Visus]]
+- [[Sylvain Vriens]]
+- [[Noah Wardrip-Fruin]]
+- [[Gernot Wieland]]
+- [[Kate Wild]]
+- [[Jennifer Willet]]
+- [[Andrea Wollensak]]
+- [[Robert Wright]]
+- [[Nanette Wylde]]
+- [[Zazalie Z.]]
+- [[Hervé Zénouda]]
+- [[Philippe Zimmermann]]
+- [[Philippe Zulaica]]
+
+### 2004
+
+- [[Donald Abad]]
+- [[Sylvie Abory]]
+- [[Annie Abrahams]]
+- [[Démosthènes Agrafiotis]]
+- [[Samia Ahbizat]]
+- [[Ainhoa Redondo Amestoy]]
+- [[anDre]]
+- [[Jim Andrews]]
+- [[Timo Arnall]]
+- [[Rain Anne Ashford]]
+- [[Michael Atavar]]
+- [[Ieva Auzina]]
+- [[Paul Davis B.]]
+- [[Cécile Babiole]]
+- [[Jean-Pierre Balpe]]
+- [[Tom Bates]]
+- [[Giselle Beiguelman]]
+- [[Meïssa Belharat]]
+- [[Maurice Benayoun]]
+- [[Isabelle Bernier]]
+- [[Simon Biggs]]
+- [[Vera Sylvia Bighetti]]
+- [[Jean-Jacques Birgé]]
+- [[Joseba Bla]]
+- [[Sandra Remón Blanco]]
+- [[Bluescreen]]
+- [[bolido_funesto]]
+- [[Philippe Bootz]]
+- [[Yannis Boukhalfa]]
+- [[Gilles Boulet]]
+- [[Daniel Bressanutti]]
+- [[Beat Brogle]]
+- [[Andrew Bucksbarg]]
+- [[Patrick-Henri Burgaud]]
+- [[MattButt]]
+- [[Patrick Cahuzac]]
+- [[Andy Campbell]]
+- [[Andy Camplell]]
+- [[Alessandro Capozzo]]
+- [[Martha Carrer]]
+- [[Philippe Castellin]]
+- [[John Cayley]]
+- [[Grégory Chatonsky]]
+- [[Gregor Cholewa]]
+- [[Rod Chong]]
+- [[Jacob Ciocci]]
+- [[Jessica Ciocci]]
+- [[David Clark]]
+- [[Julien Clauss]]
+- [[Nicolas Clauss]]
+- [[Chaos Computer Club]]
+- [[Patrick Codenys]]
+- [[Maria Colino]]
+- [[Nikolai Cornell]]
+- [[Pilot Coumpound]]
+- [[M. D. Coverley]]
+- [[Alison Craighead]]
+- [[David L. Crawford]]
+- [[Jose Andrés Cruz]]
+- [[Layla Curtis]]
+- [[Mark Dagget]]
+- [[Patricia Dallio]]
+- [[DalTex-lab]]
+- [[Dylan Davis]]
+- [[Darlene DeManicore]]
+- [[Karen Dermineur]]
+- [[Marika Dermineur]]
+- [[Boris Dionne]]
+- [[dll]]
+- [[Reynald Drouhin]]
+- [[Duodecimo+Dream7]]
+- [[Régine Dupire]]
+- [[Douglas Easterly]]
+- [[Julen Elizari]]
+- [[Kirk Ewing]]
+- [[Exonemo]]
+- [[fAb]]
+- [[Edward Falco]]
+- [[Guillaume Fayard]]
+- [[David Firth]]
+- [[Amélie Fisson]]
+- [[Anthony Fisson]]
+- [[Monika Fleischmann]]
+- [[Gonzalo Frasca]]
+- [[Nicolas Frespech]]
+- [[Fur]]
+- [[Belén Gache]]
+- [[Nicolas Gardenne]]
+- [[Jose Gasco]]
+- [[Cheryl Gatling]]
+- [[Yannick B. Gélinas]]
+- [[Coralie Geslot]]
+- [[Alexandre Gherban]]
+- [[William Gillespie]]
+- [[Gimmick]]
+- [[Michele Glazer]]
+- [[Tymothi Godek]]
+- [[Ken Goldberg]]
+- [[Marta Gonzalez]]
+- [[Jean-Marie Gouy]]
+- [[Jean-François Goyer]]
+- [[GRATIN]]
+- [[Dene Grigar]]
+- [[Alain Guerry]]
+- [[Alexis Guillot]]
+- [[Guykayser]]
+- [[Michel van der Haagen]]
+- [[Jonathan Harris]]
+- [[Flick Harrison]]
+- [[David Hellman]]
+- [[Javier Hernández]]
+- [[Garnet Hertz]]
+- [[Martin Heuser]]
+- [[Megan Heyward]]
+- [[Jonas Hielscher]]
+- [[Edward Hirsch]]
+- [[Peter Horvath]]
+- [[Daniel C. Howe]]
+- [[Young-Hae Chang Heavy Industries]]
+- [[Gavin D. Inglis]]
+- [[Ixi]]
+- [[Régis Jauffret]]
+- [[JiF]]
+- [[Jimpunk]]
+- [[Jlndrr]]
+- [[Jodi]]
+- [[David Jhave Johnston]]
+- [[Benjamin Jones]]
+- [[Chris Joseph]]
+- [[Brian Judy]]
+- [[aya karpińska]]
+- [[Brigit Kempler]]
+- [[Robert Kendall]]
+- [[Brian Kerr]]
+- [[Dylan Kinnett]]
+- [[Michiel Knaven]]
+- [[Elout De kok]]
+- [[Tanaka Koki]]
+- [[Martine Koutnouyan]]
+- [[Jaroslaw Kujda]]
+- [[Lewis LaCook]]
+- [[Simon Lalli]]
+- [[Serge Destalle-Larkske]]
+- [[Matthieu Laurette]]
+- [[Kerry Lawrynovicz]]
+- [[Karine Lebrun]]
+- [[Joseph Lefévre]]
+- [[Donna Leishman]]
+- [[Lektrogirl]]
+- [[Jean-Luc Lemarque]]
+- [[Richard Leopold]]
+- [[Kurtis Lesick]]
+- [[Xavier Leton]]
+- [[Paula Levine]]
+- [[Cheryl L'Hirondelle-Waynohtew]]
+- [[Timothy Liu]]
+- [[Logoplasm]]
+- [[Raquel López-Dávalos]]
+- [[Peter Luining]]
+- [[Aleksandar Maćašev]]
+- [[Jill Magid]]
+- [[Michael Takeo Magruder]]
+- [[David Malki]]
+- [[Dave Mandi]]
+- [[Miltos Manetas]]
+- [[Javier Marín]]
+- [[Amaia Markuleta]]
+- [[Tony Martin]]
+- [[Irene Martinez]]
+- [[Sonja Max]]
+- [[Jillian Mcdonald]]
+- [[Conor McGarrigle]]
+- [[Leire Medrano]]
+- [[Sergio Messina]]
+- [[Hidekazu Minami]]
+- [[Maria Miranda]]
+- [[Molleindustria]]
+- [[Nick Montfort]]
+- [[Jorge Mora]]
+- [[Janire Morales]]
+- [[Antoine Moreau]]
+- [[Julie Morel]]
+- [[Álvaro Moreno]]
+- [[Przemyslaw Moskal]]
+- [[Alexander Mouton]]
+- [[Nils Mühlenbruch]]
+- [[Markus Müller]]
+- [[Motomichi Nakamura]]
+- [[Yugo Nakamura]]
+- [[Mark Napier]]
+- [[Nekane Navarro]]
+- [[Martine Neddam]]
+- [[Jason Nelson]]
+- [[Norie Neumark]]
+- [[newgaming.com]]
+- [[Jogchem Niemandsverdriet]]
+- [[Glorious Ninth]]
+- [[Christian Nold]]
+- [[Laura Nunez]]
+- [[J. Oda]]
+- [[Patrizia Oliva]]
+- [[Julian Opie]]
+- [[Ileana Gonzalez Ortiz]]
+- [[Santiago Ortiz]]
+- [[Daniel Pearce]]
+- [[Simon Perchik]]
+- [[Giles Perring]]
+- [[Laurence Pétri]]
+- [[Patrick Phillips]]
+- [[Pirandèlo]]
+- [[Araceli Piriz]]
+- [[Arturo Piza]]
+- [[Pleo]]
+- [[Angelo Plessas]]
+- [[Esther Polak]]
+- [[Eduardo Portal]]
+- [[Melvil Poupaud]]
+- [[Stéphane Pruvost]]
+- [[Kate Pullinger]]
+- [[Punck]]
+- [[Catherine Ramus]]
+- [[Jean Ranger]]
+- [[Christina Ray]]
+- [[Scott Rettberg]]
+- [[Oskia Parada Rey]]
+- [[Shawn Rider]]
+- [[Francesca da Rimini]]
+- [[Zev Robinson]]
+- [[Gustavo Romano]]
+- [[Nicolas Rome]]
+- [[Dusty Del Rosario]]
+- [[Tony Round]]
+- [[Rafaël Rozendaal]]
+- [[Patricya Rydzok]]
+- [[Éric Sadin]]
+- [[Alexandra Saemmer]]
+- [[Jean-Noël Saintrapt]]
+- [[Miriam Salcedo]]
+- [[Barbara Sansone]]
+- [[Joseph Santarromana]]
+- [[Philippine Schäfer]]
+- [[Stefan Schemat]]
+- [[Anne-Marie Schleinner]]
+- [[Dirk Schröder]]
+- [[Seelans]]
+- [[Belén Serranos]]
+- [[Shape2]]
+- [[Luca Sigurta]]
+- [[John Slepian]]
+- [[D. Smirnoff]]
+- [[Alan Sondheim]]
+- [[The Polyphonic Spree]]
+- [[Annie Sprinkle]]
+- [[Stanza]]
+- [[Boy In Static]]
+- [[Brian Kim Stefans]]
+- [[Helga Stein]]
+- [[Elizabeth Stephens]]
+- [[Mauricio Islas Strassburger]]
+- [[Reiner Strasser]]
+- [[Wolfgang Strauss]]
+- [[Billy Sullivan]]
+- [[sumoto.iki]]
+- [[Thom Swiss]]
+- [[Samuel Szoniecky]]
+- [[Kenneth John Taylor]]
+- [[Andrei R. Thomaz]]
+- [[Eugenio Tisselli]]
+- [[TNWK]]
+- [[Toxi]]
+- [[Gemma Urío]]
+- [[Urkuma]]
+- [[F. Cabeza de Vaca]]
+- [[Patricia Vecino]]
+- [[Álvaro Vicario]]
+- [[Sylvain Vriens]]
+- [[Gwenola Wagon]]
+- [[Even Westvang]]
+- [[Association Wikipen]]
+- [[Nanette Wylde]]
+- [[C. J. Yeh]]
+- [[Carlo Zanni]]
+- [[Paul Zelevansky]]
+- [[Jody Zellen]]
+- [[Houria Zenasni]]
+- [[Marina Zerbarini]]
+- [[Philippe Zimmermann]]
+- [[Ricardo Miranda Zúñiga]]
+
+### 2005
+
+- [[Manuel Abendroth]]
+- [[Annie Abrahams]]
+- [[Deanne Achong]]
+- [[Samia Ahbizat]]
+- [[Andrea Aisa]]
+- [[Travis Alber]]
+- [[Alex]]
+- [[Martin Allman]]
+- [[François Almaleh]]
+- [[Michael Alstad]]
+- [[Jonathan Altschuler]]
+- [[Jason Van Anden]]
+- [[Jim Andrews]]
+- [[Kate Armstrong]]
+- [[Jaime Combarros Arrondo]]
+- [[The Builders Association]]
+- [[Michael Atavar]]
+- [[Robert Atwell]]
+- [[Olivier Auber]]
+- [[Amanda Auchter]]
+- [[Cécile Babiole]]
+- [[Leonor Carnicer Badía]]
+- [[Christopher Baker]]
+- [[Lew Baldwin]]
+- [[Jennifer Banks]]
+- [[Stéphane Barbery]]
+- [[Magnus Bärtås]]
+- [[Bea]]
+- [[Meïssa Belharat]]
+- [[Marie Bélisle]]
+- [[Marvin Bell]]
+- [[Asier Berastegui]]
+- [[Susanne Berkenheger]]
+- [[Alan Bigelow]]
+- [[Jean-Jacques Birgé]]
+- [[Bluescreen]]
+- [[Philippe Bootz]]
+- [[Yannis Boukhalfa]]
+- [[Johannes Buenemann]]
+- [[Annick Bureaud]]
+- [[Patrick-Henri Burgaud]]
+- [[Adam Cadre]]
+- [[Patrick Cahuzac]]
+- [[Andy Campbell]]
+- [[Agnes Cappadoro]]
+- [[Miguel Cardona]]
+- [[J. R. Carpenter]]
+- [[Martha Carrer]]
+- [[Fausto Carrera]]
+- [[Linda Carroli]]
+- [[Mary-Beth Carty]]
+- [[Tina Celona]]
+- [[Teresa Chamorro]]
+- [[Alex (Koulamata) Chan]]
+- [[Clément Charnet]]
+- [[Grégory Chatonsky]]
+- [[Chose]]
+- [[David Clark]]
+- [[Nicolas Clauss]]
+- [[Sébastien Cliche]]
+- [[Mario Côté]]
+- [[Robert Cottet]]
+- [[Alison Craighead]]
+- [[Gabriel Cruz]]
+- [[Laura Cunningham]]
+- [[Cassidy Curtis]]
+- [[Gérard Dalmon]]
+- [[DalTex-lab]]
+- [[Alexander Danner]]
+- [[Dylan Davis]]
+- [[DBox]]
+- [[Andy Deck]]
+- [[Jérôme Decock]]
+- [[Martha Deed]]
+- [[Stéphane Degoutin]]
+- [[Pierre Delayin]]
+- [[Gregor Delisle]]
+- [[Sophie Delouche]]
+- [[Marika Dermineur]]
+- [[Tom Drahos]]
+- [[Drone]]
+- [[Reynald Drouhin]]
+- [[Dominique Dussidour]]
+- [[Bret Easton Ellis]]
+- [[Daniel Engber]]
+- [[E. rational]]
+- [[Exonemo]]
+- [[Marc Fernandez]]
+- [[Amélie Fisson]]
+- [[Anthony Fisson]]
+- [[Frantico]]
+- [[Nicolas Frespech]]
+- [[Shiho Fukuhara]]
+- [[Bolide Funeste]]
+- [[Hortense Gauthier]]
+- [[Geniwate]]
+- [[Carrie St. George]]
+- [[Coralie Geslot]]
+- [[Catherine Ginapé]]
+- [[Vittorio Giovanni]]
+- [[Randall Glass]]
+- [[Tymothi Godek]]
+- [[Jean-François Goyer]]
+- [[Fred Griot]]
+- [[Milutin Gubash]]
+- [[Pablo Molina Guerrero]]
+- [[Tim Guthrie]]
+- [[Guykayser]]
+- [[Keith Harper]]
+- [[Jonathan Harris]]
+- [[Mary Hedger]]
+- [[Frederik Hermund]]
+- [[Bob Hicok]]
+- [[Andrew Hodson]]
+- [[Peter Horvath]]
+- [[Sylvain Hourany]]
+- [[Zara Houshmand]]
+- [[Adam Hoyle]]
+- [[Alejandro Liberal Izquierdo]]
+- [[Andreas María Jacobs]]
+- [[Jeremy Jaeger]]
+- [[Jaime]]
+- [[Neil Jenkins]]
+- [[David Jhave Johnston]]
+- [[Chris Joseph]]
+- [[aya karpińska]]
+- [[Anne Kawala]]
+- [[Chris Keulemans]]
+- [[Ordinary Kids]]
+- [[Chris Klimas]]
+- [[Matthew Knight]]
+- [[Kim Köster]]
+- [[KRN]]
+- [[Abdellatif Laâbi]]
+- [[LAb(au)]]
+- [[Emiliano Labrador]]
+- [[Tamara Laï]]
+- [[Silvia Laurentiz]]
+- [[Philippe Lavergne]]
+- [[Danny Ledonne]]
+- [[Yannick Lemay]]
+- [[Jason E. Lewis]]
+- [[Sebastien Loghman]]
+- [[Evilia Di Lonardo]]
+- [[Eric Londaits]]
+- [[Jess Loseby]]
+- [[Gwen MacGregor]]
+- [[John Maeda]]
+- [[Michael Takeo Magruder]]
+- [[Judy Malloy]]
+- [[Miltos Manetas]]
+- [[Chris Mann]]
+- [[Paul Marino]]
+- [[Farah Marklevits]]
+- [[Katie Marsh]]
+- [[Marta]]
+- [[Erika Martín]]
+- [[Hilary Martin]]
+- [[Isabelle Massu]]
+- [[Michael Mateas]]
+- [[Mattbutt]]
+- [[Jillian Mcdonald]]
+- [[Pierre Ménard]]
+- [[Chris Mendis]]
+- [[Abinadi Meza]]
+- [[Wayne Miller]]
+- [[Molleindustria]]
+- [[Ander Monson]]
+- [[Nick Montfort]]
+- [[Julie Morel]]
+- [[Thylias Moss]]
+- [[MU]]
+- [[Andreas Müller]]
+- [[Ciro Múseres]]
+- [[Bruno Nadeau]]
+- [[Marta Goicoechea Nagore]]
+- [[Mark Napier]]
+- [[Steve Napierski]]
+- [[Universidad de Navarra]]
+- [[Jason Nelson]]
+- [[Millie Niss]]
+- [[Casimir Nozkowski]]
+- [[Lance Olsen]]
+- [[Beatriz Guerrero Peña]]
+- [[Isabel Pérez]]
+- [[Vicente Pérez]]
+- [[M. R. Petit]]
+- [[Jason Pimble]]
+- [[Jörg Piringer]]
+- [[Alexandre Plennevaux]]
+- [[Angelo Plessas]]
+- [[Janis Pönisch]]
+- [[Tristan Pope]]
+- [[William Poundstone]]
+- [[Kate Pullinger]]
+- [[Melinda Rackham]]
+- [[The Panty Raiders]]
+- [[Jean-Christophe Rampal]]
+- [[Aaron A. Reed]]
+- [[Dave Richardson]]
+- [[Shawn Rider]]
+- [[Zev Robinson]]
+- [[Eric Rodenbeck]]
+- [[Dusty Del Rosario]]
+- [[Stefan Rose]]
+- [[Jim Rosenberg]]
+- [[Rafaël Rozendaal]]
+- [[Leba Haber Rubinoff]]
+- [[Jean-Noël Saintrapt]]
+- [[David Z. Saltz]]
+- [[Alberto Sanz]]
+- [[Sebastian Schmieg]]
+- [[Stephen Schulz]]
+- [[Richard Schumann]]
+- [[Bruno Scoccimarro]]
+- [[Rick Silva]]
+- [[Candas Sisman]]
+- [[Laurel Snyder]]
+- [[Leonardo Solaas]]
+- [[Alan Sondheim]]
+- [[Robert Spahr]]
+- [[Stanza]]
+- [[Brian Kim Stefans]]
+- [[Shirley Stephenson]]
+- [[Andrew Stern]]
+- [[tats]]
+- [[Michael Teig]]
+- [[Ronan Tesoriere]]
+- [[Pall Thayer]]
+- [[Tamiko Thiel]]
+- [[Ernesto Timor]]
+- [[Michael Tippett]]
+- [[Eugenio Tisselli]]
+- [[Daniele Tito]]
+- [[Agence TOPO]]
+- [[Rui Torres]]
+- [[Georg Tremmel]]
+- [[Andrea Urlberger]]
+- [[Amaia Usandizaga]]
+- [[Patrick Vanhaverbeke]]
+- [[Alexandre Venera]]
+- [[Els Vermang]]
+- [[Gilles Visy]]
+- [[Ethan Vogt]]
+- [[Dan Waber]]
+- [[Emmanuelle Waeckerle]]
+- [[Gwenola Wagon]]
+- [[xtine]]
+- [[C. J. Yeh]]
+- [[Jéro Yun]]
+- [[Jody Zellen]]
+- [[Houria Zenasni]]
+- [[John David Zuern]]
+- [[Philippe Zulaica]]
+
+### 2006
+
+- [[Lab 404]]
+- [[8Rolek]]
+- [[Eric Abbot]]
+- [[Manuel Abendroth]]
+- [[Annie Abrahams]]
+- [[Fabrizio Aiello]]
+- [[Anima]]
+- [[Tomas Apodaca]]
+- [[The Builders Association]]
+- [[Michael Atavar]]
+- [[Lise Autogena]]
+- [[Christopher Baker]]
+- [[Amy Balkin]]
+- [[Jean-Pierre Balpe]]
+- [[Tony Barnstone]]
+- [[Jimmy Beaulieu]]
+- [[Laura Berent]]
+- [[Jay Berlinsky]]
+- [[Bestario]]
+- [[Alan Bigelow]]
+- [[Xavier Bismuth]]
+- [[Arup Biswas]]
+- [[Stéphane Bled]]
+- [[Stéphanie Boisset]]
+- [[Bombilidae]]
+- [[Boredomresearch]]
+- [[Carol Brandon]]
+- [[Oni Buchanan]]
+- [[Burnie Burns]]
+- [[Ed Burton]]
+- [[Andy Campbell]]
+- [[Sara Carothers]]
+- [[J. R. Carpenter]]
+- [[Martha Carrer]]
+- [[Roxanne Carter]]
+- [[Philippe Castellin]]
+- [[Clément Charmet]]
+- [[Grégory Chatonsky]]
+- [[Jason Choi]]
+- [[David Clark]]
+- [[Nicolas Clauss]]
+- [[Alison Clifford]]
+- [[Agricola de Cologne]]
+- [[Sharon Daniel]]
+- [[DBox]]
+- [[Andy Deck]]
+- [[Jérôme Decock]]
+- [[Marika Dermineur]]
+- [[Stamen Design]]
+- [[Deweille]]
+- [[Clara Diana]]
+- [[Dogon]]
+- [[Vincent Dorp]]
+- [[Harm van den Dorpel]]
+- [[Reynald Drouhin]]
+- [[Martin Dru]]
+- [[Rachel Echenberg]]
+- [[marc Em]]
+- [[Sharif Ezzat]]
+- [[Edward Falco]]
+- [[Rima Fand]]
+- [[Jonathan Feinberg]]
+- [[Olivier Feuillet]]
+- [[Mary Flanagan]]
+- [[Judith Jackson Fossett]]
+- [[Nicolas Frespech]]
+- [[Second Front]]
+- [[Belén Gache]]
+- [[Eric Geiger]]
+- [[Alexandre Gherban]]
+- [[Gijs Gieskes]]
+- [[Loss Pequeño Glazier]]
+- [[Cecile Goding]]
+- [[Guykayser]]
+- [[Jonathan Harris]]
+- [[Pacino Hercules]]
+- [[Pieter Heremans]]
+- [[Rory Hering]]
+- [[Rozalie Hirs]]
+- [[Richard Holeton]]
+- [[Brandi Homan]]
+- [[Jeff Howard]]
+- [[Sylvain Huguet]]
+- [[Matt Hullum]]
+- [[David Humes]]
+- [[IF/THEN]]
+- [[Vicky Isley]]
+- [[izo]]
+- [[Richard Jackson]]
+- [[Jodi]]
+- [[Philippe De Jonckheere]]
+- [[Chris Joseph]]
+- [[Felix Jung]]
+- [[Sep Kamvar]]
+- [[aya karpińska]]
+- [[Robert Kendall]]
+- [[Maïté Kessler]]
+- [[Chris Klimas]]
+- [[Alexander Kohlhofer]]
+- [[Elout De kok]]
+- [[Shirin Kouldaji]]
+- [[KRN]]
+- [[Andres Krymm]]
+- [[LAb(au)]]
+- [[Tamara Laï]]
+- [[Philipp Lenssen]]
+- [[Golan Levin]]
+- [[Alexis Lloyd]]
+- [[City Lore]]
+- [[Albin Lorens]]
+- [[Hubert Lucot]]
+- [[John Maeda]]
+- [[Bjørn Magnhildøen]]
+- [[Michael Takeo Magruder]]
+- [[Xavier Malbreil]]
+- [[Judy Malloy]]
+- [[Miltos Manetas]]
+- [[Chico Marinho]]
+- [[Mael Le Mée]]
+- [[Sam Baas Ronald Meijers]]
+- [[Anne Ménard]]
+- [[Chris Mendis]]
+- [[Menear]]
+- [[Albertine Meunier]]
+- [[Mary Anne Breeze Mez]]
+- [[Jonathan Minori]]
+- [[Christian Moeller]]
+- [[Molleindustria]]
+- [[Ander Monson]]
+- [[Nick Montfort]]
+- [[Dave Morice]]
+- [[Alexander Mouton]]
+- [[Joel Myers]]
+- [[Jason Nelson]]
+- [[Alexis Nema]]
+- [[Garry Newman]]
+- [[Thuyen Nguyen]]
+- [[Marko Niemi]]
+- [[Kamal Nigam]]
+- [[nogam]]
+- [[Christian Nold]]
+- [[Lisa Nold]]
+- [[Adriana Parcero]]
+- [[Kiki Petrosino]]
+- [[Juan Pintabona]]
+- [[Alexandre Plennevaux]]
+- [[Angelo Plessas]]
+- [[Joshua Portway]]
+- [[Collectif Position]]
+- [[Julie Potvin]]
+- [[Heather Raikes]]
+- [[Emma Ramey]]
+- [[Jean-Hugues Réty]]
+- [[Peter Richards]]
+- [[Dave Richardson]]
+- [[Urs Richle]]
+- [[Zev Robinson]]
+- [[Jaime Alejandro Rodriguez]]
+- [[Rafaël Rozendaal]]
+- [[Susan Schwartzenberg]]
+- [[Sugar Seville]]
+- [[Brenda Shaugnessy]]
+- [[Shelley Simmons]]
+- [[Shirlee Simon]]
+- [[Paul Smith]]
+- [[Scott Snibbe]]
+- [[Braxton Soderman]]
+- [[Spookyrobot]]
+- [[Stanza]]
+- [[Brian Kim Stefans]]
+- [[Buffy Swallow]]
+- [[Jeremy Thorp]]
+- [[Agence TOPO]]
+- [[Penelope Umbrico]]
+- [[Renaud Vercey]]
+- [[Els Vermang]]
+- [[Dan Waber]]
+- [[William Wallace]]
+- [[Cathy Ward]]
+- [[Jun Watanabe]]
+- [[Janet Werther]]
+- [[Sean Woznicki]]
+- [[Nanette Wylde]]
+- [[C. J. Yeh]]
+- [[yogo.o]]
+- [[Hydi Zaster]]
+- [[Jody Zellen]]

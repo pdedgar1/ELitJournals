@@ -163,7 +163,7 @@
 ### Volume 7, Issue 6 (November 2012)
 
 - [[Rob Gallagher]]
-- [[Christopher Goetz]]
+- [[Christopher James Goetz]]
 - [[Greg Gillespie]]
 - [[Darren Crouse]]
 
@@ -171,7 +171,7 @@
 
 - [[Ryan M. Milner]]
 - [[Neil B. Niman]]
-- [[David Murphy]]
+- [[David Thomas Murphy]]
 
 ### Volume 8, Issue 2 (March 2013)
 
@@ -400,7 +400,7 @@
 - [[Mirian Checa-Romero]]
 - [[Ryan G. Hornbeck]]
 - [[Tom van Nuenen]]
-- [[Matthew Wells]]
+- [[Matthew Jason Wells]]
 - [[Teemu H. Laine]]
 - [[Hae Jung Suk]]
 

@@ -1,0 +1,60 @@
+cluster,category,venues
+C0,Academic Journals,38
+C0,Organizations,13
+C0,People + Labs,10
+C0,Conferences,8
+C0,Books,8
+C0,Archives,5
+C0,Lit Mags,4
+C0,Awards,4
+C0,Blogs,3
+C0,Art Mags,3
+C0,Anthologies,2
+C0,Podcasts,1
+C0,Presses,1
+C1,Anthologies,11
+C1,Archives,8
+C1,Conferences,7
+C1,People + Labs,7
+C1,Academic Journals,6
+C1,Lit Mags,6
+C1,Organizations,5
+C1,Awards,4
+C1,Books,2
+C1,Blogs,1
+C1,Art Mags,1
+C2,Lit Mags,15
+C2,Archives,15
+C2,Academic Journals,4
+C2,Books,3
+C2,Organizations,3
+C2,Conferences,2
+C2,Awards,2
+C2,Blogs,1
+C2,Presses,1
+C2,Anthologies,1
+C3,Academic Journals,13
+C3,Organizations,10
+C3,Lit Mags,9
+C3,Books,7
+C3,Archives,7
+C3,Blogs,6
+C3,People + Labs,4
+C3,Anthologies,2
+C3,Awards,2
+C3,Podcasts,1
+C3,Conferences,1
+C4,Lit Mags,49
+C4,Organizations,8
+C4,People + Labs,8
+C4,Art Mags,7
+C4,Books,4
+C4,Awards,4
+C4,Anthologies,2
+C4,Archives,2
+C4,Presses,1
+C4,Conferences,1
+C8,Art Mags,1
+C8,Archives,1
+C9,Anthologies,1
+C9,Archives,1

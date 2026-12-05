@@ -796,7 +796,7 @@ Note: Volume 59 (2026) is partial/in-progress as of September 2026; only issues 
 - [[Todd Ingalls]]
 - [[Stacey Kuznetsov]]
 - [[Berit Greinke]]
-- [[Emma Wood]]
+- [[Emma Winsor Wood]]
 - [[Sophie Skach]]
 - [[Arantza Vilas]]
 - [[Pauline Vierne]]

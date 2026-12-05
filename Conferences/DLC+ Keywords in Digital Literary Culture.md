@@ -1,3 +1,4 @@
+# 2025
 ### Slop
 [[Tina Kendall]]
 [[Scott Slisker]]
@@ -10,6 +11,7 @@
 [[Justine Provino]]
 [[Travis L. Wagner]]
 respondents [[Tess McNulty]] and [[Matthew G. Kirschenbaum]]
+# 2026
 ### Smut 
 [[Gabriele de Seta]]
 [[Ananya Mohan]]

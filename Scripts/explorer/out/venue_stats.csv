@@ -1,0 +1,366 @@
+venue,category,people,start_year,degree,strength,betweenness,eigenvector,community,ring_venue,ring_bridge,betweenness_bridge
+Leonardo,Academic Journals,6646,1968,249,2640,0.182,0.00404,0,0,0,0.04263
+"Media, Cult. & Society",Academic Journals,3118,1979,110,1929,0.00126,0.00058,0,0,0,0.00357
+Convergence,Academic Journals,1861,1995,196,2349,0.09544,0.00644,0,0,0,0.00853
+Loading,Academic Journals,277,2007,99,262,0.0,0.00581,0,1,0,0.00017
+Games & Culture,Academic Journals,1163,2006,117,995,0.02157,0.00301,0,0,0,0.00131
+Info. Comm. & Society,Academic Journals,4164,1998,103,3080,0.0,0.00061,0,1,0,0.00228
+October,Academic Journals,988,1976,92,292,0.01055,0.0013,0,0,0,0.00067
+Catalyst,Academic Journals,602,2010,81,289,0.0,0.00136,0,1,0,0.00055
+Game Studies,Academic Journals,426,2001,141,740,6e-05,0.01083,0,0,0,0.00181
+New Media & Society,Academic Journals,4691,1999,156,3829,0.03463,0.00109,0,0,0,0.00711
+Kairos - Technorhetoric,Academic Journals,1243,1996,159,879,0.01591,0.00732,0,0,0,0.00198
+Big Data & Society,Academic Journals,2048,2014,103,1446,0.01618,0.00111,0,0,0,0.00108
+Hypermedia,Academic Journals,1088,1989,103,602,0.0,0.00208,0,1,0,0.00049
+Fandom Studies,Academic Journals,295,2012,36,185,0.0,0.00055,0,1,1,5e-05
+Computers & Composition,Academic Journals,1357,1983,148,823,0.00793,0.00547,0,0,0,0.00136
+Rhizomes - Cult. Stud. in Emerging Knowl,Academic Journals,479,2000,170,581,0.0,0.01789,1,1,0,0.00142
+Hyperrhiz - New Media Cultures,Academic Journals,346,2005,241,2021,0.019,0.09715,1,0,0,0.01059
+Transformative Works + Cultures,Academic Journals,792,2008,75,444,0.00577,0.00114,0,0,0,0.00156
+Book 2.0,Academic Journals,196,2011,68,104,0.0,0.0032,0,1,0,9e-05
+Media-N,Academic Journals,570,2005,180,871,0.0,0.01094,0,1,0,0.00283
+Computer-Mediated Communication,Academic Journals,190,1995,52,94,0.0,0.002,0,1,1,4e-05
+Reviews in Digital Humanities,Academic Journals,345,2020,135,436,0.0107,0.0124,0,0,0,0.00204
+frAme -J'of Cult & Tech,Academic Journals,48,1998,143,418,0.0,0.07622,2,1,0,0.0005
+MADSEJ - Multilingual African Digital Semiotics and E-lit Journal,Academic Journals,23,2022,73,110,0.0,0.02732,2,1,1,2e-05
+the digital review,Academic Journals,88,2020,210,984,0.0,0.12822,1,1,0,0.00236
+ACM AI Letters,Academic Journals,170,2025,17,43,0.0,9e-05,0,1,2,1e-05
+Shift Space,Academic Journals,46,,43,69,0.0,0.00308,0,1,1,3e-05
+Culture Machine,Academic Journals,284,1999,143,535,0.0,0.0124,0,1,0,0.00124
+Humanities - E-Lit & Game Narratives Issue,Academic Journals,12,,108,234,0.0,0.06753,3,1,0,8e-05
+Acta Ludologica,Academic Journals,201,2018,23,48,0.0,0.00051,0,1,4,0.0
+Journal of Digital Information,Academic Journals,555,1997,73,297,0.0,0.00293,0,1,0,0.0001
+Computational Culture,Academic Journals,169,2011,153,585,0.0,0.02248,0,1,0,0.0011
+Materialities of Literature MATLIT,Academic Journals,275,2013,178,957,0.00239,0.04805,1,0,0,0.00314
+Vectors,Academic Journals,43,2002,62,106,0.0,0.00771,0,1,1,5e-05
+Journal of Cultural Analytics,Academic Journals,223,2016,71,243,0.0,0.00271,0,1,0,0.00061
+Cibertextualidades,Books,188,2006,133,527,3e-05,0.03207,1,1,0,0.0007
+Instasociety Issues,Academic Journals,8,,10,14,0.0,0.00015,0,1,3,0.0
+Cultronix,Academic Journals,43,,26,36,0.0,0.00056,0,1,2,2e-05
+Critical AI,Academic Journals,141,2023,82,222,0.0,0.00462,0,1,0,0.00025
+Techsty,Academic Journals,138,2002,173,521,0.0,0.051,2,1,0,0.00068
+Dichtung Digital,Academic Journals,46,1999,153,532,0.0,0.11438,3,1,0,0.0003
+Computational Humanities Research,Conferences,394,2025,40,176,0.0,0.0007,0,1,0,0.00019
+"ADA J'of Gender, New Media, Tech",Academic Journals,170,2012,73,210,0.0,0.00253,0,1,0,0.00099
+Tekka + Tekkalogue,Academic Journals,72,,124,339,0.0,0.04745,2,1,0,0.00028
+First Person Scholar,Podcasts,97,2015,25,62,0.0,0.00058,0,1,1,4e-05
+A Peer-Reviewed J'About,Academic Journals,177,2013,102,479,0.0,0.01128,0,1,0,0.00048
+Umanistica Digitale,Academic Journals,490,2017,38,81,0.0,0.00118,0,1,1,4e-05
+Dig Humanities Quarterly Index,Academic Journals,1572,2007,225,1726,0.09791,0.01348,0,0,0,0.02637
+International Journal of Creative Media Research,Academic Journals,132,2019,55,90,0.0,0.00474,1,1,1,3e-05
+A Peer-Reviewed Newspaper,Academic Journals,205,2011,93,463,0.0,0.00842,0,1,0,0.00114
+ASAP-journal Arts of the Present,Academic Journals,497,2016,119,279,0.0,0.00442,0,1,0,0.00048
+EBR Writing post-Feminism,Academic Journals,40,1996,113,209,0.0,0.04257,3,1,0,0.0001
+EBR Web Arts,Academic Journals,17,1995,88,152,0.0,0.04301,3,1,1,4e-05
+EBR Fictions Present,Academic Journals,134,2003,145,466,0.0,0.04757,3,1,0,0.00065
+EBR End Construction,Academic Journals,57,1995,133,360,3e-05,0.055,3,1,0,0.00069
+EBR Machine Writing,Academic Journals,25,2025,151,440,1e-05,0.10941,3,1,0,0.0004
+EBR Writing Under Constraint,Academic Journals,31,1995,130,304,0.0,0.07348,3,1,0,0.0002
+EBR Critical Ecologies,Academic Journals,141,1996,173,667,0.0,0.05995,3,1,0,0.0014
+EBR Internet Nation,Academic Journals,52,1999,136,425,0.0,0.07602,3,1,0,0.00027
+EBR Technocapitalism,Academic Journals,58,1995,142,362,0.0,0.04446,3,1,0,0.00049
+EBR Electropoetics,Academic Journals,234,1995,251,2272,0.01073,0.14865,1,0,0,0.01568
+EBR Image + Narrative,Academic Journals,16,1997,106,166,0.0,0.04868,3,1,1,5e-05
+EBR First Person,Academic Journals,117,2003,189,832,1e-05,0.0762,0,1,0,0.00205
+"EBR Music, Sound Noise",Academic Journals,22,2001,90,140,0.0,0.03341,3,2,1,7e-05
+Writer Response Theory,Blogs,12,,64,95,0.0,0.02231,3,2,1,3e-05
+NetPoetic,Blogs,29,,172,770,1e-05,0.19923,3,1,0,0.00077
+The Digital Orientalist,Blogs,59,2018,7,11,0.0,3e-05,0,2,4,0.0
+Remix Theory,Blogs,18,2004,54,70,0.0,0.00919,3,2,2,1e-05
+I <3 E-Poetry,Blogs,348,2011,234,2360,0.03866,0.12731,1,0,0,0.01599
+Feed,Blogs,248,1995,39,51,0.0,0.0006,2,2,1,6e-05
+Netartery,Blogs,11,2009,87,173,0.0,0.04847,3,2,1,6e-05
+The Pudding - Vis. Essays,Blogs,118,2017,23,34,0.0,0.00052,0,2,2,1e-05
+Public Domain Review,Blogs,354,2011,44,59,0.0,0.00057,0,2,1,4e-05
+VispO,Blogs,33,,138,309,0.0,0.0678,3,2,0,0.00031
+Electronic Literature Review,Blogs,35,,145,500,0.0,0.11341,3,2,0,0.00039
+Social Media Arch. + Poetics,Books,30,2016,119,223,0.0,0.05316,2,2,0,8e-05
+Digital Pedagogy in the Humanities,Books,84,2020,76,222,0.0,0.00964,0,2,0,0.00021
+E-Lit as DH,Books,45,2021,161,721,0.0,0.14243,3,1,0,0.00069
+IF Theory Reader,Books,21,2011,76,115,0.0,0.02453,4,2,1,6e-05
+Johns Hopkins Guide to Digital Media,Books,118,2014,200,908,0.0,0.08153,0,2,0,0.00228
+Experimental Poetics to Creative Legacies,Books,193,2026,176,659,0.00028,0.03283,4,0,0,0.00582
+Expressive Networks,Books,15,2025,26,29,0.0,0.00118,0,2,2,1e-05
+Comparative Textual Media,Books,15,2013,103,191,0.0,0.04234,0,2,0,9e-05
+Posthumanities,Books,85,2007,54,114,0.0,0.00439,0,2,1,7e-05
+First Encounters With AI - Writers on Writing,Books,17,2026,48,69,0.0,0.00937,4,2,1,4e-05
+Remediating the Social,Books,42,2012,162,671,0.0,0.1374,3,2,0,0.00059
+Practical Knowledge in the Digital Arts,Books,24,,150,409,0.0,0.09862,2,2,0,0.00033
+Conceptualisms,Books,103,2022,171,651,0.00531,0.06568,4,0,0,0.00267
+Reading xInstapoetry,Books,17,2024,24,29,0.0,0.00843,3,2,2,1e-05
+"Arte, Digital, Academia, Museu Zer0. Vol. 1-3",Books,19,2024,33,56,0.0,0.01004,1,2,4,0.0
+New Media Reader,Books,67,2003,103,197,0.0,0.02071,2,2,0,0.00019
+The Community and the Algorithm,Books,17,2021,84,150,0.0,0.03864,3,2,1,3e-05
+Reading Moving Letters,Books,13,2010,73,138,0.0,0.04614,3,2,1,3e-05
+Bloomsbury Handbook of Digital Humanities,Books,56,2022,82,207,0.0,0.01466,0,2,0,0.00021
+TextGenEd,Books,104,2024,111,232,0.0,0.01845,0,2,0,0.0002
+Debates in Digital Humanities,Books,194,2016,172,639,0.00754,0.02157,0,0,0,0.00319
+Bloomsbury Handbook of E-Lit,Books,25,2017,131,370,0.0,0.09797,3,2,0,0.00015
+The Digital Imaginary,Books,16,2019,143,325,0.0,0.08928,3,2,0,0.00017
+Off Center Guests,Podcasts,51,,176,567,0.0,0.09264,3,2,0,0.00109
+ALT-X Press,Presses,34,1993,89,186,0.0,0.03119,2,2,0,8e-05
+Duration Press,Presses,88,1997,38,84,0.0,0.00288,4,2,1,5e-05
+The Data-Sitters Club,Presses,23,2019,51,75,0.0,0.00976,0,2,1,7e-05
+Riding the Meridian,Lit Mags,44,,126,331,0.0,0.0614,2,2,0,0.00041
+papertiger media,Lit Mags,19,,12,15,0.0,0.00122,3,2,4,0.0
+Random Mag,Lit Mags,32,,4,9,0.0,4e-05,0,2,4,0.0
+Oral.pub,Lit Mags,51,2010,52,86,0.0,0.00678,4,2,0,9e-05
+Taper Zine,Lit Mags,160,2010,211,1031,0.01593,0.08115,4,0,0,0.01129
+Eastgate Quarterly Review of Hypertext,Lit Mags,8,1993,65,122,0.0,0.04574,2,2,2,2e-05
+Syntax,Lit Mags,29,2017,19,24,0.0,0.00084,4,2,3,1e-05
+Phreak Mag,Lit Mags,30,,6,7,0.0,5e-05,4,2,4,0.0
+Resen,Lit Mags,32,,5,6,0.0,0.00026,4,2,4,0.0
+Illiterature,Lit Mags,50,,129,327,0.00537,0.05571,2,0,0,0.00052
+Ensemble Park,Lit Mags,23,,116,253,0.0,0.04633,4,2,0,0.00051
+Language Art Observer,Lit Mags,38,,118,310,0.00235,0.04574,4,0,0,0.00066
+ArtiAI,Lit Mags,16,,2,4,0.0,0.0,4,2,4,0.0
+Reading Machines,Lit Mags,18,,5,5,0.0,0.00012,4,2,4,0.0
+Speechless,Lit Mags,30,,22,42,0.0,0.00222,4,2,3,0.0
+AI Creative Writing Anthology,Lit Mags,91,2023,89,216,0.00537,0.00991,4,0,0,0.00596
+Low<-Tech Magazine,Lit Mags,128,2007,7,9,0.0,3e-05,0,2,4,0.0
+Ghost Proposal,Lit Mags,221,2012,32,135,0.00023,0.00107,4,0,0,0.00017
+Graywolf Lab,Lit Mags,45,2024,26,42,0.0,0.00185,4,2,1,5e-05
+AI Art & Poets,Lit Mags,13,,2,4,0.0,1e-05,1,2,4,0.0
+Curated AI,Lit Mags,17,2016,5,5,0.0,0.00012,2,2,4,0.0
+UnderAcademy College,Lit Mags,12,,111,240,0.0,0.08399,3,2,1,8e-05
+BrokenEnglish.lol,Lit Mags,41,2016,11,38,0.0,0.00148,1,2,2,1e-05
+Bad Quarto,Lit Mags,9,2005,81,109,0.0,0.02624,4,2,2,2e-05
+The Iowa Review Web,Lit Mags,63,1994,188,965,2e-05,0.17043,2,1,0,0.00191
+las quince letras - Spain,Lit Mags,24,,8,9,0.0,0.00112,4,2,4,0.0
+MQR CPU-Text Issue,Lit Mags,38,,131,280,2e-05,0.04425,4,1,0,0.00104
+Tagvverk,Lit Mags,233,2014,58,126,0.0,0.00333,4,2,0,0.00023
+Crawlspace.cool,Lit Mags,25,,23,41,0.0,0.00383,4,2,1,3e-05
+In Formation Magazine,Lit Mags,37,,4,4,0.0,6e-05,1,2,4,0.0
+Kontradiction,Lit Mags,80,2022,47,47,0.0,0.00748,3,2,0,0.00059
+Cursor Mag,Lit Mags,125,2023,46,71,2e-05,0.00186,4,1,0,0.00152
+FIVES - Companion to Denver Q,Lit Mags,54,2020,15,25,0.0,0.0006,4,2,3,1e-05
+Dada Poetry Catalá,Lit Mags,19,2026,3,3,0.0,0.00088,1,2,4,0.0
+Machine Zine,Art Mags,9,2025,2,2,0.0,0.00018,4,2,4,0.0
+Black Ice online,Lit Mags,43,,59,105,0.0,0.01383,3,2,1,6e-05
+Filling Station,Lit Mags,1138,1990,79,245,0.00569,0.0016,4,0,0,0.00069
+Jacket2,Lit Mags,484,2011,140,555,0.02954,0.00999,4,0,0,0.00394
+BackSlash Lit,Lit Mags,109,,51,87,0.00512,0.00524,4,0,1,7e-05
+Cauldron & Net,Lit Mags,44,1997,148,438,0.0,0.08813,2,2,0,0.00069
+BeeHive,Lit Mags,125,1997,171,651,2e-05,0.06799,2,1,0,0.00144
+Counterpath Press,Lit Mags,83,2006,141,357,0.0,0.03539,4,2,0,0.00062
+GRIST On-Line,Lit Mags,53,1966,44,79,0.0,0.00935,2,2,1,4e-05
+code lit,Lit Mags,27,,9,17,0.0,0.00048,4,2,4,0.0
+Revista Textou,Lit Mags,41,2004,7,10,0.0,0.00024,1,2,4,0.0
+Eyeshot,Lit Mags,334,2001,33,88,0.0,0.00062,4,2,1,3e-05
+Web-Almanac,Lit Mags,7,2019,33,39,0.0,0.01415,2,2,4,0.0
+Poems that Go,Lit Mags,61,2000,141,380,2e-05,0.05869,2,1,0,0.00097
+Superficial Intelligence - Issue 1,Lit Mags,9,,12,13,0.0,0.00203,3,2,4,0.0
+Game Poems,Lit Mags,29,2026,92,137,0.0,0.02512,4,2,0,0.00011
+Intertext,Lit Mags,152,,16,21,0.0,0.00023,2,2,3,1e-05
+AI Lit Rev,Lit Mags,53,2024,28,37,0.0,0.00404,4,2,1,4e-05
+Random Walk,Lit Mags,11,2024,0,0,0.0,0.0,6,2,4,0.0
+Scrollimation,Lit Mags,8,,53,83,0.0,0.02228,4,3,2,1e-05
+5_trope,Lit Mags,253,1998,79,309,0.00537,0.00485,4,0,0,0.0009
+Empty Set Magazine,Lit Mags,52,2025,14,17,0.0,0.00032,4,3,4,0.0
+Enterzone,Lit Mags,116,1994,45,72,0.0,0.00728,2,3,1,5e-05
+The Fathoms,Lit Mags,5,,3,3,0.0,0.00028,0,3,4,0.0
+Filter Insta-Zine,Lit Mags,19,2021,97,209,0.0,0.04928,3,1,0,0.00017
+Bunk Magazine,Lit Mags,37,,53,53,0.0,0.01167,3,3,4,0.0
+Cutbank Blog,Lit Mags,104,1973,29,95,0.0,0.00088,4,3,1,3e-05
+HTML Review,Lit Mags,61,2022,106,208,0.00563,0.01716,4,0,0,0.00228
+synesthesia,Lit Mags,10,2013,8,16,0.0,0.0037,2,3,4,0.0
+Robot Review of Books,Lit Mags,32,,39,59,0.0,0.00173,0,3,2,1e-05
+Re•mediate,Lit Mags,85,2024,172,467,0.01452,0.05558,4,0,0,0.00586
+FENCE Digital,Lit Mags,79,2016,39,69,0.0,0.00174,4,3,1,5e-05
+Mad Hatters' Review,Lit Mags,419,2006,104,315,0.0,0.00622,4,3,0,0.00145
+Telnet,Lit Mags,22,2021,5,5,0.0,5e-05,4,3,4,0.0
+Voispace Zine,Lit Mags,40,,45,55,0.0,0.00738,4,3,1,4e-05
+Diode Editions,Lit Mags,71,2012,11,35,0.0,5e-05,4,3,1,4e-05
+LitNet - South Africa,Lit Mags,482,1998,15,35,0.0,0.0004,2,3,2,1e-05
+soft lock,Lit Mags,9,,5,5,0.0,0.00023,4,3,4,0.0
+midst,Lit Mags,47,2019,21,47,0.0,0.00265,4,3,2,2e-05
+InfLect Journal,Lit Mags,25,2003,124,374,0.0,0.09313,2,3,0,0.00018
+3rd Bed,Lit Mags,253,1999,101,288,0.0,0.00902,4,3,0,0.00052
+The Minute Review,Lit Mags,69,,127,243,0.0,0.02108,4,3,0,0.00047
+Geodes,Lit Mags,1,,3,3,0.0,0.00123,3,3,4,0.0
+ReVerb - Audio AR Zine at Gesso - Audio Tour App,Lit Mags,32,2022,5,5,0.0,0.00016,4,3,4,0.0
+Electronic Poetry Review,Lit Mags,53,,20,47,0.0,0.00183,4,3,4,0.0
+AltSalt Publishing + ScrollCinema,Lit Mags,33,,56,88,0.0,0.01634,4,3,2,2e-05
+Dead Alive Magazine & Press,Lit Mags,17,2017,76,88,0.0,0.01997,4,3,1,5e-05
+<cuerpo><cuerpo>,Lit Mags,1,,5,5,0.0,0.00216,3,3,4,0.0
+DIAGRAM,Lit Mags,2238,,167,971,0.05567,0.00295,4,0,0,0.0112
+Del Sol Review,Lit Mags,553,1998,94,303,5e-05,0.00276,4,0,0,0.00112
+The New River,Lit Mags,254,1996,219,1613,5e-05,0.10271,1,1,0,0.00822
+Drunken Boat,Organizations,2286,2000,237,1777,0.1388,0.01006,4,0,0,0.03436
+Neural,Art Mags,767,1993,213,1586,0.03775,0.01698,0,0,0,0.01514
+niceinter.net,Art Mags,39,,16,16,0.0,0.00146,1,3,4,0.0
+The Garden of computational Delights,Art Mags,16,,5,6,0.0,0.00028,4,3,4,0.0
+CAS Bulletin '69-'85,Art Mags,0,1969,0,0,0.0,0.0,7,3,4,0.0
+Choicebeat,Art Mags,39,,15,25,0.0,0.00106,4,3,4,0.0
+On NFTs,Art Mags,110,2024,29,129,0.00537,0.00098,4,0,0,9e-05
+AI Art Magazine,Art Mags,113,2024,38,94,0.00537,0.00129,4,0,0,0.00524
+E-Flux Index,Art Mags,343,2024,62,157,0.0,0.00082,0,3,0,0.00023
+Right Click Save,Art Mags,205,2022,85,184,0.0,0.00319,4,3,0,0.00065
+LOGICS,Art Mags,348,2017,89,270,0.0054,0.00183,0,0,0,0.00209
+Rendah Mag,Art Mags,206,2019,11,14,0.0,7e-05,4,3,4,0.0
+CAS Bulletin '04-'16,Art Mags,4,2004,4,6,0.0,1e-05,8,3,4,0.0
+Wrong Biennale,Conferences,11340,2013,262,2558,0.25506,0.00246,0,0,0,0.07438
+Narrascope,Conferences,328,2019,146,450,0.0109,0.01587,4,0,0,0.00285
+Jornada Internacional de Poesía Visual,Conferences,244,2021,83,199,5e-05,0.00671,1,1,0,0.0004
+CherCher LeTexte,Conferences,79,2013,170,886,0.0,0.13128,1,1,0,0.00106
+DLC+ Keywords in Digital Literary Culture,Conferences,21,2025,39,46,0.0,0.00638,0,3,2,2e-05
+AoIR Papers SPIR,Conferences,3026,2011,127,3081,0.04064,0.00164,0,0,0,0.00523
+Future of Reading Exhibition,Conferences,31,2014,121,349,0.0,0.08805,2,3,0,0.00015
+New Media Caucus Symposia,Conferences,83,2025,26,79,0.0,0.00077,0,3,1,3e-05
+Currents New Media Festival,Conferences,1000,2014,91,426,2e-05,0.00221,0,1,0,0.00062
+ICIDS Proceedings,Conferences,1332,2008,164,813,0.00537,0.00667,1,0,0,0.00157
+Transmediale,Conferences,1680,1988,136,804,0.03141,0.00198,0,0,0,0.00397
+ELO Exhibitions,Conferences,531,2008,258,3076,0.02289,0.10137,1,0,0,0.02768
+E-Poetry,Conferences,289,2001,223,1767,0.00541,0.10319,1,0,0,0.00829
+ELO Conferences,Conferences,1575,2002,302,4943,0.60217,0.05916,1,0,0,0.14591
+Unconferences,Conferences,54,2023,163,525,2e-05,0.0899,3,1,0,0.00179
+MIX Conferences,Conferences,332,2012,186,762,0.00556,0.03348,1,0,0,0.00548
+ACM Hypertext Proceedings,Conferences,2542,1987,217,1535,0.03228,0.00764,0,0,0,0.01047
+ACM Narr. & Hypertext Proceedings,Conferences,46,2011,35,81,0.0,0.00613,2,3,3,0.0
+ELC 5,Anthologies,25,,72,152,0.0,0.0215,4,3,0,0.00018
+OUTPUT,Anthologies,233,2024,196,884,0.00488,0.05365,1,0,0,0.00471
+Media Art Net,Anthologies,887,2004,130,761,0.03168,0.00377,0,0,0,0.00351
+ELC 1,Anthologies,70,2006,175,933,0.0,0.18084,2,3,0,0.0014
+Lit E Lat 1,Anthologies,53,,82,240,6e-05,0.02376,1,0,0,0.00021
+ELC 3,Anthologies,151,2016,208,1324,7e-05,0.11973,1,0,0,0.00439
+ELMCIP Anthology of Europ. E-Lit,Anthologies,24,2012,99,329,0.0,0.0873,3,3,0,0.00017
+The Body in Language,Anthologies,57,2019,60,118,0.00537,0.00856,4,0,0,0.00035
+ELC 2,Anthologies,68,2011,183,944,0.0,0.15145,1,1,0,0.00123
+Antologia de Poesia Electronica,Anthologies,6,,4,7,0.0,0.00013,1,3,4,0.0
+Cronologia de literatura electronica en Mexico,Anthologies,22,,44,92,0.0,0.01132,1,3,2,2e-05
+Ctrl_Alt_Lit,Anthologies,28,,31,49,0.0,0.00847,1,3,3,0.0
+Genealogía de la poesía electrónica peruana,Anthologies,22,,16,23,0.0,0.00256,1,3,4,0.0
+ELC 4,Anthologies,176,2022,218,1545,1e-05,0.11989,1,1,0,0.0081
+Critical Making,Anthologies,90,2012,63,140,0.0,0.0032,0,3,1,5e-05
+Lit E Lat 2,Anthologies,88,,79,195,0.0,0.01757,1,3,0,0.00054
+Ctrl-S - Atlas of Brazilian Digital Literature,Anthologies,120,2022,43,134,0.0,0.00659,1,3,1,4e-05
+Taroko Gorge + remixes,Anthologies,41,2016,150,514,0.0,0.10598,3,3,0,0.0005
+Indian Electronic Literature Anthology,Anthologies,27,2023,25,56,0.0,0.00714,9,3,4,0.0
+Computer Arts Society Archive,Archives,32,1968,8,13,0.0,8e-05,8,3,3,0.0
+Turbulence,Archives,277,1996,178,842,0.0,0.03134,1,3,0,0.00142
+Rebooting E-Lit,Archives,23,,111,350,0.0,0.10843,2,3,0,0.00015
+Rhizome Artbase,Archives,1301,1999,218,1672,0.01238,0.01493,1,0,0,0.01232
+Litnet - Netzliteratur,Archives,35,,122,366,0.0,0.07698,3,3,0,0.00017
+Indian Electronic Literature Database,Archives,77,2023,112,256,0.00537,0.02878,9,0,0,0.00054
+Living Media Art Li-ma,Archives,662,2013,45,216,0.0,0.00082,0,3,1,8e-05
+Computing Literature,Archives,60,2010,191,1019,0.0,0.18431,3,1,0,0.00207
+Eastgate,Archives,47,1982,136,432,0.00487,0.08924,2,0,0,0.00045
+The Exquisite Corpus,Archives,18,2005,146,460,0.0,0.13423,3,3,0,0.00021
+Artist Collections,Archives,23,,148,543,0.0,0.15829,2,1,0,0.00059
+Ciberia Project,Archives,118,2014,96,258,0.01073,0.02329,1,0,0,0.00052
+"Ubuweb ""Contemporary""",Archives,108,1996,124,365,0.0,0.03035,4,3,0,0.00073
+Répertoire NT2,Archives,1628,1950,274,3570,0.32682,0.03994,1,0,0,0.05745
+Electronic Literature — Hayles Book-Site,Archives,77,2008,185,977,0.0,0.17911,2,3,0,0.00178
+Voyager,Archives,40,1984,23,25,0.0,0.00303,2,3,3,0.0
+Word Circuits,Archives,69,1997,137,505,0.0,0.08404,2,3,0,0.00063
+bleuOrange,Archives,51,1998,150,509,0.0,0.08823,3,1,0,0.00026
+Digitale Literatuur Databank,Archives,141,,40,89,0.0,0.00659,1,3,1,3e-05
+In Search of Media,Archives,61,,73,193,0.0,0.00714,0,3,0,0.0001
+Arquivo Digital Po.Ex,Archives,400,2005,113,372,0.00533,0.01299,1,0,0,0.00438
+Cartografía Digital,Archives,227,2021,80,306,0.02133,0.01303,1,0,0,0.00181
+MAELD & ADELD,Archives,142,,71,138,0.01073,0.01137,2,0,0,0.0003
+Electronic Literature,Archives,24,,128,402,0.0,0.10418,3,3,0,0.00019
+Collected Writings of William K Gillespie and friends,Archives,29,,124,240,0.0,0.06491,3,3,0,0.00077
+Bits Series,Archives,12,2014,128,230,0.0,0.07436,3,3,0,0.00012
+Electronic Mediations,Archives,86,1999,120,342,0.0,0.02482,0,3,0,0.00034
+Electronic Poetry Center Author Pages,Archives,149,1995,97,360,0.00011,0.01341,4,0,0,0.00098
+afterFlash,Archives,51,1997,168,800,0.0,0.16651,2,1,0,0.00113
+Word Circuits in the NEXT,Archives,13,1998,89,170,0.0,0.06085,2,3,1,5e-05
+HypertextNow,Archives,21,,67,103,0.0,0.02932,2,3,1,4e-05
+H-enciclopedia,Archives,174,,16,27,0.0,0.00028,0,3,2,2e-05
+Hyperizons,Archives,92,1995,133,481,0.00537,0.06801,2,0,0,0.00059
+Editorial Badosa EP,Archives,192,,24,25,0.0,0.00091,1,3,2,2e-05
+TinkerNet,Archives,2,,12,16,0.0,0.00573,2,3,4,0.0
+äda'web,Archives,23,1994,8,24,0.0,0.00037,0,3,4,0.0
+Web Hyperfiction Reading List,Archives,21,,86,159,0.0,0.04531,2,3,1,3e-05
+Hipertulia,Archives,54,,139,430,0.0,0.08038,2,3,0,0.00035
+Hypertext Kitchen,Archives,46,,45,79,0.0,0.01309,2,4,1,3e-05
+ELO Keynotes + plenaries,Awards,62,2002,202,851,0.0,0.12125,0,4,0,0.0024
+Salt Hill Hypertext Contest,Awards,2,,37,37,0.0,0.01724,2,4,4,0.0
+NuMeWriPri Shortlists,Awards,213,2026,176,773,1e-05,0.05651,1,1,0,0.00268
+Lumen Prize,Awards,157,2012,40,142,0.00154,0.00138,4,0,0,0.00128
+Prix Ars Electronica - Golden Nica Winners,Awards,279,1987,60,211,0.0,0.00191,0,4,0,0.00032
+Opening Up Digital Fictions Prize,Awards,7,2017,60,80,0.0,0.02868,3,4,3,0.0
+IF Comp,Awards,32,1995,23,66,3e-05,0.00703,4,1,0,0.00012
+NYU Press Prize for Hyperfiction,Awards,19,,79,133,0.0,0.03132,2,4,1,4e-05
+Woollahra Digital Literary Award,Awards,51,2017,51,62,0.0,0.0104,4,4,2,2e-05
+trAce + Alt-X Hypertext Competitions,Awards,11,1998,73,108,0.0,0.03646,3,4,2,1e-05
+Digital Humanities Awards,Awards,16,2012,63,86,0.0,0.01745,0,4,1,4e-05
+ELO AWARDS,Awards,68,2000,208,1172,0.00515,0.18166,1,0,0,0.00695
+XYZZY Awards,Awards,134,1997,89,219,0.01072,0.01441,4,0,0,0.00026
+Premio Itaú,Awards,74,2009,7,11,0.0,0.00014,1,4,4,0.0
+NarraScope Showcase Award,Awards,12,,4,6,0.0,4e-05,0,4,4,0.0
+New Media Writing Prize,Awards,86,2003,146,579,6e-05,0.07728,1,0,0,0.00179
+new zealand electronic poetry centre,Organizations,33,2001,7,8,0.0,0.00044,4,4,4,0.0
+HASTAC Leadership,Organizations,83,2006,146,351,2e-05,0.02892,0,1,0,0.00079
+Arabic E-Lit,Organizations,58,,32,45,0.0,0.00566,2,4,4,0.0
+DH Now,Organizations,632,2009,106,328,0.0,0.00308,0,4,0,0.00131
+ELO Second tuesday Salons,Organizations,41,2020,154,503,5e-05,0.10218,3,1,0,0.00141
+Lab-yrinthe - Quebec Lab for Pub.Edu.Dig.Works,Organizations,49,2021,8,23,0.0,0.00088,1,4,4,0.0
+MLA Task Force on AI in Research and Teaching,Organizations,31,2023,95,191,0.0,0.02092,0,4,0,0.0002
+Reviews in DH Team,Organizations,59,2020,28,95,0.0,0.00153,0,4,1,5e-05
+Empirical Study of Literature Training Network,Organizations,42,,22,27,0.0,0.0021,3,4,3,1e-05
+Interactive Fiction Tech Foundation,Organizations,49,2016,85,157,0.0,0.02107,4,4,1,5e-05
+CELL - Consortium on Electronic Literature,Organizations,7,2015,44,76,0.0,0.03256,3,4,4,0.0
+Museum of Artificial Art,Organizations,13,2025,6,8,0.0,6e-05,4,4,0,0.00037
+Electronic Book Review,Organizations,65,1995,169,665,0.0,0.10356,3,4,0,0.00103
+Eastgate Systems,Organizations,42,1982,123,479,2e-05,0.10864,2,1,0,0.00038
+New Media Caucus Membership,Organizations,29,,13,31,0.0,0.00094,0,4,4,0.0
+FemTechNet Advisory Board,Organizations,24,,46,82,0.0,0.00353,0,4,2,1e-05
+ELO Teams,Organizations,208,2014,220,1755,0.00538,0.1287,1,0,0,0.00734
+NT2 Lab,Organizations,111,,89,257,0.00536,0.0229,1,0,0,0.00025
+The Hmm,Organizations,571,,72,253,0.00537,0.00074,0,0,0,0.00134
+The Verse verse,Organizations,101,,111,224,0.0,0.01463,4,4,0,0.00046
+Data To Art,Organizations,18,,3,3,0.0,4e-05,3,4,4,0.0
+"ai, ai, ai",Organizations,21,,31,49,0.0,0.00081,0,4,1,2e-05
+DHQ,Organizations,68,2007,74,145,0.0,0.00936,0,4,0,0.00012
+Twine + Cookbook + Twinery Samples,Organizations,114,2017,30,57,0.0,0.00199,4,4,1,3e-05
+New Centre for Research & Practice,Organizations,237,,43,99,0.0,0.00111,0,4,1,6e-05
+OBX Lab for Experimental Media,Organizations,174,,35,53,0.0,0.00262,1,4,2,1e-05
+Creator and Influencer Studies,Organizations,46,2026,15,118,0.0,0.00045,0,4,4,0.0
+ELO Exec + Lit Advisory Board,Organizations,46,1999,195,997,0.0,0.19928,3,1,0,0.00208
+WordHack,Organizations,255,2014,191,822,0.01054,0.03845,1,0,0,0.00737
+School for Poetic Computation,Organizations,309,2013,135,355,0.00547,0.0083,4,0,0,0.00205
+ELit Directory Team,Organizations,69,2000,156,550,0.0,0.07812,3,1,0,0.001
+Reading Digital Fiction,Organizations,10,,31,45,0.0,0.01622,3,4,4,0.0
+Alliance of Digital Humanities Organizations,Organizations,31,2002,20,46,0.0,0.00072,0,4,3,1e-05
+Indian Consortium for Interactive Digital Narrative,Organizations,34,,177,651,0.0,0.15594,3,4,0,0.00096
+ELMCIP Project Team,Organizations,29,2010,106,304,0.0,0.07827,3,4,0,0.00018
+trAce. Online Writing Centre,Organizations,25,,71,121,0.0,0.0314,2,4,2,1e-05
+0x0a,Organizations,8,,76,97,0.0,0.02757,4,4,2,1e-05
+Digital Humanities Awards Nominations Committee,Organizations,17,2013,11,21,0.0,0.00022,0,4,4,0.0
+CHDR @ UCF,People + Labs,53,2007,38,80,0.0,0.00732,0,4,2,1e-05
+tiat salons,People + Labs,138,,28,39,0.0,0.00103,4,4,1,5e-05
+Visionary Futures Collective,People + Labs,22,,12,27,0.0,0.00063,0,4,0,0.0001
+Compagnie Alis,People + Labs,24,,3,4,0.0,0.00017,1,4,4,0.0
+Digital Literary Cultures+,People + Labs,6,,10,15,0.0,0.00045,0,4,2,1e-05
+Institute for Computational Vandalism,People + Labs,17,,45,62,0.0,0.0033,0,4,2,1e-05
+Media Archaeology Lab,People + Labs,67,2009,110,229,0.0,0.01634,0,4,0,0.00122
+ELO Fellows Program,People + Labs,18,2019,66,124,0.0,0.02047,3,4,0,9e-05
+Decameron Collective,People + Labs,11,,33,68,0.0,0.01563,3,4,4,0.0
+LabSynthE,People + Labs,51,,18,22,0.0,0.00107,4,4,4,0.0
+WordHerder Collective,People + Labs,18,,38,56,0.0,0.00538,0,4,3,0.0
+ARTXCODE,People + Labs,24,,18,30,0.0,0.00097,4,4,2,1e-05
+Naive Weekly,People + Labs,36,,27,39,0.00537,0.00166,4,0,0,0.00016
+CARI - Consumer Aesthetics Research Institute,People + Labs,11,,0,0,0.0,0.0,10,4,4,0.0
+Micro Arts Group,People + Labs,13,1984,1,2,0.0,6e-05,4,4,4,0.0
+Masmédulab,People + Labs,2,,7,9,0.0,0.00075,1,4,4,0.0
+estampa collective - Catalunya,People + Labs,69,,36,38,0.0,0.00278,1,4,3,1e-05
+TROPOS - LEETHI,People + Labs,206,2000,21,26,0.0,0.00131,1,4,4,0.0
+"If, Then Working Group",People + Labs,117,2020,97,217,0.0,0.01336,4,4,0,0.00042
+Ada X née StudioXX,People + Labs,54,1996,7,8,0.0,0.0001,0,4,4,0.0
+Transmediale Residents,People + Labs,13,,7,11,0.0,5e-05,0,4,4,0.0
+Babycastles,People + Labs,35,2009,12,19,0.0,0.00168,4,4,4,0.0
+Laboratoire 1P1,People + Labs,26,,11,18,0.0,0.00158,1,4,4,0.0
+Textile,People + Labs,61,,9,9,0.0,0.00039,4,4,4,0.0
+Ludión,People + Labs,17,,10,11,0.0,0.0029,1,4,4,0.0
+Center for Digital Narrative at UIB,People + Labs,39,,138,331,0.0,0.06868,3,4,0,0.00025
+Tempspence,People + Labs,7,,67,88,0.0,0.03872,3,4,3,0.0
+Cyborg Art Collective,People + Labs,4,,1,2,0.0,0.0,0,4,4,0.0
+THE CRUNK FEMINIST COLLECTIVE,People + Labs,8,,3,3,0.0,3e-05,0,4,4,0.0
+P. D. Edgar,People + Labs,0,,0,0,0.0,0.0,11,4,4,0.0
+Malleable Systems Collective,People + Labs,8,,0,0,0.0,0.0,12,4,4,0.0
+Expressive Intelligence Studio,People + Labs,75,2006,62,156,0.0,0.01141,1,4,1,2e-05
+max,Programs,0,,0,0,0.0,0.0,13,4,4,0.0
+Claude,Programs,0,2023,0,0,0.0,0.0,14,4,4,0.0
+ChatGPT,Programs,0,2022,0,0,0.0,0.0,5,4,4,0.0

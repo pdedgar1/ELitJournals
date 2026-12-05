@@ -19,7 +19,7 @@ Note: 2026 content (Vol. 30.2 and Vol. 31.1) reflects the current/most recent st
 - [[Seth Keen]]
 - [[Faye McMillan]]
 - [[Mark McMillan]]
-- [[Peter West]]
+- [[Peter van der West]]
 - [[Julia Canzoneri]]
 - [[Brie Cronin]]
 - [[Iris Finkel]]

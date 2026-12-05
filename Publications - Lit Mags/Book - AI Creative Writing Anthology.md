@@ -120,7 +120,7 @@
 [[Martyn Ware]]
 [[Mark Webster]]
 [[Ai Weiwei]]
-[[Melisssa Wiederrecht]]
+[[Melissa Wiederrecht]]
 [[Joanna Zylinska]]
 
 
