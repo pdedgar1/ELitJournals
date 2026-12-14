@@ -1,6 +1,6 @@
-# Rebuilds the explorer from the vault on every push to main, then publishes it to GitHub Pages.
+# Rebuilds every view (Polar Map, Borderlands, …) from the vault on every push to main, then publishes to GitHub Pages.
 # One-time setup: repo Settings → Pages → Source: "GitHub Actions".
-name: Build & deploy explorer
+name: Build & deploy site
 
 on:
   push:
@@ -24,8 +24,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build site from vault
-        run: python3 build_graph.py --out _site
+      - name: Install pipeline libraries
+        run: pip install numpy scipy networkx python-louvain
+      - name: Rebuild polar-map + stats data from vault
+        run: python3 Scripts/refresh_all.py
+      - name: Build Borderlands explorer
+        run: python3 build_graph.py --out _site/borderlands
+      - name: Assemble site (copy views in, add nav)
+        run: python3 Scripts/assemble_site.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

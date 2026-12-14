@@ -45,7 +45,7 @@ STEPS = [
 # ---- block: check libraries before spending time
 def check_libs():
     missing = []
-    for mod, pkg in [("numpy", "numpy"), ("networkx", "networkx"), ("community", "python-louvain")]:
+    for mod, pkg in [("numpy", "numpy"), ("networkx", "networkx"), ("community", "python-louvain"), ("scipy", "scipy")]:
         try: __import__(mod)
         except ImportError: missing.append(pkg)
     if missing:

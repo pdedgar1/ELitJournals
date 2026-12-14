@@ -1,0 +1,17 @@
+/* nav.css — the thin site-wide strip that assemble_site.py injects at the top of every page.
+ * It inherits each page's own colors and background, so it fits both the Polar Map and Borderlands.
+ * TWEAKABLE: font size, padding, and the highlight for the current page.
+ */
+.site-nav {
+  flex: none;                        /* keeps it a fixed-height row inside full-height flex layouts */
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px;
+  padding: 6px max(3vw, 14px);
+  font: 500 13px/1.4 "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  letter-spacing: .02em;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  position: relative; z-index: 50;
+}
+.site-nav .site-name { font-weight: 600; margin-right: 6px; opacity: .9; }
+.site-nav a { color: inherit; text-decoration: none; opacity: .62; padding: 2px 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover, .site-nav a:focus-visible { opacity: 1; }
+.site-nav a[aria-current="page"] { opacity: 1; border-bottom-color: currentColor; }
