@@ -27,6 +27,7 @@ PAGES = [
     {"path": "",            "label": "Polar Map",   "src": "Scripts/explorer/site"},
     {"path": "borderlands", "label": "Borderlands", "src": None},   # built by build_graph.py
     {"path": "atlas",       "label": "Atlas",       "src": "web/atlas", "data": ["Scripts/viz_data.json"]},
+    {"path": "stats",       "label": "Stats",       "src": "web/stats", "data": ["Scripts/explorer/out/site_stats.json"]},
 ]
 
 # ---------------------------------------------------------------- block: copy pages in
@@ -50,22 +51,30 @@ def nav_html(current):
         href = up + (p["path"] + "/" if p["path"] else "./" if not up else "")
         here = ' aria-current="page"' if p is current else ""
         links.append(f'<a href="{href}"{here}>{p["label"]}</a>')
+    search = ('<span class="site-search-wrap"><input class="site-search" type="search" placeholder="Look up a person or venue…" '
+              'aria-label="Look up a person or venue" autocomplete="off"><ul class="site-search-results" hidden></ul></span>')
     return (f'<nav class="site-nav" aria-label="Site"><span class="site-name">{SITE_NAME}</span>'
-            + "".join(links) + "</nav>"), up
+            + "".join(links) + search + "</nav>"), up
+
+def head_tags(up):
+    # shared styles + the pop-up cards script (cards.js), wrapped in markers so a rebuild can replace them
+    return (f'<!-- site:head -->\n<link rel="stylesheet" href="{up}shared/nav.css">\n<link rel="stylesheet" href="{up}shared/cards.css">\n'
+            f'<script src="{up}shared/cards.js" defer></script>\n<!-- /site:head -->\n')
 
 def inject_nav():
     for p in PAGES:
         f = SITE / p["path"] / "index.html"
         html = f.read_text(encoding="utf-8")
         nav, up = nav_html(p)
-        if 'class="site-nav"' in html:                           # rebuilt in place: refresh the existing strip
+        html = re.sub(r"<!-- site:head -->.*?<!-- /site:head -->\n", "", html, flags=re.S)       # earlier injection
+        html = re.sub(r'<link rel="stylesheet" href="[./]*shared/nav.css">\n', "", html)        # older injection style
+        html = html.replace("</head>", head_tags(up) + "</head>", 1)
+        if 'class="site-nav"' in html:
             html = re.sub(r'<nav class="site-nav".*?</nav>', lambda m: nav, html, count=1, flags=re.S)
-            f.write_text(html, encoding="utf-8")
-            continue
-        html = html.replace("</head>", f'<link rel="stylesheet" href="{up}shared/nav.css">\n</head>', 1)
-        html, n = re.subn(r"(<body[^>]*>)", r"\1\n" + nav.replace("\\", "\\\\"), html, count=1)
-        if n == 0:
-            sys.exit(f"No <body> tag in {f}")
+        else:
+            html, n = re.subn(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + nav, html, count=1)
+            if n == 0:
+                sys.exit(f"No <body> tag in {f}")
         f.write_text(html, encoding="utf-8")
 
 if __name__ == "__main__":

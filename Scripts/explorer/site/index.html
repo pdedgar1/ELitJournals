@@ -393,6 +393,7 @@ function showTip(r) {
 
 function select(s) {
   st.sel = s; draw();
+  if (s && s.t === 'p') window.ELitCards?.open({person: P[s.k].n});   // shared pop-up card (web/shared/cards.js)
   const facts = $('s-facts'), list = $('s-list'); facts.replaceChildren(); list.replaceChildren();
   const fact = (k, v) => { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = k; dd.textContent = v; facts.append(dt, dd); };
   const item = (label, n, fn) => { const li = document.createElement('li'), bt = document.createElement('button'), sp = document.createElement('span'); bt.type = 'button'; bt.textContent = label; bt.addEventListener('click', fn); sp.textContent = n == null ? '' : ` ${n}`; li.append(bt, sp); list.append(li); };

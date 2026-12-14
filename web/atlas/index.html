@@ -533,6 +533,7 @@ function selectVenue(vid){
 }
 function selectPerson(name){
   selection = { type:'person', value:name };
+  window.ELitCards?.open({person: name});   // shared pop-up card (web/shared/cards.js)
   syncSearchInputs();
   renderAll();
 }

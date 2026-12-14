@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Lit Network Stats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Stats page — same voice as the Polar Map: calm, exact, room to read.
+   Every chart is its own <section> + its own render function below, so any one can be cut or tweaked alone.
+   Data: site_stats.json, written by Scripts/explorer/m8_site_stats.py (run by refresh_all.py). */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b1118);--ink:light-dark(#0d1b2a,#e8eef5);--muted:light-dark(#5b6878,#97a3b2);
+  --line:light-dark(#dfe5ec,#223040);--panel:light-dark(#f4f7fa,#111a24);--hi:light-dark(#d1243a,#ff6b7a);
+  --sparse:light-dark(#f1f3f6,#121b26)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+.band{padding:clamp(20px,3vw,40px) max(3vw,14px);max-width:1280px;margin:0 auto}
+h1{font:600 clamp(28px,3.6vw,44px)/1.08 Newsreader,Georgia,serif;margin:0 0 10px;max-width:24em}
+h2{font:600 clamp(21px,2.2vw,27px)/1.2 Newsreader,Georgia,serif;margin:0 0 6px}
+h3.part{font:500 13px/1 "IBM Plex Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:44px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.lede,.note{color:var(--muted);max-width:68em;margin:0 0 12px}
+.note{font-size:14px}
+section.chart{margin:34px 0 0}
+.badge{display:inline-block;font:500 11px/1 "IBM Plex Sans";letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:4px;background:var(--panel);color:var(--hi);vertical-align:middle;margin-left:8px;border:1px solid var(--line)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;margin:8px 0 10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{font:500 13px "IBM Plex Sans";background:none;color:var(--muted);border:0;padding:5px 11px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fig{position:relative;overflow-x:auto}
+.fig svg{display:block;font:12px "IBM Plex Sans";color:var(--ink)}
+.axis text{fill:var(--muted)} .axis path,.axis line{stroke:var(--line)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.tile b{display:block;font:600 26px/1.1 Newsreader,Georgia,serif}
+.tile span{font-size:13px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);margin:6px 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+table.data{border-collapse:collapse;font-size:14px;width:100%}
+table.data th{text-align:left;font-weight:500;color:var(--muted);border-bottom:1px solid var(--line);padding:6px 8px}
+table.data td{border-bottom:1px solid var(--line);padding:5px 8px;font-variant-numeric:tabular-nums}
+table.data td.num,table.data th.num{text-align:right}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:6px 9px;border-radius:6px;max-width:300px;z-index:100;opacity:0;transition:opacity .1s}
+footer{margin:48px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>What the network looks like in numbers</h1>
+  <p class="lede">Statistics on every venue and contributor in the ELitJournals vault. The first part repeats the original dashboard; the second part is experimental, and charts there may change or disappear. Hover any mark for details; click a person or venue to open its card.</p>
+  <div class="tiles" id="tiles"></div>
+
+  <h3 class="part">The network at a glance</h3>
+  <section class="chart" id="s-growth"><h2>Growth over time</h2><p class="note">Counts per year, from dated bylines. Shaded years have too little dated data to read much into.</p><div class="ctl"></div><div class="fig"></div></section>
+  <section class="chart" id="s-bridges"><h2>Top bridge people</h2><p class="note">People who appear across the most venues. Bar length is the number of venues.</p><div class="fig"></div></section>
+  <section class="chart" id="s-central"><h2>Most central venues</h2><p class="note">Betweenness: how often a venue lies on the shortest path between two others. Degree: how many other venues it shares contributors with.</p><div class="ctl"></div><div class="fig"></div></section>
+  <section class="chart" id="s-pairs"><h2>Most-overlapping venue pairs</h2><p class="note">“Most shared” counts people in both venues. “Most similar” (Jaccard) divides that by everyone in either venue, so small, tightly overlapping venues rise to the top.</p><div class="ctl"></div><div class="fig"></div></section>
+
+  <h3 class="part">Experiments</h3>
+  <section class="chart" id="s-heat"><h2>Territories vs. neighborhoods <span class="badge">experimental</span></h2><p class="note">Rows are the README’s folder territories. Columns are the data-driven neighborhoods from the Polar Map. If they matched, each row would light up a single column; the scatter is the borderlands. Agreement score (NMI): <b id="nmi"></b> out of 1. Titles marked * are auto-generated and still need your approval.</p><div class="ctl"></div><div class="fig"></div></section>
+  <section class="chart" id="s-reach"><h2>Most people appear only once <span class="badge">experimental</span></h2><p class="note">Each cluster groups people by how many venues they appear in. Gray dots are one-off contributors; colored dots are bridges. In the right-hand clusters every dot is one named person.</p><div class="fig"></div></section>
+  <section class="chart" id="s-sizedeg"><h2>Connections relative to size <span class="badge">experimental</span></h2><p class="note">Each venue’s number of contributors against the number of venues it shares people with (both on log scales). The line is the overall trend. Venues above it connect more than their size predicts; venues below it are islands.</p><div class="legend"></div><div class="fig"></div></section>
+  <section class="chart" id="s-pole"><h2>Are newer venues closer to the pole? <span class="badge">mockup</span></h2><p class="note">Founding year against the share of a venue’s contributors who also appear at ELO or E-Poetry. Dot size is contributor count; the line is the median per decade. Only venues with a founding date are shown.</p><div class="legend"></div><div class="fig"></div></section>
+  <section class="chart" id="s-terr"><h2>Territory mix over time <span class="badge">mockup</span></h2><p class="note">Bylines counts each dated appearance in the year it starts. Active venues counts every venue between its start and end years (ongoing venues run to today).</p><div class="ctl"></div><div class="legend"></div><div class="fig"></div></section>
+  <section class="chart" id="s-entry"><h2>Front doors to the field <span class="badge">experimental</span></h2><p class="note" id="entry-note"></p><div class="ctl"></div><div class="fig" id="entry-bars"></div><p class="note" style="margin-top:22px">Where bridge people go next: each row is the territory of a person’s first venue; cells show the share of their later venues in each territory.</p><div class="fig" id="entry-flow"></div></section>
+
+  <footer id="foot"></footer>
+</main>
+<div id="tip"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+"use strict";
+// ================================================================ shared helpers
+const TC = {"Literary Magazines":"#d64545","Awards":"#ef8a17","Conferences":"#d4a800","ELO Conference":"#8a6d00",
+  "Organizations":"#6cc24a","Academic Publications":"#5fb4f0","Anthologies":"#3a7cc2","People + Labs":"#6a5fe0",
+  "Archives":"#9b4dca","Art Magazines":"#ec6fae","Unspecified":"#9aa5b1"};   // TWEAKABLE: README folder colors
+const tc = t => TC[t] || "#9aa5b1";
+const SPARSE_BEFORE = 1990;            // TWEAKABLE: years before this are shaded as sparse
+const fmt = d3.format(","), pct = d3.format(".0%"), pct1 = d3.format(".1%");
+const DRAWS = [];                      // every chart's draw(), re-run on resize
+
+const tipEl = document.getElementById("tip");
+const tip = {
+  show(html, ev){ tipEl.innerHTML = html; tipEl.style.opacity = 1; tip.move(ev); },
+  move(ev){ const x = Math.min(ev.clientX + 14, innerWidth - tipEl.offsetWidth - 8); tipEl.style.left = x + "px"; tipEl.style.top = (ev.clientY + 14) + "px"; },
+  hide(){ tipEl.style.opacity = 0; }
+};
+const card = o => window.ELitCards && window.ELitCards.open(o);   // shared pop-up cards (web/shared/cards.js)
+function clickable(sel, o){ sel.style("cursor", "pointer").on("click", (ev, d) => card(o(d))); }
+function hover(sel, html){ sel.on("mouseenter", (ev, d) => tip.show(html(d), ev)).on("mousemove", ev => tip.move(ev)).on("mouseleave", tip.hide); }
+
+function seg(ctl, label, options, value, onChange){
+  const box = d3.select(ctl).append("div").attr("class", "seg").attr("aria-label", label);
+  const btns = box.selectAll("button").data(options).join("button").attr("type", "button").text(d => d[1])
+    .attr("aria-pressed", d => d[0] === value).on("click", (ev, d) => { btns.attr("aria-pressed", o => o === d); onChange(d[0]); });
+}
+function legend(el, terrs){
+  d3.select(el).selectAll("span").data(terrs).join("span").html(t => `<i style="background:${tc(t)}"></i>${t}`);
+}
+function figOf(id){ return document.querySelector(`#${id} .fig`); }
+function svgIn(fig, w, h){ d3.select(fig).selectAll("*").remove(); return d3.select(fig).append("svg").attr("width", w).attr("height", h).attr("viewBox", `0 0 ${w} ${h}`); }
+const W = fig => Math.max(320, fig.clientWidth);
+function shadeSparse(g, x, h){
+  const x0 = x.domain()[0], x1 = Math.min(SPARSE_BEFORE, x.domain()[1]);
+  if (x1 <= x0) return;
+  g.append("rect").attr("x", x(x0)).attr("width", x(x1) - x(x0)).attr("y", 0).attr("height", h).attr("fill", "var(--sparse)");
+  g.append("text").attr("x", x(x0) + 6).attr("y", h - 8).attr("fill", "var(--muted)").attr("font-size", 11).text("sparse data");
+}
+
+// ================================================================ block: summary tiles
+function tiles(d){
+  const s = d.summary;
+  const items = [[fmt(s.venues), "venues"], [fmt(s.people), "people with bylines"], [fmt(s.bridges), "bridge people (2+ venues)"],
+                 [fmt(s.appearances), "appearances"], [fmt(s.venue_edges), "venue–venue links"], [s.nmi.toFixed(2), "territory/cluster agreement (NMI)"]];
+  d3.select("#tiles").selectAll("div").data(items).join("div").attr("class", "tile").html(([a, b]) => `<b>${a}</b><span>${b}</span>`);
+}
+
+// ================================================================ block: growth
+function growth(d){
+  const fig = figOf("s-growth"); let key = "active_people";
+  const LABEL = {active_people: "People active", new_people: "New people", active_venues: "Venues active", active_bridges: "Bridges active"};
+  seg(document.querySelector("#s-growth .ctl"), "Measure", Object.entries(LABEL), key, k => { key = k; draw(); });
+  const rows = d.growth.filter(r => r.year >= 1960);
+  function draw(){
+    const w = W(fig), h = 300, m = {t: 10, r: 16, b: 28, l: 56};
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const iw = w - m.l - m.r, ih = h - m.t - m.b;
+    const x = d3.scaleLinear(d3.extent(rows, r => r.year), [0, iw]), y = d3.scaleLinear([0, d3.max(rows, r => r[key])], [ih, 0]).nice();
+    shadeSparse(g, x, ih);
+    g.append("path").datum(rows).attr("fill", "var(--panel)").attr("stroke", "none").attr("d", d3.area().x(r => x(r.year)).y0(ih).y1(r => y(r[key])));
+    g.append("path").datum(rows).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.6).attr("d", d3.line().x(r => x(r.year)).y(r => y(r[key])));
+    g.append("g").attr("class", "axis").attr("transform", `translate(0,${ih})`).call(d3.axisBottom(x).tickFormat(d3.format("d")));
+    g.append("g").attr("class", "axis").call(d3.axisLeft(y).ticks(5, "~s"));
+    hover(g.selectAll("circle.hit").data(rows).join("circle").attr("class", "hit").attr("cx", r => x(r.year)).attr("cy", r => y(r[key])).attr("r", 6).attr("fill", "transparent"),
+      r => `<b>${r.year}</b><br>${LABEL[key]}: ${fmt(r[key])}`);
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: bridges
+function bridges(d){
+  const fig = figOf("s-bridges"), rows = d.bridges;
+  function draw(){
+    const w = W(fig), rh = 20, m = {t: 4, r: 40, b: 4, l: 190}, h = rows.length * rh + m.t + m.b;
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const x = d3.scaleLinear([0, d3.max(rows, r => r.venues)], [0, w - m.l - m.r]);
+    const row = g.selectAll("g").data(rows).join("g").attr("transform", (r, i) => `translate(0,${i * rh})`);
+    row.append("text").attr("x", -8).attr("y", rh / 2 + 4).attr("text-anchor", "end").attr("fill", "var(--ink)").text(r => r.person);
+    row.append("rect").attr("y", 3).attr("height", rh - 6).attr("width", r => x(r.venues)).attr("fill", "var(--ink)").attr("opacity", .8);
+    row.append("text").attr("x", r => x(r.venues) + 5).attr("y", rh / 2 + 4).attr("fill", "var(--muted)").text(r => r.venues);
+    hover(row, r => `<b>${r.person}</b><br>${r.venues} venues · first dated ${r.first_year || "—"}<br>betweenness ${r.betweenness}`);
+    clickable(row, r => ({person: r.person}));
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: central venues (table)
+function central(d){
+  const fig = figOf("s-central"); let key = "b";
+  const COLS = [["b", "Betweenness"], ["d", "Degree"], ["e", "Eigenvector"], ["p", "People"]];
+  seg(document.querySelector("#s-central .ctl"), "Sort by", COLS, key, k => { key = k; draw(); });
+  function draw(){
+    const rows = [...d.central].sort((a, b) => b[key] - a[key]);
+    d3.select(fig).selectAll("*").remove();
+    const t = d3.select(fig).append("table").attr("class", "data");
+    t.append("tr").html(`<th>Venue</th><th>Territory</th>${COLS.map(c => `<th class="num">${c[1]}</th>`).join("")}`);
+    t.selectAll("tr.r").data(rows).join("tr").attr("class", "r").html(r =>
+      `<td><i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${tc(r.t)};margin-right:7px"></i>${r.n}</td><td>${r.t}</td>` +
+      `<td class="num">${r.b.toFixed(3)}</td><td class="num">${r.d}</td><td class="num">${r.e.toFixed(4)}</td><td class="num">${fmt(r.p)}</td>`)
+      .call(clickable, r => ({venue: r.n}));
+  }
+  draw();
+}
+
+// ================================================================ block: pairs
+function pairs(d){
+  const fig = figOf("s-pairs"); let key = "pairs_shared";
+  seg(document.querySelector("#s-pairs .ctl"), "Rank by", [["pairs_shared", "Most shared"], ["pairs_jaccard", "Most similar"]], key, k => { key = k; draw(); });
+  function draw(){
+    const rows = d[key], val = key === "pairs_shared" ? (r => r.shared) : (r => r.jaccard);
+    const w = W(fig), rh = 22, m = {t: 4, r: 60, b: 4, l: Math.min(440, w * .55)}, h = rows.length * rh + m.t + m.b;
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const x = d3.scaleLinear([0, d3.max(rows, val)], [0, w - m.l - m.r]);
+    const row = g.selectAll("g").data(rows).join("g").attr("transform", (r, i) => `translate(0,${i * rh})`);
+    row.append("text").attr("x", -8).attr("y", rh / 2 + 4).attr("text-anchor", "end").attr("fill", "var(--ink)").text(r => `${r.a} ↔ ${r.b}`);
+    row.append("rect").attr("y", 4).attr("height", rh - 8).attr("width", r => x(val(r))).attr("fill", "var(--ink)").attr("opacity", .75);
+    row.append("text").attr("x", r => x(val(r)) + 5).attr("y", rh / 2 + 4).attr("fill", "var(--muted)").text(r => key === "pairs_shared" ? fmt(r.shared) : r.jaccard.toFixed(2));
+    hover(row, r => `<b>${r.a}</b> ↔ <b>${r.b}</b><br>${fmt(r.shared)} shared people · Jaccard ${r.jaccard.toFixed(3)}`);
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: #1 territory x neighborhood heatmap
+function heatmap(d){
+  const fig = figOf("s-heat"), H = d.heatmap; let level = "coarse", norm = "count";
+  document.getElementById("nmi").textContent = d.summary.nmi.toFixed(2);
+  const ctl = document.querySelector("#s-heat .ctl");
+  seg(ctl, "Detail", [["coarse", "Coarse"], ["medium", "Medium"], ["fine", "Fine"]], level, v => { level = v; draw(); });
+  seg(ctl, "Cells", [["count", "Venue counts"], ["col", "Share of neighborhood"], ["row", "Share of territory"]], norm, v => { norm = v; draw(); });
+  function draw(){
+    const L = H.levels[level], rows = H.rows, cols = L.cols;
+    const colTot = cols.map((c, j) => d3.sum(rows, (r, i) => L.cells[i][j])), rowTot = rows.map((r, i) => d3.sum(L.cells[i]));
+    const val = (i, j) => norm === "count" ? L.cells[i][j] : norm === "col" ? L.cells[i][j] / (colTot[j] || 1) : L.cells[i][j] / (rowTot[i] || 1);
+    const max = norm === "count" ? d3.max(L.cells.flat()) : 1;
+    const m = {t: 150, r: 120, b: 10, l: 170}, cw = Math.max(34, (W(fig) - m.l - m.r) / cols.length), ch = 28;
+    const w = m.l + m.r + cw * cols.length, h = m.t + m.b + ch * rows.length;
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const op = d3.scaleSqrt([0, max], [0, 1]);
+    rows.forEach((r, i) => {
+      g.append("text").attr("x", -10).attr("y", i * ch + ch / 2 + 4).attr("text-anchor", "end").attr("fill", "var(--ink)").text(r);
+      g.append("circle").attr("cx", -m.l + 8).attr("cy", i * ch + ch / 2).attr("r", 4).attr("fill", tc(r));
+    });
+    cols.forEach((c, j) => g.append("text").attr("transform", `translate(${j * cw + cw / 2 + 4},-8) rotate(-40)`).attr("fill", c.auto ? "var(--muted)" : "var(--ink)")
+      .text((c.title.length > 36 ? c.title.slice(0, 35) + "…" : c.title) + (c.auto ? " *" : "")));
+    const cells = [];
+    rows.forEach((r, i) => cols.forEach((c, j) => cells.push({i, j, r, c, n: L.cells[i][j], v: val(i, j)})));
+    const cell = g.selectAll("g.c").data(cells).join("g").attr("class", "c").attr("transform", d => `translate(${d.j * cw},${d.i * ch})`);
+    cell.append("rect").attr("width", cw - 2).attr("height", ch - 2).attr("rx", 3).attr("fill", d => tc(d.r)).attr("opacity", d => d.n ? .12 + .88 * op(d.v) : 0.04);
+    cell.filter(d => d.n).append("text").attr("x", cw / 2 - 1).attr("y", ch / 2 + 4).attr("text-anchor", "middle").attr("font-size", 11)
+      .attr("fill", d => op(d.v) > .6 ? "#fff" : "var(--ink)").text(d => norm === "count" ? d.n : pct(d.v));
+    hover(cell, d => `<b>${d.r}</b> in <b>${d.c.title}</b><br>${d.n} venues · ${pct(d.n / (colTot[d.j] || 1))} of the neighborhood · ${pct(d.n / (rowTot[d.i] || 1))} of the territory`);
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: #2 clustered dots (venues per person)
+function reach(d){
+  const fig = figOf("s-reach"), R = d.reach;
+  const UNIT = 25;                                       // TWEAKABLE: people per dot in the left-hand clusters
+  function draw(){
+    const w = W(fig), tailLabels = new Set(["11–20", "21+"]);
+    const groups = R.bins.map(b => {
+      if (tailLabels.has(b.label)) {
+        const [lo, hi] = b.label === "21+" ? [21, 1e9] : [11, 20];
+        return {b, unit: 1, dots: R.tail.filter(p => p.v >= lo && p.v <= hi).map(p => ({p}))};
+      }
+      return {b, unit: UNIT, dots: d3.range(Math.ceil(b.n / UNIT)).map(() => ({}))};
+    });
+    let s = 4.2;                                         // dot diameter; shrink until everything fits
+    const MIN_SLOT = 96;                                 // TWEAKABLE: min width per cluster, keeps labels apart
+    const radius = g => .62 * s * Math.sqrt(g.dots.length) + s;
+    const slot = g => Math.max(2 * radius(g) + 26, MIN_SLOT);
+    const total = () => d3.sum(groups, slot);
+    while (total() > w - 10 && s > 1.6) s -= .2;
+    const maxR = d3.max(groups, radius), h = 2 * maxR + 86;
+    const svg = svgIn(fig, w, h);
+    let cx = (w - total()) / 2;
+    groups.forEach((gr, gi) => {
+      const r = radius(gr); cx += slot(gr) / 2;
+      const g = svg.append("g").attr("transform", `translate(${cx},${maxR + 10})`);
+      const c = .62 * s;
+      gr.dots.forEach((dt, i) => { const a = i * 2.39996, rr = c * Math.sqrt(i + .5); dt.x = rr * Math.cos(a); dt.y = rr * Math.sin(a); });
+      const one = gr.b.label === "1", tail = gr.unit === 1;
+      const dots = g.selectAll("circle").data(gr.dots).join("circle").attr("cx", p => p.x).attr("cy", p => p.y).attr("r", s / 2 * .9)
+        .attr("fill", one ? "var(--muted)" : tail ? "var(--hi)" : "var(--ink)").attr("opacity", one ? .55 : .85);
+      if (tail) { hover(dots, p => `<b>${p.p.n}</b><br>${p.p.v} venues`); clickable(dots, p => ({person: p.p.n})); }
+      else hover(dots, () => `<b>${gr.b.label} venue${gr.b.label === "1" ? "" : "s"}</b><br>${fmt(gr.b.n)} people · 1 dot ≈ ${UNIT} people`);
+      g.append("text").attr("y", maxR + 26).attr("text-anchor", "middle").attr("fill", "var(--ink)").attr("font-weight", 500).text(`${gr.b.label} venue${gr.b.label === "1" ? "" : "s"}`);
+      g.append("text").attr("y", maxR + 42).attr("text-anchor", "middle").attr("fill", "var(--muted)").text(`${fmt(gr.b.n)} people`);
+      g.append("text").attr("y", maxR + 58).attr("text-anchor", "middle").attr("fill", "var(--muted)").attr("font-size", 11).text(tail ? "1 dot = 1 person" : `1 dot ≈ ${UNIT}`);
+      cx += slot(gr) / 2;
+    });
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: #5 size vs connections
+function sizeDeg(d){
+  const fig = figOf("s-sizedeg"), P = d.size_degree.points, F = d.size_degree.fit;
+  legend(document.querySelector("#s-sizedeg .legend"), [...new Set(P.map(p => p.t))]);
+  const LABEL_OVER = 6, LABEL_UNDER = 4;                // TWEAKABLE: how many outliers get printed names
+  function draw(){
+    const w = W(fig), h = 440, m = {t: 14, r: 20, b: 40, l: 52};
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const iw = w - m.l - m.r, ih = h - m.t - m.b;
+    const x = d3.scaleLog(d3.extent(P, p => p.p), [0, iw]).nice(), y = d3.scaleLog(d3.extent(P, p => p.d), [ih, 0]).nice();
+    g.append("g").attr("class", "axis").attr("transform", `translate(0,${ih})`).call(d3.axisBottom(x).ticks(6, "~s"));
+    g.append("g").attr("class", "axis").call(d3.axisLeft(y).ticks(6, "~s"));
+    g.append("text").attr("x", iw).attr("y", ih + 34).attr("text-anchor", "end").attr("fill", "var(--muted)").text("contributors →");
+    g.append("text").attr("x", 4).attr("y", 4).attr("fill", "var(--muted)").text("↑ venues it shares people with");
+    const [a, b] = x.domain(), fy = v => Math.pow(10, F.intercept + F.slope * Math.log10(v));
+    g.append("line").attr("x1", x(a)).attr("x2", x(b)).attr("y1", y(fy(a))).attr("y2", y(fy(b))).attr("stroke", "var(--muted)").attr("stroke-dasharray", "4 4");
+    const dots = g.selectAll("circle").data(P).join("circle").attr("cx", p => x(p.p)).attr("cy", p => y(p.d)).attr("r", 4.5).attr("fill", p => tc(p.t)).attr("opacity", .8);
+    clickable(dots, p => ({venue: p.n}));
+    hover(dots, p => `<b>${p.n}</b><br>${fmt(p.p)} contributors · shares people with ${p.d} venues<br>${p.r >= 0 ? (Math.pow(10, p.r)).toFixed(1) + "× more" : (Math.pow(10, -p.r)).toFixed(1) + "× fewer"} connections than its size predicts`);
+    const sorted = [...P].sort((p, q) => q.r - p.r), lab = [...sorted.slice(0, LABEL_OVER), ...sorted.slice(-LABEL_UNDER)];
+    const placed = [];
+    lab.forEach(p => {
+      const t = g.append("text").attr("x", x(p.p) + 7).attr("y", y(p.d) + 4).attr("font-size", 11).attr("fill", "var(--ink)").attr("pointer-events", "none").text(p.n), b = t.node().getBBox();
+      if (placed.some(q => b.x < q.x + q.width && q.x < b.x + b.width && b.y < q.y + q.height && q.y < b.y + b.height)) t.remove(); else placed.push(b);
+    });
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: #4 pole closeness by founding year (mockup)
+function poleYear(d){
+  const fig = figOf("s-pole"), P = d.pole_year;
+  legend(document.querySelector("#s-pole .legend"), [...new Set(P.map(p => p.t))]);
+  function draw(){
+    const w = W(fig), h = 420, m = {t: 14, r: 20, b: 34, l: 52};
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const iw = w - m.l - m.r, ih = h - m.t - m.b;
+    const x = d3.scaleLinear(d3.extent(P, p => p.y), [0, iw]).nice(), y = d3.scaleSqrt([0, d3.max(P, p => p.s)], [ih, 0]).nice();
+    const r = d3.scaleSqrt([0, d3.max(P, p => p.p)], [2, 18]);
+    shadeSparse(g, x, ih);
+    g.append("g").attr("class", "axis").attr("transform", `translate(0,${ih})`).call(d3.axisBottom(x).tickFormat(d3.format("d")));
+    g.append("g").attr("class", "axis").call(d3.axisLeft(y).ticks(6).tickFormat(pct));
+    g.append("text").attr("x", 4).attr("y", 4).attr("fill", "var(--muted)").text("↑ share of contributors also at ELO / E-Poetry");
+    const dots = g.selectAll("circle").data([...P].sort((a, b) => b.p - a.p)).join("circle").attr("cx", p => x(p.y)).attr("cy", p => y(p.s)).attr("r", p => r(p.p))
+      .attr("fill", p => tc(p.t)).attr("opacity", .65).attr("stroke", "var(--bg)").attr("stroke-width", .8);
+    hover(dots, p => `<b>${p.n}</b><br>founded ${p.y} · ${fmt(p.p)} contributors<br>${pct1(p.s)} also at the pole`);
+    clickable(dots, p => ({venue: p.n}));
+    const dec = d3.rollups(P, v => v.length >= 3 ? d3.median(v, p => p.s) : null, p => Math.floor(p.y / 10) * 10).filter(e => e[1] != null).sort((a, b) => a[0] - b[0]);
+    g.append("path").datum(dec).attr("fill", "none").attr("stroke", "var(--hi)").attr("stroke-width", 2).attr("d", d3.line().x(e => x(e[0] + 5)).y(e => y(e[1])));
+    g.selectAll("circle.med").data(dec).join("circle").attr("class", "med").attr("cx", e => x(e[0] + 5)).attr("cy", e => y(e[1])).attr("r", 3.5).attr("fill", "var(--hi)");
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: #6 territory mix over time (mockup)
+function terrTime(d){
+  const fig = figOf("s-terr"), T = d.terr_time; let metric = "appearances", mode = "count";
+  const ctl = document.querySelector("#s-terr .ctl");
+  seg(ctl, "Measure", [["appearances", "Bylines"], ["venues", "Active venues"]], metric, v => { metric = v; draw(); });
+  seg(ctl, "Scale", [["count", "Counts"], ["share", "Share of year"]], mode, v => { mode = v; draw(); });
+  legend(document.querySelector("#s-terr .legend"), T.terrs);
+  function draw(){
+    const rows = T.years.map((yr, i) => Object.fromEntries([["year", yr], ...T.terrs.map((t, k) => [t, T[metric][k][i]])]));
+    const stack = d3.stack().keys(T.terrs).offset(mode === "share" ? d3.stackOffsetExpand : d3.stackOffsetNone)(rows);
+    const w = W(fig), h = 380, m = {t: 10, r: 16, b: 28, l: 52};
+    const svg = svgIn(fig, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const iw = w - m.l - m.r, ih = h - m.t - m.b;
+    const x = d3.scaleLinear(d3.extent(T.years), [0, iw]), y = d3.scaleLinear([0, d3.max(stack.at(-1), p => p[1]) || 1], [ih, 0]).nice();
+    const area = d3.area().x(p => x(p.data.year)).y0(p => y(p[0])).y1(p => y(p[1])).curve(d3.curveMonotoneX);
+    hover(g.selectAll("path.l").data(stack).join("path").attr("class", "l").attr("d", area).attr("fill", s => tc(s.key)).attr("opacity", .85),
+      s => `<b>${s.key}</b>`);
+    shadeSparse(g.insert("g", ":first-child"), x, ih);
+    g.selectAll("text").filter(function(){ return this.textContent === "sparse data"; }).raise();
+    g.append("g").attr("class", "axis").attr("transform", `translate(0,${ih})`).call(d3.axisBottom(x).tickFormat(d3.format("d")));
+    g.append("g").attr("class", "axis").call(d3.axisLeft(y).ticks(5, mode === "share" ? "%" : "~s"));
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ block: #7 entry points
+function entry(d){
+  const E = d.entry, bars = document.getElementById("entry-bars"), flowFig = document.getElementById("entry-flow"); let key = "first";
+  document.getElementById("entry-note").innerHTML = `For each of the ${fmt(E.people_used)} bridge people with a dated byline, the venue (or venues) of their earliest year. ` +
+    `${fmt(E.tied)} people started in two or more venues the same year, so their credit is split. “Entry rate” is the share of a venue’s bridge people who started there ` +
+    `(venues with 20+ bridge people). Caution: older venues, and notes dated by founding year, look like front doors partly because they came first.`;
+  seg(document.querySelector("#s-entry .ctl"), "Rank by", [["first", "Most entries"], ["rate", "Highest entry rate"]], key, v => { key = v; draw(); });
+  const N = 20;                                          // TWEAKABLE: bars shown
+  function draw(){
+    const rows = [...E.venues].sort((a, b) => b[key] - a[key]).slice(0, N);
+    const w = W(bars), rh = 22, m = {t: 4, r: 110, b: 4, l: 250}, h = rows.length * rh + m.t + m.b;
+    const svg = svgIn(bars, w, h), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    const x = d3.scaleLinear([0, d3.max(rows, r => r[key])], [0, w - m.l - m.r]);
+    const row = g.selectAll("g").data(rows).join("g").attr("transform", (r, i) => `translate(0,${i * rh})`);
+    row.append("text").attr("x", -8).attr("y", rh / 2 + 4).attr("text-anchor", "end").attr("fill", "var(--ink)").text(r => r.n.length > 36 ? r.n.slice(0, 35) + "…" : r.n);
+    row.append("rect").attr("y", 4).attr("height", rh - 8).attr("width", r => x(r[key])).attr("fill", r => tc(r.t));
+    row.append("text").attr("x", r => x(r[key]) + 5).attr("y", rh / 2 + 4).attr("fill", "var(--muted)").text(r => `${fmt(Math.round(r.first))} of ${fmt(r.bridges)} · ${pct(r.rate)}`);
+    hover(row, r => `<b>${r.n}</b> (${r.t})<br>first venue for ${fmt(Math.round(r.first))} of its ${fmt(r.bridges)} bridge people`);
+    clickable(row, r => ({venue: r.n}));
+    drawFlow();
+  }
+  function drawFlow(){
+    const F = E.flow, rows = F.terrs, rowTot = F.cells.map(r => d3.sum(r));
+    const m = {t: 130, r: 110, b: 10, l: 170}, cw = Math.max(40, (W(flowFig) - m.l - m.r) / rows.length), ch = 28;
+    const svg = svgIn(flowFig, m.l + m.r + cw * rows.length, m.t + m.b + ch * rows.length), g = svg.append("g").attr("transform", `translate(${m.l},${m.t})`);
+    rows.forEach((t, i) => g.append("text").attr("x", -10).attr("y", i * ch + ch / 2 + 4).attr("text-anchor", "end").attr("fill", "var(--ink)").text(t));
+    rows.forEach((t, j) => g.append("text").attr("transform", `translate(${j * cw + cw / 2 + 4},-8) rotate(-40)`).attr("fill", "var(--ink)").text(t));
+    const cells = []; rows.forEach((a, i) => rows.forEach((b, j) => cells.push({a, b, i, j, n: F.cells[i][j], v: F.cells[i][j] / (rowTot[i] || 1)})));
+    const c = g.selectAll("g.c").data(cells).join("g").attr("class", "c").attr("transform", e => `translate(${e.j * cw},${e.i * ch})`);
+    c.append("rect").attr("width", cw - 2).attr("height", ch - 2).attr("rx", 3).attr("fill", e => tc(e.b)).attr("opacity", e => e.n ? .1 + .9 * Math.sqrt(e.v) : .04);
+    c.filter(e => e.v >= .02).append("text").attr("x", cw / 2 - 1).attr("y", ch / 2 + 4).attr("text-anchor", "middle").attr("font-size", 11)
+      .attr("fill", e => Math.sqrt(e.v) > .6 ? "#fff" : "var(--ink)").text(e => pct(e.v));
+    hover(c, e => `Started in <b>${e.a}</b>, later in <b>${e.b}</b><br>${pct1(e.v)} of their later venues (${fmt(Math.round(e.n))})`);
+  }
+  DRAWS.push(draw); draw();
+}
+
+// ================================================================ load + run
+d3.json("site_stats.json").then(d => {
+  [tiles, growth, bridges, central, pairs, heatmap, reach, sizeDeg, poleYear, terrTime, entry].forEach(fn => {
+    try { fn(d); } catch (e) { console.error(fn.name, e); }   // one broken chart never takes down the others
+  });
+  document.getElementById("foot").textContent = `Data rebuilt ${d.generated} from the ELitJournals vault by Scripts/refresh_all.py.`;
+  let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => DRAWS.forEach(f => f()), 150); });
+}).catch(e => { document.querySelector(".lede").textContent = "Could not load site_stats.json: " + e; });
+</script>
+</body>
+</html>

@@ -14,6 +14,7 @@ Steps (each one is its own script, so you can also run any step alone):
     5  explorer/m3_radial_data    polar-map positions    -> explorer/site/radial.json
     6  explorer/m6_neighborhood_data  coarse/medium/fine -> explorer/site/neighborhoods.json
     7  explorer/m7_backlinks      links into notes       -> explorer/site/backlinks.json
+    9  explorer/m8_site_stats     Stats page data        -> explorer/out/site_stats.json
     8  explorer/m4_dashboard_tables  dashboard CSVs      -> explorer/dashboard/*.csv
 
 Afterwards it reports what changed since the last run, and lists any neighborhood slice
@@ -40,6 +41,7 @@ STEPS = [
     ("Neighborhoods",             [EX / "m6_neighborhood_data.py", GRAPH, SITE / "radial.json", EX / "titles.json", SITE / "neighborhoods.json", OUT / "neighborhood_members.json"]),
     ("Links into notes",          [EX / "m7_backlinks.py", GRAPH, SITE / "radial.json", SITE / "backlinks.json"]),
     ("Dashboard tables",          [EX / "m4_dashboard_tables.py", OUT / "stats.json", DASH]),
+    ("Website stats page data",   [EX / "m8_site_stats.py", HERE / "viz_data.json", SITE / "radial.json", SITE / "neighborhoods.json", OUT / "stats.json", OUT / "site_stats.json"]),
 ]
 
 # ---- block: check libraries before spending time
@@ -103,4 +105,4 @@ if __name__ == "__main__":
     before = snapshot()
     run(steps)
     report(before)
-    print("\nAll data is rebuilt. Ask Claude to republish the polar map and the dashboard.")
+    print("\nAll data is rebuilt. Commit and push to rebuild the website.")

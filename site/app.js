@@ -348,6 +348,7 @@ function bindControls() {
 function openNode(n) {
   const node = S.data.nodes[n];
   location.hash = node.kind === "note" ? `note/${n}` : `person/${encodeURIComponent(node.label)}`;
+  if (node.kind !== "note") window.ELitCards?.open({ person: node.label });   // shared pop-up card (web/shared/cards.js)
 }
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
