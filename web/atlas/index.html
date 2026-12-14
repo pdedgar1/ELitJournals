@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Lit Contributor Atlas</title>
+<style>
+/* Layout concept: shared filter/search controls above two interchangeable
+   views of the same venue+person graph -- a clickable card grid (works for
+   anything, dated or not) and a chronological timeline (bars for dated
+   venues, full lines for undated ones). Selecting a venue or a person is
+   one shared piece of state reflected in both views. */
+:root{
+  --bg:#faf8f4; --surface:#ffffff; --surface-2:#f1ede4; --border:#ddd4c4;
+  --ink:#241f18; --ink-dim:#6e6354; --accent:#9a4b2f; --accent-2:#2f6b63;
+  --line:#c9bfa9; --dot:#9a4b2f; --highlight:#d88a1f; --arc:#8a7a5c;
+  --card-bg:#ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1a1712; --surface:#232019; --surface-2:#2b2720; --border:#433c2e;
+    --ink:#eee7d8; --ink-dim:#a89b83; --accent:#e08a5f; --accent-2:#6fc2b5;
+    --line:#4a4433; --dot:#e08a5f; --highlight:#ffbf5c; --arc:#8d7f60;
+    --card-bg:#201c16;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1a1712; --surface:#232019; --surface-2:#2b2720; --border:#433c2e;
+  --ink:#eee7d8; --ink-dim:#a89b83; --accent:#e08a5f; --accent-2:#6fc2b5;
+  --line:#4a4433; --dot:#e08a5f; --highlight:#ffbf5c; --arc:#8d7f60;
+  --card-bg:#201c16;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:'Inter',system-ui,sans-serif;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+h1,h2,.display{font-family:'Space Grotesk',system-ui,sans-serif;}
+a{color:var(--accent);}
+.wrap{max-width:1180px; margin:0 auto; padding-block:28px 48px;}
+header.page{margin-bottom:18px;}
+h1{font-size:1.7rem; margin:0 0 6px; letter-spacing:-0.01em; text-wrap:balance;}
+.sub{color:var(--ink-dim); font-size:0.92rem; max-width:64ch; line-height:1.5; margin:0 0 4px;}
+.scope summary{cursor:pointer; color:var(--accent-2); font-weight:600; font-size:0.82rem;}
+.scope{color:var(--ink-dim); font-size:0.78rem; margin-top:10px;}
+
+.tabs{display:flex; gap:6px; margin:18px 0 0; border-bottom:1px solid var(--border);}
+.tab-btn{
+  padding:9px 16px; font-size:0.85rem; font-weight:600; color:var(--ink-dim);
+  background:none; border:none; border-bottom:2px solid transparent; cursor:pointer;
+  font-family:inherit; margin-bottom:-1px;
+}
+.tab-btn.active{color:var(--accent); border-bottom-color:var(--accent);}
+.tab-panel{display:none;}
+.tab-panel.active{display:block;}
+
+.controls{
+  display:flex; flex-wrap:wrap; gap:14px 24px; align-items:flex-end;
+  background:var(--surface); border:1px solid var(--border); border-radius:10px;
+  padding:14px 18px; margin:14px 0 10px;
+}
+.ctrl{display:flex; flex-direction:column; gap:6px; min-width:0;}
+.ctrl label{font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--ink-dim); font-weight:600;}
+.ctrl .readout{font-size:0.76rem; color:var(--ink);}
+.ctrl .readout b{color:var(--accent);}
+input[type=range]{width:200px; accent-color:var(--accent);}
+.search-box{position:relative; width:220px;}
+input[type=text]{
+  width:100%; padding:7px 10px; border-radius:7px; border:1px solid var(--border);
+  background:var(--surface-2); color:var(--ink); font-size:0.84rem; font-family:inherit;
+}
+input[type=text]:focus{outline:2px solid var(--accent-2); outline-offset:1px;}
+.dropdown{
+  position:absolute; top:100%; left:0; right:0; margin-top:4px; max-height:220px;
+  overflow-y:auto; background:var(--surface); border:1px solid var(--border);
+  border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.18); z-index:30; display:none;
+}
+.dropdown.open{display:block;}
+.dropdown button{
+  display:block; width:100%; text-align:left; padding:7px 10px; font-size:0.82rem;
+  background:none; border:none; color:var(--ink); cursor:pointer; font-family:inherit;
+}
+.dropdown button:hover, .dropdown button:focus{background:var(--surface-2);}
+button.pill{
+  padding:7px 14px; border-radius:999px; border:1px solid var(--border);
+  background:var(--surface-2); color:var(--ink); font-size:0.78rem; cursor:pointer;
+  font-family:inherit; white-space:nowrap;
+}
+button.pill:hover{border-color:var(--accent-2);}
+button.pill.chip{padding:5px 11px; font-size:0.74rem;}
+button.pill.chip[aria-pressed="true"]{background:var(--accent); color:var(--surface); border-color:var(--accent);}
+.toggle{display:flex; align-items:center; gap:7px; font-size:0.8rem; color:var(--ink-dim); cursor:pointer;}
+.toggle input{accent-color:var(--accent-2);}
+.chip-row{display:flex; flex-wrap:wrap; gap:6px; max-width:620px;}
+select{
+  padding:6px 9px; border-radius:7px; border:1px solid var(--border);
+  background:var(--surface-2); color:var(--ink); font-size:0.82rem; font-family:inherit;
+}
+
+.selection-bar{
+  display:none; align-items:flex-start; gap:10px; flex-wrap:wrap;
+  background:var(--surface-2); border:1px solid var(--border); border-radius:8px;
+  padding:10px 14px; margin-bottom:12px; font-size:0.84rem;
+}
+.selection-bar.show{display:flex;}
+.selection-bar .name{font-weight:700; color:var(--highlight);}
+.selection-bar .meta{color:var(--ink-dim); font-size:0.78rem; flex:1 1 320px; min-width:0;}
+.selection-bar .clear-btn{margin-left:auto;}
+.conn-list{display:flex; flex-wrap:wrap; gap:5px; margin-top:6px;}
+.conn-chip{
+  font-size:0.72rem; padding:3px 9px; border-radius:999px; border:1px solid var(--border);
+  background:var(--surface); color:var(--ink); cursor:pointer;
+}
+.conn-chip:hover{border-color:var(--accent-2);}
+.conn-chip b{color:var(--accent); font-weight:700;}
+.conn-chip.weak-dim{opacity:0.92; border-style:dashed; border-color:var(--accent-2); color:var(--accent-2);}
+
+.legend{display:flex; gap:16px; flex-wrap:wrap; font-size:0.74rem; color:var(--ink-dim); margin:4px 0 14px; align-items:center;}
+.legend .item{display:flex; align-items:center; gap:6px;}
+.legend svg{display:block;}
+
+/* ---------------- Grid view ---------------- */
+.az-bar{display:flex; flex-wrap:wrap; gap:3px; margin-bottom:10px;}
+.az-bar button{
+  font-size:0.68rem; padding:2px 6px; border-radius:4px; border:1px solid transparent;
+  background:none; color:var(--ink-dim); cursor:pointer; font-family:inherit;
+}
+.az-bar button:hover{border-color:var(--border);}
+.grid-shell{
+  border:1px solid var(--border); border-radius:10px; background:var(--surface);
+  padding:14px; max-height:72vh; overflow-y:auto;
+}
+.card-grid{
+  display:grid; grid-template-columns:repeat(auto-fill, minmax(152px, 1fr)); gap:8px;
+}
+.venue-card{
+  background:var(--card-bg); border:1px solid var(--border); border-radius:8px;
+  padding:9px 10px; cursor:pointer; text-align:left; font-family:inherit;
+  display:flex; flex-direction:column; gap:4px; min-height:78px;
+  transition:opacity 0.12s, border-color 0.12s;
+  border-left:3px solid var(--cat-color, var(--border));
+}
+.venue-card:hover{border-color:var(--accent-2);}
+.venue-card .vname{font-size:0.8rem; font-weight:600; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+.venue-card .vmeta{font-size:0.68rem; color:var(--ink-dim); display:flex; justify-content:space-between; gap:6px;}
+.venue-card .vcat{font-size:0.64rem; text-transform:uppercase; letter-spacing:0.04em; color:var(--ink-dim);}
+.venue-card.selected{border-color:var(--accent); border-left-color:var(--accent); background:color-mix(in srgb, var(--accent) 12%, var(--card-bg)); box-shadow:0 0 0 1px var(--accent);}
+.venue-card.connected{border-color:var(--accent-2); box-shadow:0 0 0 1px var(--accent-2);}
+.venue-card.connected-weak{border-color:color-mix(in srgb, var(--accent-2) 55%, var(--border)); opacity:0.82;}
+.venue-card.dimmed{opacity:0.3;}
+.venue-card.person-hit{position:relative;}
+.venue-card.person-hit::after{
+  content:""; position:absolute; top:6px; right:6px; width:8px; height:8px;
+  border-radius:50%; background:var(--highlight); box-shadow:0 0 0 2px var(--card-bg);
+}
+.grid-empty{color:var(--ink-dim); font-size:0.85rem; padding:30px; text-align:center;}
+.grid-count{font-size:0.76rem; color:var(--ink-dim); margin-bottom:8px;}
+
+/* ---------------- Timeline view ---------------- */
+.chart-shell{border:1px solid var(--border); border-radius:10px; background:var(--surface); overflow:hidden;}
+.chart-scroll{overflow:auto; max-height:72vh; position:relative;}
+svg text{font-family:'Inter',system-ui,sans-serif;}
+.venue-label{font-size:11px; fill:var(--ink); cursor:pointer;}
+.venue-label.undated{fill:var(--ink-dim);}
+.venue-row-bg{fill:transparent; cursor:pointer;}
+.venue-row-bg:hover{fill:var(--surface-2);}
+.dim{opacity:0.16;}
+.weak-dim{opacity:0.78;}
+.weak-dim .venue-label{fill:var(--accent-2);}
+.weak-dim line{stroke:var(--accent-2);}
+.axis-tick line{stroke:var(--line); stroke-width:1;}
+.axis-tick text{fill:var(--ink-dim); font-size:10px; cursor:pointer;}
+.axis-tick text.selected{fill:var(--accent); font-weight:700;}
+.grid-line{stroke:var(--line); stroke-width:1; opacity:0.5;}
+.grid-line.grid-line-selected{stroke:var(--accent); stroke-width:2; opacity:0.9;}
+
+footer.page{margin-top:22px; font-size:0.76rem; color:var(--ink-dim); line-height:1.6;}
+footer.page code{background:var(--surface-2); padding:1px 5px; border-radius:4px; font-size:0.75em;}
+
+@media (max-width:640px){
+  input[type=range]{width:140px;}
+  .search-box{width:100%;}
+  .controls{gap:10px 14px;}
+  .chip-row{max-width:100%;}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="page">
+    <h1>E-Lit Contributor Atlas</h1>
+    <p class="sub">Every journal, zine, conference, archive, organization, anthology, press, blog, book, podcast, award, and program in the vault, linked to everything else it shares a contributor with. Browse the grid by category, or switch to the timeline for the subset that's actually dated.</p>
+    <details class="scope">
+      <summary>About this data</summary>
+      <div style="margin-top:8px; max-width:64ch;">
+        Dates come from filenames and internal headers where available &mdash; entities with no date evidence anywhere still appear (as a solid line in the timeline, or just without a year badge in the grid). Built by <code>extract_vault_data.py</code> + <code>compute_graph.py</code> against the vault on <span id="gen-date"></span>.
+      </div>
+    </details>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" id="tab-grid-btn" role="tab" aria-selected="true">Grid</button>
+    <button class="tab-btn" id="tab-timeline-btn" role="tab" aria-selected="false">Timeline</button>
+  </div>
+
+  <div class="controls">
+    <div class="ctrl">
+      <label for="threshold">Shared-contributor threshold</label>
+      <input type="range" id="threshold" min="1" max="40" value="5" step="1">
+      <div class="readout">weight &ge; <b id="threshold-val">5</b></div>
+    </div>
+    <div class="ctrl search-box">
+      <label for="venue-search">Jump to a venue</label>
+      <input type="text" id="venue-search" placeholder="Start typing a name&hellip;" autocomplete="off">
+      <div class="dropdown" id="venue-dropdown"></div>
+    </div>
+    <div class="ctrl search-box">
+      <label for="person-search">Find a person</label>
+      <input type="text" id="person-search" placeholder="Start typing a name&hellip;" autocomplete="off">
+      <div class="dropdown" id="person-dropdown"></div>
+    </div>
+    <div class="ctrl search-box">
+      <label for="year-search">Explore a year</label>
+      <input type="text" id="year-search" placeholder="e.g. 2011" inputmode="numeric" autocomplete="off">
+    </div>
+    <div class="ctrl" id="sort-ctrl">
+      <label for="sort-select">Sort by</label>
+      <select id="sort-select">
+        <option value="name">Name (A&ndash;Z)</option>
+        <option value="category">Category</option>
+        <option value="people">Most contributors</option>
+        <option value="connections">Most connections</option>
+      </select>
+    </div>
+    <div class="ctrl" id="undated-ctrl" style="display:none;">
+      <label>&nbsp;</label>
+      <label class="toggle"><input type="checkbox" id="show-undated" checked> Show undated venues</label>
+    </div>
+    <div class="ctrl">
+      <label>&nbsp;</label>
+      <button class="pill" id="reset-btn">Reset view</button>
+    </div>
+  </div>
+
+  <div class="controls" style="margin-top:0;">
+    <div class="ctrl" style="flex:1 1 100%;">
+      <label>Categories</label>
+      <div class="chip-row" id="category-chips"></div>
+    </div>
+  </div>
+
+  <div class="selection-bar" id="selection-bar">
+    <span><span class="name" id="selection-name"></span></span>
+    <div class="meta" id="selection-meta"></div>
+    <button class="pill clear-btn" id="clear-selection">Clear</button>
+  </div>
+
+  <div class="legend" id="legend-grid">
+    <span class="item"><svg width="14" height="10"><rect x="1" y="1" width="12" height="8" rx="2" fill="none" stroke="var(--accent)"/></svg> selected venue</span>
+    <span class="item"><svg width="14" height="10"><rect x="1" y="1" width="12" height="8" rx="2" fill="none" stroke="var(--accent-2)"/></svg> shares contributors, at or above threshold</span>
+    <span class="item"><svg width="14" height="10"><rect x="1" y="1" width="12" height="8" rx="2" fill="none" stroke="var(--accent-2)" opacity="0.6"/></svg> shares contributors, below threshold</span>
+    <span class="item"><svg width="14" height="10"><circle cx="7" cy="5" r="3" fill="var(--highlight)"/></svg> selected person's venue</span>
+    <span class="item">Use &ldquo;Explore a year&rdquo; above to see what was active then</span>
+  </div>
+  <div class="legend" id="legend-timeline" style="display:none;">
+    <span class="item"><svg width="28" height="10"><line x1="2" y1="5" x2="26" y2="5" stroke="var(--ink-dim)" stroke-width="1.5" stroke-dasharray="1 3"/><circle cx="14" cy="5" r="2.4" fill="var(--dot)"/></svg> dated venue (dots = known editions/issues)</span>
+    <span class="item"><svg width="28" height="10"><line x1="2" y1="5" x2="26" y2="5" stroke="var(--ink-dim)" stroke-width="2"/></svg> undated venue (full line)</span>
+    <span class="item"><svg width="14" height="10"><rect x="1" y="1" width="12" height="8" rx="2" fill="var(--ink-dim)" opacity="0.2"/></svg> faded out = not connected</span>
+    <span class="item"><svg width="14" height="10"><rect x="1" y="1" width="12" height="8" rx="2" fill="var(--accent-2)" opacity="0.78"/></svg> teal label = direct link below threshold</span>
+    <span class="item">Click a year along the top axis, or a dot on a row, to explore that year</span>
+    <span class="item"><svg width="14" height="10"><circle cx="7" cy="5" r="4" fill="var(--highlight)"/></svg> selected person's appearance</span>
+  </div>
+
+  <div class="tab-panel active" id="panel-grid">
+    <div class="az-bar" id="az-bar"></div>
+    <div class="grid-count" id="grid-count"></div>
+    <div class="grid-shell"><div class="card-grid" id="card-grid"></div></div>
+  </div>
+
+  <div class="tab-panel" id="panel-timeline">
+    <div class="chart-shell">
+      <div class="chart-scroll" id="chart-scroll">
+        <svg id="chart" width="100%"></svg>
+      </div>
+    </div>
+  </div>
+
+  <footer class="page">
+    Reload this page any time after re-running the two scripts over the vault to refresh it with current data &mdash; nothing here is hand-edited.
+  </footer>
+</div>
+
+<script>
+document.getElementById('gen-date').textContent = new Date().toISOString().slice(0,10);
+
+const SVGNS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent){
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function truncate(s, n){ return s.length > n ? s.slice(0, n-1) + '…' : s; }
+
+// Category accent hues -- a fixed order so the same category always gets
+// the same color; text label is always shown too, color is a secondary cue.
+const CAT_HUES = [10, 185, 35, 265, 150, 330, 55, 205, 0, 95, 290, 225, 160, 20];
+let CAT_COLOR = {};
+
+let DATA = null, ROWS = [], VENUE_EDITION_YEARS = [], ROW_BY_VENUE = new Map();
+let adjacency = []; // adjacency[vid] = [[otherVid, weight], ...] sorted desc by weight
+let venuesSorted = []; // [{vid, name}] sorted alphabetically, for jump-search
+let peopleNamesLower = []; // lowercased DATA.people_names, precomputed once for search
+let DATASET_YEAR_MIN = null, DATASET_YEAR_MAX = null;
+let currentThreshold = 5, showUndated = true, activeTab = 'grid', sortMode = 'name';
+let activeCategories = new Set();
+let selection = null; // {type:'venue'|'person', value, vid?}
+const ROW_H = 19, LABEL_W = 230, RIGHT_PAD = 40;
+let xScale = null, chartWidth = 900;
+
+fetch('viz_data.json').then(r => r.json()).then(init).catch(err => {
+  document.getElementById('grid-count').textContent = 'failed to load data';
+  console.error(err);
+});
+
+function init(data){
+  DATA = data;
+
+  const cats = [...new Set(DATA.venues.map(v => v.category))].sort();
+  cats.forEach((c, i) => CAT_COLOR[c] = `hsl(${CAT_HUES[i % CAT_HUES.length]} 42% 42%)`);
+
+  VENUE_EDITION_YEARS = DATA.venues.map(() => new Set());
+  DATA.people_appearances.forEach(appearances => {
+    appearances.forEach(([vid, ys, ye]) => {
+      if (ys != null) VENUE_EDITION_YEARS[vid].add(ys);
+      if (ye != null) VENUE_EDITION_YEARS[vid].add(ye);
+    });
+  });
+
+  adjacency = DATA.venues.map(() => []);
+  DATA.edges.forEach(([a, b, w]) => {
+    adjacency[a].push([b, w]);
+    adjacency[b].push([a, w]);
+  });
+  adjacency.forEach(list => list.sort((x,y) => y[1]-x[1]));
+
+  venuesSorted = DATA.venues.map((v, vid) => ({vid, name: v.name}))
+    .sort((a,b) => a.name.localeCompare(b.name));
+
+  peopleNamesLower = DATA.people_names.map(n => n.toLowerCase());
+
+  const datedYears = [];
+  DATA.venues.forEach(v => { if (v.dated){ datedYears.push(v.year_start, v.year_end); } });
+  DATASET_YEAR_MIN = Math.min(...datedYears);
+  DATASET_YEAR_MAX = Math.max(...datedYears);
+
+  const dated = [], undated = [];
+  DATA.venues.forEach((v, vid) => {
+    const row = { vid, name: v.name, year_start: v.year_start, year_end: v.year_end,
+                   dated: v.dated, category: v.category, people_count: v.people_count };
+    (v.dated ? dated : undated).push(row);
+  });
+  dated.sort((a,b) => (a.year_start - b.year_start) || a.name.localeCompare(b.name));
+  undated.sort((a,b) => a.name.localeCompare(b.name));
+  ROWS = { dated, undated };
+  dated.forEach((r,i) => ROW_BY_VENUE.set(r.vid, {section:'dated', i}));
+  undated.forEach((r,i) => ROW_BY_VENUE.set(r.vid, {section:'undated', i}));
+
+  activeCategories = new Set(cats);
+  setupControls(cats);
+  renderAll();
+}
+
+function setupControls(cats){
+  document.getElementById('tab-grid-btn').addEventListener('click', () => switchTab('grid'));
+  document.getElementById('tab-timeline-btn').addEventListener('click', () => switchTab('timeline'));
+
+  const thresholdInput = document.getElementById('threshold');
+  thresholdInput.addEventListener('input', () => {
+    currentThreshold = +thresholdInput.value;
+    document.getElementById('threshold-val').textContent = currentThreshold;
+    scheduleRender();
+  });
+
+  document.getElementById('sort-select').addEventListener('change', (e) => {
+    sortMode = e.target.value; renderAll();
+  });
+
+  document.getElementById('show-undated').addEventListener('change', (e) => {
+    showUndated = e.target.checked; renderAll();
+  });
+
+  document.getElementById('reset-btn').addEventListener('click', () => {
+    thresholdInput.value = 5; currentThreshold = 5;
+    document.getElementById('threshold-val').textContent = 5;
+    document.getElementById('show-undated').checked = true; showUndated = true;
+    document.getElementById('sort-select').value = 'name'; sortMode = 'name';
+    activeCategories = new Set(cats);
+    document.querySelectorAll('#category-chips .chip').forEach(b => b.setAttribute('aria-pressed', 'true'));
+    clearSelection();
+    renderAll();
+  });
+
+  document.getElementById('clear-selection').addEventListener('click', clearSelection);
+
+  const chipRow = document.getElementById('category-chips');
+  cats.forEach(c => {
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'pill chip'; btn.textContent = c;
+    btn.setAttribute('aria-pressed', 'true');
+    btn.style.setProperty('--cat-color', CAT_COLOR[c]);
+    btn.addEventListener('click', () => {
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      if (pressed) activeCategories.delete(c); else activeCategories.add(c);
+      renderAll();
+    });
+    chipRow.appendChild(btn);
+  });
+
+  setupTypeahead('venue-search', 'venue-dropdown', (q) => {
+    return venuesSorted.filter(v => v.name.toLowerCase().includes(q)).slice(0, 20).map(v => v.name);
+  }, (name) => {
+    const v = venuesSorted.find(v => v.name === name);
+    if (v) selectVenue(v.vid);
+  });
+
+  setupTypeahead('person-search', 'person-dropdown', (q) => prefixSearch(q, 20), selectPerson);
+
+  const yearInput = document.getElementById('year-search');
+  const applyYearInput = () => {
+    const raw = yearInput.value.trim();
+    if (raw === ''){
+      if (selection && selection.type === 'year') clearSelection();
+      return;
+    }
+    const y = parseInt(raw, 10);
+    if (!isNaN(y)) selectYear(y);
+  };
+  yearInput.addEventListener('change', applyYearInput);
+  yearInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter'){ applyYearInput(); yearInput.blur(); }
+  });
+
+  const azBar = document.getElementById('az-bar');
+  'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('').forEach(letter => {
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.textContent = letter;
+    btn.addEventListener('click', () => jumpToLetter(letter));
+    azBar.appendChild(btn);
+  });
+}
+
+function setupTypeahead(inputId, dropdownId, matchFn, onPick){
+  const input = document.getElementById(inputId);
+  const dropdown = document.getElementById(dropdownId);
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    if (q.length < 2){ dropdown.classList.remove('open'); dropdown.innerHTML=''; return; }
+    const matches = matchFn(q);
+    if (!matches.length){ dropdown.classList.remove('open'); dropdown.innerHTML=''; return; }
+    dropdown.innerHTML = '';
+    matches.forEach(name => {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.textContent = name;
+      btn.addEventListener('click', () => {
+        input.value = name; dropdown.classList.remove('open'); onPick(name);
+      });
+      dropdown.appendChild(btn);
+    });
+    dropdown.classList.add('open');
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.search-box')) dropdown.classList.remove('open');
+  });
+}
+
+function prefixSearch(prefix, limit){
+  // Matches on the start of the full name ("rob" -> "Rob Wittig") and also on
+  // the start of any later word or hyphenated part ("wittig" -> "Rob Wittig"),
+  // so a last name alone is enough to find someone. Full-name matches are
+  // listed first, then word matches, each alphabetical.
+  const names = DATA.people_names;
+  const lower = peopleNamesLower;
+  const startMatches = [], wordMatches = [];
+  for (let i = 0; i < lower.length; i++){
+    const lname = lower[i];
+    if (lname.startsWith(prefix)){ startMatches.push(names[i]); continue; }
+    const idx = lname.indexOf(prefix);
+    if (idx > 0 && (lname[idx-1] === ' ' || lname[idx-1] === '-')) wordMatches.push(names[i]);
+  }
+  startMatches.sort((a,b) => a.localeCompare(b));
+  wordMatches.sort((a,b) => a.localeCompare(b));
+  return [...startMatches, ...wordMatches].slice(0, limit);
+}
+
+function switchTab(tab){
+  activeTab = tab;
+  document.getElementById('tab-grid-btn').classList.toggle('active', tab === 'grid');
+  document.getElementById('tab-timeline-btn').classList.toggle('active', tab === 'timeline');
+  document.getElementById('tab-grid-btn').setAttribute('aria-selected', String(tab === 'grid'));
+  document.getElementById('tab-timeline-btn').setAttribute('aria-selected', String(tab === 'timeline'));
+  document.getElementById('panel-grid').classList.toggle('active', tab === 'grid');
+  document.getElementById('panel-timeline').classList.toggle('active', tab === 'timeline');
+  document.getElementById('sort-ctrl').style.display = tab === 'grid' ? '' : 'none';
+  document.getElementById('undated-ctrl').style.display = tab === 'timeline' ? '' : 'none';
+  document.getElementById('legend-grid').style.display = tab === 'grid' ? '' : 'none';
+  document.getElementById('legend-timeline').style.display = tab === 'timeline' ? '' : 'none';
+  renderAll();
+}
+
+function jumpToLetter(letter){
+  const grid = document.getElementById('card-grid');
+  const target = [...grid.children].find(c => {
+    const n = c.getAttribute('data-name') || '';
+    if (letter === '#') return !/^[A-Za-z]/.test(n);
+    return n.toUpperCase().startsWith(letter);
+  });
+  if (target) target.scrollIntoView({block:'start', behavior:'smooth'});
+}
+
+function selectVenue(vid){
+  selection = { type:'venue', vid };
+  syncSearchInputs();
+  renderAll();
+}
+function selectPerson(name){
+  selection = { type:'person', value:name };
+  syncSearchInputs();
+  renderAll();
+}
+function selectYear(y){
+  selection = { type:'year', value:y };
+  syncSearchInputs();
+  renderAll();
+}
+function clearSelection(){
+  selection = null;
+  syncSearchInputs();
+  renderAll();
+}
+// Keeps the three search controls in sync with whichever one (if any) drove
+// the current selection, so a stale name/year isn't left sitting in a box.
+function syncSearchInputs(){
+  document.getElementById('venue-search').value =
+    (selection && selection.type === 'venue') ? DATA.venues[selection.vid].name : '';
+  document.getElementById('person-search').value =
+    (selection && selection.type === 'person') ? selection.value : '';
+  document.getElementById('year-search').value =
+    (selection && selection.type === 'year') ? selection.value : '';
+}
+
+let renderScheduled = false;
+function scheduleRender(){
+  if (renderScheduled) return;
+  renderScheduled = true;
+  requestAnimationFrame(() => { renderScheduled = false; renderAll(); });
+}
+
+function renderAll(){
+  renderSelectionBar();
+  if (activeTab === 'grid') renderGrid(); else renderTimeline();
+}
+
+function renderSelectionBar(){
+  const bar = document.getElementById('selection-bar');
+  if (!selection){ bar.classList.remove('show'); return; }
+  bar.classList.add('show');
+  const nameEl = document.getElementById('selection-name');
+  const metaEl = document.getElementById('selection-meta');
+  if (selection.type === 'person'){
+    const idx = DATA.people_names.indexOf(selection.value);
+    const appearances = idx >= 0 ? DATA.people_appearances[idx] : [];
+    nameEl.textContent = selection.value;
+    const parts = appearances.map(([vid, ys, ye]) => {
+      const vname = DATA.venues[vid].name;
+      const yr = ys ? (ye && ye !== ys ? `${ys}–${ye}` : `${ys}`) : 'undated';
+      return `${vname} (${yr})`;
+    });
+    metaEl.textContent = appearances.length + (appearances.length === 1 ? ' appearance: ' : ' appearances: ') + parts.join(', ');
+  } else if (selection.type === 'year'){
+    const {strong, weak} = venuesForYear(selection.value);
+    nameEl.textContent = `Year ${selection.value}`;
+    metaEl.innerHTML = '';
+    const label = document.createElement('span');
+    label.textContent = `${strong.size} confirmed edition${strong.size===1?'':'s'} this year, ${weak.size} more venue${weak.size===1?'':'s'} ongoing through it: `;
+    metaEl.appendChild(label);
+    const list = document.createElement('div');
+    list.className = 'conn-list';
+    const combined = [...strong].map(vid => [vid, true]).concat([...weak].map(vid => [vid, false]))
+      .sort((a,b) => DATA.venues[a[0]].name.localeCompare(DATA.venues[b[0]].name));
+    const shown = combined.slice(0, 150);
+    shown.forEach(([vid, isStrong]) => {
+      const chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'conn-chip' + (isStrong ? '' : ' weak-dim');
+      chip.textContent = DATA.venues[vid].name;
+      chip.addEventListener('click', () => selectVenue(vid));
+      list.appendChild(chip);
+    });
+    if (combined.length > shown.length){
+      const more = document.createElement('span');
+      more.style.fontSize = '0.72rem'; more.style.color = 'var(--ink-dim)';
+      more.textContent = `+${combined.length - shown.length} more`;
+      list.appendChild(more);
+    }
+    metaEl.appendChild(list);
+  } else {
+    const v = DATA.venues[selection.vid];
+    nameEl.textContent = v.name;
+    const allConns = adjacency[selection.vid] || []; // every direct link, weight >= 1, sorted desc
+    const strongCount = allConns.filter(([,w]) => w >= currentThreshold).length;
+    metaEl.innerHTML = '';
+    const label = document.createElement('span');
+    label.textContent = `${allConns.length} direct link${allConns.length===1?'':'s'} total, ${strongCount} at or above the current threshold: `;
+    metaEl.appendChild(label);
+    const list = document.createElement('div');
+    list.className = 'conn-list';
+    const shown = allConns.slice(0, 150);
+    shown.forEach(([ovid, w]) => {
+      const chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'conn-chip' + (w >= currentThreshold ? '' : ' weak-dim');
+      chip.innerHTML = `${escapeHtml(DATA.venues[ovid].name)} <b>${w}</b>`;
+      chip.addEventListener('click', () => selectVenue(ovid));
+      list.appendChild(chip);
+    });
+    if (allConns.length > shown.length){
+      const more = document.createElement('span');
+      more.style.fontSize = '0.72rem'; more.style.color = 'var(--ink-dim)';
+      more.textContent = `+${allConns.length - shown.length} more`;
+      list.appendChild(more);
+    }
+    metaEl.appendChild(list);
+  }
+}
+
+function escapeHtml(s){
+  return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function visibleVenueIds(){
+  const out = [];
+  DATA.venues.forEach((v, vid) => { if (activeCategories.has(v.category)) out.push(vid); });
+  return out;
+}
+
+// For a given year: venues with a confirmed edition/issue that exact year
+// ("strong"), vs. venues merely whose overall dated span covers that year
+// with no specific evidence for it ("weak", e.g. "ongoing since 1995").
+// Undated venues can't be judged either way and are left out of both.
+function venuesForYear(y){
+  const strong = new Set(), weak = new Set();
+  DATA.venues.forEach((v, vid) => {
+    if (!v.dated) return;
+    if (y < v.year_start || y > v.year_end) return;
+    if (VENUE_EDITION_YEARS[vid].has(y)) strong.add(vid); else weak.add(vid);
+  });
+  return {strong, weak};
+}
+
+// ======================= GRID VIEW =======================
+function renderGrid(){
+  const grid = document.getElementById('card-grid');
+  grid.innerHTML = '';
+  let ids = visibleVenueIds();
+
+  if (sortMode === 'name'){
+    ids.sort((a,b) => DATA.venues[a].name.localeCompare(DATA.venues[b].name));
+  } else if (sortMode === 'category'){
+    ids.sort((a,b) => DATA.venues[a].category.localeCompare(DATA.venues[b].category) || DATA.venues[a].name.localeCompare(DATA.venues[b].name));
+  } else if (sortMode === 'people'){
+    ids.sort((a,b) => DATA.venues[b].people_count - DATA.venues[a].people_count);
+  } else if (sortMode === 'connections'){
+    ids.sort((a,b) => (adjacency[b]?.length||0) - (adjacency[a]?.length||0));
+  }
+
+  document.getElementById('grid-count').textContent = `${ids.length.toLocaleString()} of ${DATA.venues.length.toLocaleString()} venues shown`;
+  document.getElementById('az-bar').style.display = sortMode === 'name' ? '' : 'none';
+
+  let strongSet = null, weakSet = null;
+  let personVids = null;
+  if (selection && selection.type === 'venue'){
+    strongSet = new Set();
+    weakSet = new Set();
+    (adjacency[selection.vid]||[]).forEach(([o, w]) => {
+      if (w >= currentThreshold) strongSet.add(o); else weakSet.add(o);
+    });
+  } else if (selection && selection.type === 'person'){
+    const idx = DATA.people_names.indexOf(selection.value);
+    personVids = new Set(idx >= 0 ? DATA.people_appearances[idx].map(a => a[0]) : []);
+  } else if (selection && selection.type === 'year'){
+    const r = venuesForYear(selection.value);
+    strongSet = r.strong; weakSet = r.weak;
+  }
+
+  if (!ids.length){
+    grid.innerHTML = '<div class="grid-empty">No venues match the current filters.</div>';
+    return;
+  }
+
+  const frag = document.createDocumentFragment();
+  ids.forEach(vid => {
+    const v = DATA.venues[vid];
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'venue-card';
+    card.setAttribute('data-name', v.name);
+    card.style.setProperty('--cat-color', CAT_COLOR[v.category]);
+    if (selection && selection.type === 'venue'){
+      if (vid === selection.vid) card.classList.add('selected');
+      else if (strongSet.has(vid)) card.classList.add('connected');
+      else if (weakSet.has(vid)) card.classList.add('connected-weak');
+      else card.classList.add('dimmed');
+    }
+    if (selection && selection.type === 'year'){
+      if (strongSet.has(vid)) card.classList.add('connected');
+      else if (weakSet.has(vid)) card.classList.add('connected-weak');
+      else card.classList.add('dimmed');
+    }
+    if (personVids){
+      if (personVids.has(vid)) card.classList.add('person-hit');
+      else card.classList.add('dimmed');
+    }
+    const yearLabel = v.dated ? (v.year_end !== v.year_start ? `${v.year_start}–${v.year_end}` : `${v.year_start}`) : 'undated';
+    card.innerHTML = `
+      <div class="vname">${escapeHtml(truncate(v.name, 60))}</div>
+      <div class="vmeta"><span class="vcat">${escapeHtml(v.category)}</span><span>${yearLabel}</span></div>
+      <div class="vmeta"><span>${v.people_count.toLocaleString()} contributor${v.people_count===1?'':'s'}</span></div>
+    `;
+    card.title = `${v.name} — ${v.category}, ${yearLabel}, ${v.people_count} contributors`;
+    card.addEventListener('click', () => {
+      if (selection && selection.type === 'venue' && selection.vid === vid) clearSelection();
+      else selectVenue(vid);
+    });
+    frag.appendChild(card);
+  });
+  grid.appendChild(frag);
+}
+
+// ======================= TIMELINE VIEW =======================
+function render(){ renderTimeline(); }
+
+function renderTimeline(){
+  const svg = document.getElementById('chart');
+  svg.innerHTML = '';
+  const scrollEl = document.getElementById('chart-scroll');
+  chartWidth = Math.max(640, scrollEl.clientWidth - 24);
+
+  const activeIds = new Set(visibleVenueIds());
+  const activeDated = ROWS.dated.filter(r => activeIds.has(r.vid));
+  const undatedRows = showUndated ? ROWS.undated.filter(r => activeIds.has(r.vid)) : [];
+
+  if (!activeDated.length){
+    svg.setAttribute('width', chartWidth); svg.setAttribute('height', 80);
+    el('text', {x:16, y:40, fill:'var(--ink-dim)', 'font-size':12}, svg).textContent =
+      'No dated venues match the current category filters.';
+    return;
+  }
+
+  const years = activeDated.map(r => [r.year_start, r.year_end]).flat();
+  const yMin = Math.min(...years), yMax = Math.max(...years);
+  const plotW = chartWidth - LABEL_W - RIGHT_PAD;
+  xScale = (y) => LABEL_W + ((y - yMin) / (yMax - yMin)) * plotW;
+
+  const totalRows = activeDated.length + (undatedRows.length ? undatedRows.length + 1 : 0);
+  const totalH = 34 + totalRows * ROW_H + 24;
+  svg.setAttribute('width', chartWidth);
+  svg.setAttribute('height', totalH);
+  svg.removeAttribute('viewBox');
+  svg.style.display = 'block';
+
+  const visibleVids = new Set();
+  activeDated.forEach(r => visibleVids.add(r.vid));
+  undatedRows.forEach(r => visibleVids.add(r.vid));
+  const localRowIndex = { dated: new Map(), undated: new Map() };
+  activeDated.forEach((r,i) => localRowIndex.dated.set(r.vid, i));
+  undatedRows.forEach((r,i) => localRowIndex.undated.set(r.vid, i));
+  const rowY = (vid) => {
+    const loc = ROW_BY_VENUE.get(vid);
+    if (loc.section === 'dated') return 34 + localRowIndex.dated.get(vid) * ROW_H + ROW_H/2;
+    return 34 + activeDated.length * ROW_H + 26 + localRowIndex.undated.get(vid) * ROW_H + ROW_H/2;
+  };
+
+  let strongSet = null, weakSet = null, personVids = null;
+  if (selection && selection.type === 'venue'){
+    strongSet = new Set();
+    weakSet = new Set();
+    (adjacency[selection.vid]||[]).forEach(([o, w]) => {
+      if (w >= currentThreshold) strongSet.add(o); else weakSet.add(o);
+    });
+  } else if (selection && selection.type === 'person'){
+    const idx = DATA.people_names.indexOf(selection.value);
+    personVids = new Set(idx >= 0 ? DATA.people_appearances[idx].map(a => a[0]) : []);
+  } else if (selection && selection.type === 'year'){
+    const r = venuesForYear(selection.value);
+    strongSet = r.strong; weakSet = r.weak;
+  }
+
+  const selectedYear = (selection && selection.type === 'year') ? selection.value : null;
+  const axisG = el('g', {class:'axis-tick'}, svg);
+  el('rect', {x:0, y:0, width:chartWidth, height:34, fill:'var(--surface)'}, axisG);
+  const span = yMax - yMin;
+  const step = span > 80 ? 10 : span > 30 ? 5 : 1;
+  for (let y = Math.ceil(yMin/step)*step; y <= yMax; y += step){
+    const x = xScale(y);
+    const isSel = y === selectedYear;
+    el('line', {x1:x, x2:x, y1:30, y2:totalH, class:'grid-line' + (isSel ? ' grid-line-selected' : '')}, svg);
+    const label = el('text', {x, y:20, 'text-anchor':'middle', class: isSel ? 'selected' : ''}, axisG);
+    label.textContent = y;
+    const hit = el('rect', {x:x-16, y:4, width:32, height:28, fill:'transparent', style:'cursor:pointer;'}, axisG);
+    el('title', {}, hit).textContent = `Explore ${y}`;
+    hit.addEventListener('click', () => {
+      if (selection && selection.type === 'year' && selection.value === y) clearSelection();
+      else selectYear(y);
+    });
+  }
+
+  function rowOpacityClass(vid){
+    if (strongSet){
+      if (vid === selection.vid || strongSet.has(vid)) return '';
+      if (weakSet.has(vid)) return 'weak-dim';
+      return 'dim';
+    }
+    return '';
+  }
+
+  activeDated.forEach((r, i) => {
+    const y = 34 + i * ROW_H + ROW_H/2;
+    const bgRect = el('rect', {x:0, y:y-ROW_H/2, width:chartWidth, height:ROW_H, class:'venue-row-bg', 'data-vid':r.vid}, svg);
+    el('title', {}, bgRect).textContent = `${r.name} (${r.year_start}–${r.year_end}, ${r.people_count} contributors)`;
+    const rowG = el('g', {class: rowOpacityClass(r.vid), 'pointer-events':'none'}, svg);
+    const label = el('text', {x:8, y:y+4, class:'venue-label' + (r.vid === (selection&&selection.vid) ? '' : '')}, rowG);
+    label.textContent = truncate(r.name, 30);
+    label.style.fontWeight = (selection && selection.type==='venue' && selection.vid===r.vid) ? '700' : '400';
+    const x1 = xScale(r.year_start), x2 = xScale(r.year_end);
+    el('line', {x1, x2, y1:y, y2:y, stroke:'var(--line)', 'stroke-width':1.4, 'stroke-dasharray':'1 3'}, rowG);
+    VENUE_EDITION_YEARS[r.vid].forEach(ey => {
+      if (ey < yMin || ey > yMax) return;
+      el('circle', {cx:xScale(ey), cy:y, r:2.3, fill:'var(--dot)'}, rowG);
+      const hit = el('circle', {cx:xScale(ey), cy:y, r:6, fill:'transparent', style:'cursor:pointer;'}, svg);
+      el('title', {}, hit).textContent = `${ey} — click to explore this year`;
+      hit.addEventListener('click', (e) => { e.stopPropagation(); selectYear(ey); });
+    });
+    if (personVids && personVids.has(r.vid)){
+      const idx = DATA.people_names.indexOf(selection.value);
+      const app = DATA.people_appearances[idx].find(a => a[0] === r.vid);
+      const yr = app[1] != null ? Math.max(yMin, Math.min(yMax, app[1])) : r.year_start;
+      el('circle', {cx:xScale(yr), cy:y, r:4.5, fill:'var(--highlight)', stroke:'var(--surface)', 'stroke-width':1.2}, svg);
+    }
+    bgRect.addEventListener('click', () => {
+      if (selection && selection.type==='venue' && selection.vid===r.vid) clearSelection();
+      else selectVenue(r.vid);
+    });
+  });
+
+  if (undatedRows.length){
+    const sectionY = 34 + activeDated.length * ROW_H;
+    el('rect', {x:0, y:sectionY, width:chartWidth, height:24, fill:'var(--surface-2)'}, svg);
+    const lbl = el('text', {x:8, y:sectionY+16, 'font-size':10, 'font-weight':700, fill:'var(--ink-dim)'}, svg);
+    lbl.textContent = 'UNDATED (no date evidence found) — shown as full lines';
+    undatedRows.forEach((r, i) => {
+      const y = sectionY + 26 + i * ROW_H + ROW_H/2;
+      const bgRect = el('rect', {x:0, y:y-ROW_H/2, width:chartWidth, height:ROW_H, class:'venue-row-bg', 'data-vid':r.vid}, svg);
+      el('title', {}, bgRect).textContent = `${r.name} (undated, ${r.people_count} contributors)`;
+      const rowG = el('g', {class: rowOpacityClass(r.vid), 'pointer-events':'none'}, svg);
+      const label = el('text', {x:8, y:y+4, class:'venue-label undated'}, rowG);
+      label.textContent = truncate(r.name, 30);
+      label.style.fontWeight = (selection && selection.type==='venue' && selection.vid===r.vid) ? '700' : '400';
+      el('line', {x1:LABEL_W, x2:chartWidth-RIGHT_PAD/2, y1:y, y2:y, stroke:'var(--line)', 'stroke-width':2}, rowG);
+      if (personVids && personVids.has(r.vid)){
+        el('circle', {cx:LABEL_W+6, cy:y, r:4.5, fill:'var(--highlight)', stroke:'var(--surface)', 'stroke-width':1.2}, svg);
+      }
+      bgRect.addEventListener('click', () => {
+        if (selection && selection.type==='venue' && selection.vid===r.vid) clearSelection();
+        else selectVenue(r.vid);
+      });
+    });
+  }
+
+}
+
+window.addEventListener('resize', () => { if (DATA && activeTab==='timeline') scheduleRender(); });
+</script>
+
+</body></html>

@@ -22,9 +22,11 @@ SITE_NAME = "E-Lit Connections"                         # TWEAKABLE: label at th
 #   path  = where it lives on the site ("" = the site root)
 #   label = text in the nav strip
 #   src   = folder whose files get copied in (None = an earlier build step already put it there)
+#   data  = (optional) pipeline outputs copied in next to the page, e.g. files rebuilt by refresh_all.py
 PAGES = [
     {"path": "",            "label": "Polar Map",   "src": "Scripts/explorer/site"},
     {"path": "borderlands", "label": "Borderlands", "src": None},   # built by build_graph.py
+    {"path": "atlas",       "label": "Atlas",       "src": "web/atlas", "data": ["Scripts/viz_data.json"]},
 ]
 
 # ---------------------------------------------------------------- block: copy pages in
@@ -33,6 +35,8 @@ def copy_pages():
         dest = SITE / p["path"]
         if p["src"]:
             shutil.copytree(ROOT / p["src"], dest, dirs_exist_ok=True)
+        for f in p.get("data", []):
+            shutil.copy2(ROOT / f, dest / Path(f).name)
         if not (dest / "index.html").exists():
             sys.exit(f"Missing {dest / 'index.html'} — did the earlier build step run?")
     shutil.copytree(ROOT / "web" / "shared", SITE / "shared", dirs_exist_ok=True)
@@ -53,9 +57,11 @@ def inject_nav():
     for p in PAGES:
         f = SITE / p["path"] / "index.html"
         html = f.read_text(encoding="utf-8")
-        if 'class="site-nav"' in html:
-            continue                                             # already injected
         nav, up = nav_html(p)
+        if 'class="site-nav"' in html:                           # rebuilt in place: refresh the existing strip
+            html = re.sub(r'<nav class="site-nav".*?</nav>', lambda m: nav, html, count=1, flags=re.S)
+            f.write_text(html, encoding="utf-8")
+            continue
         html = html.replace("</head>", f'<link rel="stylesheet" href="{up}shared/nav.css">\n</head>', 1)
         html, n = re.subn(r"(<body[^>]*>)", r"\1\n" + nav.replace("\\", "\\\\"), html, count=1)
         if n == 0:
