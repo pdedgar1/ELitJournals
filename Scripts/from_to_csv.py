@@ -4,14 +4,17 @@ from_to_csv.py — export every [[wikilink]] in the vault as a From/To edge list
 
 Usage (from the vault root or anywhere):
     python3 Scripts/from_to_csv.py                 # -> Claude outputs/From_To.csv
-    python3 Scripts/from_to_csv.py --out edges.csv
+    python3 Scripts/from_to_csv.py --outdir somewhere/
+(writes From_To.csv, From_To.gexf for Gephi, From_To.json for D3/web tools)
 
 Columns: Source (note name), Target (link target), Category (top folder of Source).
 Headers follow Gephi's 'Edges table' format so Category imports as an edge attribute, not a node.
 One row per link occurrence — repeats are kept, so counts = how often a name appears.
 Link parsing reuses build_graph.py, so this matches the web explorer exactly.
 """
-import argparse, csv, sys
+import argparse, csv, json, sys
+import xml.etree.ElementTree as ET
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,16 +44,60 @@ def edge_rows(root):
             yield {"Source": rel.stem, "Target": target, "Category": category}
 
 # ---------------------------------------------------------------- block: write csv
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=str(ROOT / "Claude outputs" / "From_To.csv"))
-    out = Path(ap.parse_args().out)
-    rows = list(edge_rows(ROOT))
+def write_csv(rows, out):
     with out.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["Source", "Target", "Category"])
         w.writeheader()
         w.writerows(rows)
-    print(f"{len(rows)} rows from {len({r['Source'] for r in rows})} notes -> {out}")
+
+# ---------------------------------------------------------------- block: nodes + weighted edges
+def graph(rows):
+    """Merge repeat links into a weight; a target matching a note name (any case) joins that note's node."""
+    note_cat = {}
+    for r in rows:
+        note_cat.setdefault(r["Source"], r["Category"])
+    canon = {n.lower(): n for n in note_cat}
+    nodes, edges = dict(note_cat), Counter()
+    for r in rows:
+        t = canon.get(r["Target"].lower(), r["Target"])
+        nodes.setdefault(t, "Linked name")   # TWEAKABLE: label for non-note targets
+        edges[(r["Source"], t)] += 1
+    return nodes, edges
+
+# ---------------------------------------------------------------- block: write gexf (Gephi XML)
+def write_gexf(nodes, edges, out):
+    ids = {n: str(i) for i, n in enumerate(nodes)}
+    g = ET.Element("gexf", xmlns="http://gexf.net/1.3", version="1.3")
+    gr = ET.SubElement(g, "graph", defaultedgetype="directed")
+    attrs = ET.SubElement(gr, "attributes", {"class": "node"})
+    ET.SubElement(attrs, "attribute", id="0", title="category", type="string")
+    ns = ET.SubElement(gr, "nodes")
+    for n, cat in nodes.items():
+        el = ET.SubElement(ns, "node", id=ids[n], label=n)
+        ET.SubElement(ET.SubElement(el, "attvalues"), "attvalue", {"for": "0", "value": cat})
+    es = ET.SubElement(gr, "edges")
+    for i, ((a, b), w) in enumerate(edges.items()):
+        ET.SubElement(es, "edge", id=str(i), source=ids[a], target=ids[b], weight=str(w))
+    ET.ElementTree(g).write(out, encoding="utf-8", xml_declaration=True)
+
+# ---------------------------------------------------------------- block: write json (D3-style)
+def write_json(nodes, edges, out):
+    data = {"nodes": [{"id": n, "category": c} for n, c in nodes.items()],
+            "links": [{"source": a, "target": b, "weight": w} for (a, b), w in edges.items()]}
+    out.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+# ---------------------------------------------------------------- block: run
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--outdir", default=str(ROOT / "Claude outputs"))
+    outdir = Path(ap.parse_args().outdir)
+    rows = list(edge_rows(ROOT))
+    nodes, edges = graph(rows)
+    write_csv(rows, outdir / "From_To.csv")
+    write_gexf(nodes, edges, outdir / "From_To.gexf")
+    write_json(nodes, edges, outdir / "From_To.json")
+    print(f"{len(rows)} links from {len({r['Source'] for r in rows})} notes -> "
+          f"{len(nodes)} nodes, {len(edges)} weighted edges -> {outdir}/From_To.csv/.gexf/.json")
 
 if __name__ == "__main__":
     main()

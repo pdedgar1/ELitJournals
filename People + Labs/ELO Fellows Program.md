@@ -1,4 +1,12 @@
 #organization 
+### 2026-2027
+[[Josh Liljenquist]]
+[[William Corner]]
+[[Trilochan Kumbhar]]
+[[Mallen Clifton]]
+[[Monica Vanessa Cruz Salinas]]
+[[Mehulkumar Desai]]
+
 ### 2023-2024
 [[Calvin Olsen]]
 [[Nathanael Moore]]

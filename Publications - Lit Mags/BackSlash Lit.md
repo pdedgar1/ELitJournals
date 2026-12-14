@@ -2,7 +2,7 @@
 [[Madi Giovina]]
 [[Jessica Kim]]
 
-#### Issue 1: Init
+#### Issue 1: Init 2020
 [[Aleksey Tikhonov]]
 [[Joseph Strohan]]
 [[Stas Ginzburg]]
@@ -30,7 +30,7 @@
 [[aeigis]]
 eX.iC0n [[sade arellano]]
 
-#### Issue 2: Hex
+#### Issue 2: Hex 2020
 [[Michael J. Paulukonis]]
 [[Illestpreacha]]
 [[Justine Okolodkoff]]
@@ -61,7 +61,7 @@ eX.iC0n [[sade arellano]]
 [[Esteban Gutiérrez Jiménez]]
 [[Tristan Onek]]
 
-#### Issue 3: CMD
+#### Issue 3: CMD 2021
 [[David Enicks]]
 [[Robert Matejcek]]
 [[Ludwig Pfeiffer]]
@@ -81,7 +81,7 @@ eX.iC0n [[sade arellano]]
 [[Wren Krisztin]]
 [[Brenton Lim]]
 
-#### Issue 4: 
+#### Issue 4: 2021
 [[Cody B. Strange]]
 [[Grace I. Lin]]
 [[Sidney Muntean]]
@@ -99,7 +99,7 @@ eX.iC0n [[sade arellano]]
 [[Salonee Verma]]
 [[Cyril Focht]]
 
-#### Issue 5: new Promise();
+#### Issue 5: new Promise(); 2021
 [[İrem Çoban]]
 [[Leslie Liu]]
 [[Lorelei Bacht]]
@@ -117,7 +117,7 @@ eX.iC0n [[sade arellano]]
 [[Aishani Chaudhuri]]
 [[Río]]
 
-#### Issue 6: ZIP / FREEZE / BUNDLE
+#### Issue 6: ZIP / FREEZE / BUNDLE 2022
 [[Andy Campbell]]
 [[Barry Snaith]]
 [[Amy Feng]]

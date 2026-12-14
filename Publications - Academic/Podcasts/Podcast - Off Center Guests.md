@@ -1,7 +1,7 @@
 #outlet #academicJournal 
 ### Hosted by [[Scott Rettberg]], sometimes [[David Jhave Johnston]]
 
-## Season 1 
+## Season 1  - 2023
 [[Jill Walker Rettberg]]
 [[Joseph Tabbi]]
 [[Jason Nelson]]
@@ -14,7 +14,7 @@
 [[Caitlin Fisher]]
 [[Roderick Coover]]
 [[Doris Carmen Rusch]]
-## Season 2
+## Season 2 -2024
 [[Alessandro Ludovico]]
 [[Rob Wittig]]
 [[Søren Bro Pold]]
@@ -27,7 +27,7 @@
 [[Mathias Klang]]
 [[Jill Walker Rettberg]]
 [[David Jhave Johnston]]
-## Season 3
+## Season 3 - 2025
 [[David Bithell]]
 [[Tama Leaver]]
 [[Lillian-Yvonne Bertram]]
@@ -42,7 +42,7 @@
 [[Jaroslav Švelch]]
 [[Kat Mustatea]]
 [[Will Luers]]
-## Season 4, sometimes hosted by [[Gabriele de Seta]] or [[Jill Walker Rettberg]]
+## Season 4, sometimes hosted by [[Gabriele de Seta]] or [[Jill Walker Rettberg]] - 2026
 
 [[Joan Mukogosi]]
 [[Samya Brata Roy]]
@@ -58,5 +58,18 @@
 [[Santtu Raisanen]] and [[Hanna Hellesø Lauvli]]
 [[Lukas Wilde]]
 [[Kishonna L. Gray]]
-
+[[Bokar N'Diaye]]
+[[Hannah Ackermans]], [[Ella Maria Holi]], [[Sérgio Cunha Galvão Roxo]]
+[[Craig Ryder]]
+[[Malthe Stavning Erslev]]
+[[Alexandra Deem]]
+[[Christian Ulrik Andersen]]
+[[Zahra Rizvi]], [[Hanna Hellesø Lauvli]], [[Jason Nelson]]
+[[Idil Galip]]
+[[Gwenola Wagon]] and [[Pierre Cassou-Noguès]]
+[[Ezequiel Soriano]]
+[[Donato Ricci]] and [[Gabriel Alcaras]]
+[[Dom Ford]]
+[[Jakob Kusnick]]
+[[Budhaditya Chattopadhyay]], [[Liza Paccini]], [[Maite Cajaraville]]
 

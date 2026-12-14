@@ -1,4 +1,11 @@
-https://computer-arts-society.com/casarchive/index.html
+### '68–'85
+
+#### Event One (1969)
+
+- [[John Lansdown]]
+
+
+
 
 [[John Lansdown]]
 

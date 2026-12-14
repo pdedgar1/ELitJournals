@@ -103,7 +103,7 @@
 [[Graham Webster]]
 [[Chenxin Jiang]]
 [[Nick Frisch]]
-[[Chen Qiufan]]
+[[Stanley Qiufan Chen]]
 [[Lü Pin]]
 [[Darren Byler]]
 [[Shazeda Ahmed]]
@@ -113,7 +113,7 @@
 [[Pu Yan]]
 [[Ting Guo]]
 [[Jason Li]], [[Susan L. Lin]]
-[[Chen Qiufan]]
+[[Stanley Qiufan Chen]]
 [[Hao Jingfang]]
 [[Ken Liu]]
 

@@ -16,7 +16,8 @@ Contributors by Issue
 Source: [5_Trope (Web Del Sol)](https://www.webdelsol.com/5_trope/past.htm). Every contributor listed in each issue's table of contents (lit, art, reviews); authors of reviewed books excluded. Listed per issue, deduplicated within each issue.
 ## 5_Trope
 
-### Issue 1
+### Issue 1 - 1997
+
 
 - [[Judy Kravis]]
 - [[David Kaufmann]]

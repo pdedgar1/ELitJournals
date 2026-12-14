@@ -52,7 +52,7 @@
 | [[Mohamed Hendy]]              | Egypt        |
 | [[Nissmah Roshdy]]             | Egypt        |
 | [[Nahla Sadek Elgawahergy]]    | Egypt        |
-| [[Mohamed Abdelghani]]         | Egypt        |
+| [[Mohamed Abdelghani Yuzerssif]]         | Egypt        |
 [[Ramsey Nasser]]
 
 ### from arabic e-lit article

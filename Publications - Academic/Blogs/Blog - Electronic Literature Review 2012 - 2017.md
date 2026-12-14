@@ -1,3 +1,6 @@
+https://electronicliteraturereview.org/about.php
+by [[Daniele Giampà]]
+
 [[Kathi Inman Berens]]
 [[Mario Aquilina]]
 [[Reham Hosny]]

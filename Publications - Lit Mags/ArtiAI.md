@@ -1,6 +1,6 @@
 #### cofounder [[Ka Tam]] and [[Uma To]]
 
-### issue 0
+### issue 0 - 2024
 Fall 2024 Magazine 
 Winners 
 [[Eric Clavier]]
