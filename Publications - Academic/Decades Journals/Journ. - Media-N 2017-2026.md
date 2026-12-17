@@ -99,7 +99,7 @@
 
 - [[Joseph DeLappe]] and [[Laura Leuzzi]] — Introduction to Re@ct: Social Change Art Technology (Editorial)
 - [[Giulia Casalini]] — Trans Ecologies of Resistance in Digital (after)Lives
-- [[Sean Cubitt]] — Ecocritical Media Arts and the War on Terra
+- [[Seán Cubitt]] — Ecocritical Media Arts and the War on Terra
 - [[Marisa Morán Jahn]] — Mine(s) and Others
 - [[B. D. Owens]] — Watching Me, Watching You
 - [[Dennis Delgado]] — The Dark Database: Facial Recognition and Its "Failure" to Enroll

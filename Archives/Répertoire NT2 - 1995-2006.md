@@ -2331,7 +2331,7 @@
 - [[Sylvain Huguet]]
 - [[Matt Hullum]]
 - [[David Humes]]
-- [[IF/THEN]]
+- [[IF-THEN]]
 - [[Vicky Isley]]
 - [[izo]]
 - [[Richard Jackson]]

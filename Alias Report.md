@@ -1,47 +1,3 @@
-# Alias duplicate scan
-Vault: ELitJournals — 76770 distinct link targets
-
-## Strong candidates (identical after normalizing punctuation/spacing/accents): 10
-
-- **P. D. Edgar ≈ pd edgar**
-  - `[[P. D. Edgar]]` — 26 use(s) in 13 file(s), e.g. Organizations/ELO 2020s Teams.md, Publications - Lit Mags/Re•mediate 2024-present.md, Conferences/Conference Decades/ELO Conferences 2020s.md
-  - `[[pd edgar]]` — 1 use(s) in 1 file(s), e.g. README.md
-
-- **Sean Cubitt ≈ Seán Cubitt**
-  - `[[Sean Cubitt]]` — 21 use(s) in 7 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2000s.md, Publications - Art Mags/Neural - 2011 - 2020.md, Publications - Academic/Solo Journals/Journ. - Media Theory.md
-  - `[[Seán Cubitt]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Media Theory.md
-
-- **Mirko Tobias Schäfer ≈ Mirko Tobias Schäfer**
-  - `[[Mirko Tobias Schäfer]]` — 1 use(s) in 1 file(s), e.g. Publications - Art Mags/Neural - 2011 - 2020.md
-  - `[[Mirko Tobias Schäfer]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Critical AI.md, Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md, Conferences/AoIR Papers (SPIR) (2011-2017).md
-
-- **Angel Alberto Sesma ≈ Ángel Alberto Sesma**
-  - `[[Angel Alberto Sesma]]` — 2 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
-  - `[[Ángel Alberto Sesma]]` — 1 use(s) in 1 file(s), e.g. Anthologies/Lit E Lat 2.md
-
-- **Nestor Siré ≈ Nestor Siré**
-  - `[[Nestor Siré]]` — 1 use(s) in 1 file(s), e.g. Organizations/The Hmm.md
-  - `[[Nestor Siré]]` — 2 use(s) in 2 file(s), e.g. Conferences/Wrong Biennale 2020s.md, Conferences/Transmediale/Transmediale 2020s.md
-
-- **Özgün Eylül Iscen ≈ Özgün Eylül İşcen**
-  - `[[Özgün Eylül Iscen]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Media Theory.md
-  - `[[Özgün Eylül İşcen]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Solo Journals/Journ. - A Peer-Reviewed J'About.md, Publications - Academic/Solo Journals/Journ. - A Peer-Reviewed Newspaper 2011.md
-
-- **A . ≈ Ϻaᴚ༄**
-  - `[[A .]]` — 1 use(s) in 1 file(s), e.g. Archives/Rhizome Artbase 1999-present.md
-  - `[[Ϻaᴚ༄]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Taper Zine 2018-present.md
-
-- **E. rational ≈ e rational**
-  - `[[E. rational]]` — 1 use(s) in 1 file(s), e.g. Archives/Répertoire NT2 - 1995-2006.md
-  - `[[e rational]]` — 1 use(s) in 1 file(s), e.g. Archives/Rhizome Artbase 1999-present.md
-
-- **Joan Pedro-Caranana ≈ Joan Pedro-Carañana**
-  - `[[Joan Pedro-Caranana]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Media Theory.md
-  - `[[Joan Pedro-Carañana]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2018–2027).md
-
-- **Johan Soderberg ≈ Johan Söderberg**
-  - `[[Johan Soderberg]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Media Theory.md
-  - `[[Johan Söderberg]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2010s.md
 
 ## Fuzzy candidates (same surname, similar/subset names — review needed): 1096
 
@@ -73,13 +29,6 @@ Vault: ELitJournals — 76770 distinct link targets
   - `[[William E. Jones]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
   - `[[William Jones]]` — 1 use(s) in 1 file(s), e.g. Conferences/ACM/ACM Hypertext Proceedings 2010s.md
 
-- **William Allen ≈ William L. Allen** (similarity 0.99)
-  - `[[William Allen]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md, Publications - Academic/Decades Journals/Journ. - Convergence 2017-2027.md, Publications - Lit Mags/3rd Bed 1999-2011.md
-  - `[[William L. Allen]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - New Media & Society 2020s.md
-
-- **William Allen ≈ William H. Allen** (similarity 0.99)
-  - `[[William Allen]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Info. Comm. & Society (2008–2017).md, Publications - Academic/Decades Journals/Journ. - Convergence 2017-2027.md, Publications - Lit Mags/3rd Bed 1999-2011.md
-  - `[[William H. Allen]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md
 
 - **Victor Pickard ≈ Victor W. Pickard** (similarity 0.99)
   - `[[Victor Pickard]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Media Theory.md
@@ -2501,6 +2450,8 @@ Vault: ELitJournals — 76770 distinct link targets
   - `[[Aaron Schneider]]` — 1 use(s) in 1 file(s), e.g. Publications - Lit Mags/Filling Station 2010s - 2020s.md
   - `[[Marion Schneider]]` — 2 use(s) in 2 file(s), e.g. People + Labs/Ada X (née StudioXX) 1996.md, Conferences/Wrong Biennale 2020s.md
 
+### 89%
+
 - **Zhi-Fang Li ≈ Zhigang Li** (similarity 0.89)
   - `[[Zhi-Fang Li]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2010s.md
   - `[[Zhigang Li]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Hypermedia 2009-2018.md
@@ -4443,8 +4394,7 @@ Vault: ELitJournals — 76770 distinct link targets
   - `[[Dune & Devil]]` — 1 use(s) in 1 file(s), e.g. Archives/Rhizome Artbase 1999-present.md
   - `[[I/O/D]]` — 3 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2000s.md, Archives/Rhizome Artbase 1999-present.md
   - `[[Trial and Error]]` — 1 use(s) in 1 file(s), e.g. Archives/Rhizome Artbase 1999-present.md
-  - `[[IF/THEN]]` — 1 use(s) in 1 file(s), e.g. Archives/Répertoire NT2 - 1995-2006.md
-  - `[[Cesar & Lois]]` — 3 use(s) in 3 file(s), e.g. Publications - Academic/Solo Journals/Journ. - Cibertextualidades (2006–2017).md, Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md, Awards/Lumen Prize 2012- present.md
+Journals/Journ. - Cibertextualidades (2006–2017).md, Publications - Academic/Decades Journals/Journ. - Leonardo 2020s.md, Awards/Lumen Prize 2012- present.md
   - `[[Parsons & Charlesworth]]` — 2 use(s) in 2 file(s), e.g. Publications - Academic/Decades Journals/Hyperrhiz - New Media Cultures 2015-2025.md, Awards/Lumen Prize 2012- present.md
   - `[[Industrial Light & Magic]]` — 2 use(s) in 1 file(s), e.g. Awards/Prix Ars Electronica - Golden Nica Winners.md
   - `[[Jul Park/Parke]]` — 1 use(s) in 1 file(s), e.g. Conferences/AoIR Papers (SPIR) (2018 - 2027).md
@@ -4470,7 +4420,7 @@ Vault: ELitJournals — 76770 distinct link targets
   - `[[Ying Wu and Teogonia]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
   - `[[blanche the vidiot (Szabina Péter and Kristóf János Bodnár)]]` — 1 use(s) in 1 file(s), e.g. Conferences/Wrong Biennale 2020s.md
   - `[[trAce/alt-X Hypertext Competition]]` — 1 use(s) in 1 file(s), e.g. Organizations/trAce. Online Writing Centre (95-05).md
-  - `[[Situated Critical Race & Media Collective (SCRAM)]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Hyperrhiz - New Media Cultures 2015-2025.md
+  - [[Situated Critical Race & Media Collective (SCRAM)]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Hyperrhiz - New Media Cultures 2015-2025.md
   - `[[DJNZ and the Action Tool Development Group]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2000s.md
   - `[[Sponge and FoAM]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2000s.md
   - `[[PRINZGAU/podgorschek]]` — 1 use(s) in 1 file(s), e.g. Publications - Academic/Decades Journals/Journ. - Leonardo 2010s.md

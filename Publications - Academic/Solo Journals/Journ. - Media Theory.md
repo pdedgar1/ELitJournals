@@ -9,7 +9,7 @@
 - [[Raka Shome]]
 - [[David M. Berry]]
 - [[Ned Rossiter]]
-- [[Johan Soderberg]]
+- [[Johan Söderberg]]
 - [[M. Beatrice Fazi]]
 - [[John W. P. Phillips]]
 - [[Mickey Vallee]]
@@ -18,7 +18,7 @@
 - [[Sunil Manghani]]
 - [[Gary Hall]]
 - [[Christoph Raetzsch]]
-- [[Sean Cubitt]]
+- [[Seán Cubitt]]
 
 ### Vol. 2 No. 1 (2018): Geospatial Memory
 
@@ -65,7 +65,7 @@
 - [[Yigal Godler]]
 - [[Florian Zollmann]]
 - [[Noam Chomsky]]
-- [[Joan Pedro-Caranana]]
+- [[Joan Pedro-Carañana]]
 - [[Oliver Boyd-Barrett]]
 - [[Andrew Mullen]]
 - [[Tina Sikka]]
@@ -93,7 +93,7 @@
 - [[Michael Marcinkowski]]
 - [[Vendela Grundell]]
 - [[Mark Nunes]]
-- [[Özgün Eylül Iscen]]
+- [[Özgün Eylül İşcen]]
 - [[Shintaro Miyazaki]]
 - [[Laura Lotti]]
 
@@ -113,7 +113,7 @@
 - [[Jim Morrow]]
 - [[Rob Shields]]
 - [[Ryan Bishop]]
-- [[Sean Cubitt]]
+- [[Seán Cubitt]]
 - [[John W. P. Phillips]]
 
 ### Vol. 4 No. 1 (2020): Standard Issue

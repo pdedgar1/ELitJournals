@@ -111,7 +111,7 @@
 - [[Tim O'Riley]] — Technological Claustrophobia
 - [[Penny Leong Browne]] — Virtually India
 - [[Melissa Plourde]] — Blogging, Art and War: An Analysis of Lebanese Art Posted Online as a Response to the 2006 Israeli-Lebanon Conflict
-- [[Susan Collins]] and [[Sean Cubitt]] — Interview between Susan Collins and Sean Cubitt
+- [[Susan Collins]] and [[Seán Cubitt]] — Interview between Susan Collins and Sean Cubitt
 
 ### Foreignness and Translation in New Media (Vol. 05 No. 01) — Spring 2009
 

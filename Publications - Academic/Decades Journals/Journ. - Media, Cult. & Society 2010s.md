@@ -123,7 +123,7 @@
 - [[Karin Wahl-Jorgensen]]
 - [[Simon Lindgren]]
 - [[Mark Deuze]]
-- [[Sean Cubitt]]
+- [[Seán Cubitt]]
 - [[Robert Hassan]]
 - [[Ingrid Volkmer]]
 - [[Jodie Baltazar]]
